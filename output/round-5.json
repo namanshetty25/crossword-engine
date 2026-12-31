@@ -2,28 +2,28 @@
   "puzzle_id": "round-5",
   "news_date": "2026-12-18",
   "grid": [
-    "#######Q#",
-    "SONY#D#U#",
-    "L###BAKER",
-    "O##O#L#E#",
-    "W##P#A#N#",
-    "D#SERIE##",
-    "O##N#####",
-    "W##A#####",
-    "NATIONS##"
+    "########P",
+    "#AKKINENI",
+    "###O#A##E",
+    "##KHAN##T",
+    "#J#L#O##E",
+    "MOQIM###R",
+    "#S######S",
+    "#H######E",
+    "WING####N"
   ],
   "words": [
     {
       "id": "1D",
       "direction": "down",
       "row": 1,
-      "col": 8,
-      "answer": "QUEEN",
-      "clue": "Live performances by ___, U2, David Bowie, Mick Jagger and many more became mythic moments in pop history.",
-      "topic": "entertainment",
+      "col": 9,
+      "answer": "PIETERSEN",
+      "clue": "Who says off-field issues affecting Jansen?",
+      "topic": "sports",
       "source": {
-        "title": "Harvey Goldsmith obituary",
-        "url": "https://www.theguardian.com/music/2026/dec/18/harvey-goldsmith-obituary",
+        "title": "‘Looks really down in dumps’: Pietersen says off-field issues affecting Jansen",
+        "url": "https://indianexpress.com/article/sports/cricket/marco-jansen-kevin-pietersen-down-in-dumps-ipl-psl-controversy-11011888/",
         "published_date": "2026-12-18"
       }
     },
@@ -31,27 +31,13 @@
       "id": "2A",
       "direction": "across",
       "row": 2,
-      "col": 1,
-      "answer": "SONY",
-      "clue": "The deal with ___ that brought Spider-Man into the fold a decade ago now looks positively quaint in comparison.",
+      "col": 2,
+      "answer": "AKKINENI",
+      "clue": "Telugu star Nagarjuna ___",
       "topic": "entertainment",
       "source": {
-        "title": "Avengers: Doomsday has shown that Hollywood has learned nothing in 2026",
-        "url": "https://www.theguardian.com/film/2026/dec/18/avengers-doomsday-hollywood-marvel",
-        "published_date": "2026-12-18"
-      }
-    },
-    {
-      "id": "2D",
-      "direction": "down",
-      "row": 2,
-      "col": 1,
-      "answer": "SLOWDOWN",
-      "clue": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for ___",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
-        "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+        "title": "Nagarjuna was ‘deeply hurt’ after son Naga Chaitanya’s divorce from Samantha: ‘She was like a daughter’",
+        "url": "https://indianexpress.com/article/entertainment/telugu/nagarjuna-was-deeply-hurt-after-son-naga-chaitanya-divorce-from-samantha-ruth-prabu-11011898/",
         "published_date": "2026-12-18"
       }
     },
@@ -59,69 +45,83 @@
       "id": "3D",
       "direction": "down",
       "row": 2,
-      "col": 6,
-      "answer": "DALAI",
-      "clue": "First showings of Dune: Part Three in China reportedly cancelled after ___ Lama comment",
-      "topic": "current_affairs",
-      "source": {
-        "title": "First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment",
-        "url": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
-        "published_date": "2026-12-18"
-      }
-    },
-    {
-      "id": "4A",
-      "direction": "across",
-      "row": 3,
-      "col": 5,
-      "answer": "BAKER",
-      "clue": "South Africa admit they were ‘well and truly outplayed’ by ___ and England",
-      "topic": "sports",
-      "source": {
-        "title": "South Africa admit they were ‘well and truly outplayed’ by Baker and England",
-        "url": "https://www.theguardian.com/sport/2026/dec/18/cricket-first-test-day-two-south-africa-admit-they-were-well-and-truly-outplayed-by-baker-and-england",
-        "published_date": "2026-12-18"
-      }
-    },
-    {
-      "id": "5D",
-      "direction": "down",
-      "row": 4,
       "col": 4,
-      "answer": "OPENAI",
-      "clue": "Anthropic and ___ bases in London reflect the UK capital’s growing importance as a hub for AI talent.",
-      "topic": "current_affairs",
+      "answer": "KOHLI",
+      "clue": "Akhtar urges Virat ___ to come back to Tests",
+      "topic": "sports",
       "source": {
-        "title": "Anthropic paid UK staff £1.2m on average last year",
-        "url": "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year",
+        "title": "‘You must score 100 centuries’: Akhtar urges Virat Kohli to come back to Tests",
+        "url": "https://indianexpress.com/article/sports/cricket/shoaib-akhtar-virat-kohli-test-retirement-100-centuries-11011546/",
         "published_date": "2026-12-18"
       }
     },
     {
-      "id": "6A",
-      "direction": "across",
-      "row": 6,
-      "col": 3,
-      "answer": "SERIE",
-      "clue": "European football: Lazio tighten grip on top spot in ___ A after thrashing Frosinone",
-      "topic": "sports",
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "NANO",
+      "clue": "Mistral unveils 2 new AI models, Mistral 5 ___ and Flash, developed with Nvidia",
+      "topic": "current_affairs",
       "source": {
-        "title": "European football: Lazio tighten grip on top spot in Serie A after thrashing Frosinone",
-        "url": "https://www.theguardian.com/football/2026/dec/18/europe-lazio-serie-a-frosinone-bundesliga-bayern-munich-werder-bremen",
+        "title": "Mistral unveils 2 new AI models, Mistral 5 Nano and Flash, developed with Nvidia",
+        "url": "https://indianexpress.com/article/technology/artificial-intelligence/mistral-unveils-2-new-ai-models-mistral-5-nano-and-flash-developed-with-nvidia-11011463/",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 3,
+      "answer": "KHAN",
+      "clue": "Imran ___, Bhumi Pednekar and Gurfateh get caught in a messy love triangle",
+      "topic": "entertainment",
+      "source": {
+        "title": "Adhure Hum Adhure Tum trailer: Imran Khan, Bhumi Pednekar and Gurfateh get caught in a messy love triangle",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/adhure-hum-adhure-tum-trailer-imran-khan-bhumi-pednekar-gurfateh-pirzada-11011484/",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 2,
+      "answer": "JOSHI",
+      "clue": "BJYM president Hemang ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Pitch Your Budget: BJP’s big consultation plan for youth outreach",
+        "url": "https://indianexpress.com/article/political-pulse/pitch-your-budget-bjps-big-consultation-plan-for-youth-outreach-11011441/",
         "published_date": "2026-12-18"
       }
     },
     {
       "id": "7A",
       "direction": "across",
-      "row": 9,
+      "row": 6,
       "col": 1,
-      "answer": "NATIONS",
-      "clue": "Portugal did win the Uefa ___ League, which, OK.",
+      "answer": "MOQIM",
+      "clue": "Pakistan spinner Sufyan ___",
       "topic": "sports",
       "source": {
-        "title": "Roberto Martínez is polite, pleasant and an uninspiring choice to lead the USMNT",
-        "url": "https://www.theguardian.com/football/2026/dec/18/roberto-martinez-usmnt-coaching-job",
+        "title": "Unacceptable: Akhtar slams India, Pakistan players’ conduct during recent matches",
+        "url": "https://indianexpress.com/article/sports/cricket/shoaib-akhtar-slams-india-pakistan-players-conduct-recent-matches-11011588/",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "WING",
+      "clue": "The W in EOW",
+      "topic": "entertainment",
+      "source": {
+        "title": "Jacqueline Fernandez got gifts worth Rs 7 cr in 6 months from Sukesh Chandrashekhar",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/jacqueline-fernandez-sukesh-chandrashekhar-netflix-love-scam-aur-dhokha-rs-7-crore-gifts-in-6-months-11011458/",
         "published_date": "2026-12-18"
       }
     }
@@ -131,35 +131,35 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "6A",
-          "guess": "SERIE"
-        },
-        {
-          "word": "7A",
-          "guess": "NATIONS"
+          "word": "5A",
+          "guess": "KHAN"
         },
         {
           "word": "3D",
-          "guess": "DALAI"
+          "guess": "KOHLI"
         },
         {
-          "word": "4A",
-          "guess": "BAKER"
+          "word": "7A",
+          "guess": "MOQIM"
         },
         {
-          "word": "2D",
-          "guess": "SLOWDOWN"
+          "word": "4D",
+          "guess": "NANO"
         },
         {
           "word": "1D",
-          "guess": ""
+          "guess": "PIETERSEN"
         },
         {
           "word": "2A",
           "guess": ""
         },
         {
-          "word": "5D",
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
           "guess": ""
         }
       ],
@@ -170,31 +170,31 @@
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "6A",
-          "guess": "SERIE"
-        },
-        {
-          "word": "1D",
-          "guess": "QUEEN"
-        },
-        {
-          "word": "2A",
-          "guess": "SONY"
+          "word": "5A",
+          "guess": "KHAN"
         },
         {
           "word": "3D",
-          "guess": "DALAI"
+          "guess": "KOHLI"
         },
         {
-          "word": "4A",
-          "guess": "BAKER"
+          "word": "2A",
+          "guess": "AKKINENI"
         },
         {
-          "word": "2D",
-          "guess": "SLOWDOWN"
+          "word": "4D",
+          "guess": "NANO"
         },
         {
-          "word": "5D",
+          "word": "1D",
+          "guess": "PIETERSEN"
+        },
+        {
+          "word": "8A",
+          "guess": "WING"
+        },
+        {
+          "word": "6D",
           "guess": ""
         },
         {
@@ -209,28 +209,24 @@
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "6A",
-          "guess": "SERIE"
+          "word": "5A",
+          "guess": "KHAN"
         },
         {
           "word": "3D",
-          "guess": "DALAI"
+          "guess": "KOHLI"
         },
         {
-          "word": "4A",
-          "guess": "BAKER"
+          "word": "4D",
+          "guess": "NANO"
         },
         {
-          "word": "5D",
-          "guess": "OPENAI"
-        },
-        {
-          "word": "2D",
-          "guess": "SLOWDOWN"
+          "word": "6D",
+          "guess": "JOSHI"
         },
         {
           "word": "1D",
-          "guess": ""
+          "guess": "PIETERSEN"
         },
         {
           "word": "2A",
@@ -238,6 +234,10 @@
         },
         {
           "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
           "guess": ""
         }
       ],

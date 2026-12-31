@@ -2,98 +2,84 @@
   "puzzle_id": "round-2",
   "news_date": "2026-12-15",
   "grid": [
-    "######W##",
-    "#E#DEMAND",
-    "#N#I##T##",
-    "#D#SYKES#",
-    "#G#C##R#R",
-    "WATSON##O",
-    "#M######B",
-    "ZELENSKYY",
-    "########N"
+    "###A####S",
+    "###L####I",
+    "###I#W##D",
+    "S#KARAN#D",
+    "A####R##I",
+    "FLEMING#Q",
+    "A####E##U",
+    "R###PRICE",
+    "IPL######"
   ],
   "words": [
     {
       "id": "1D",
       "direction": "down",
       "row": 1,
-      "col": 7,
-      "answer": "WATER",
-      "clue": "South East ___’s funding flop makes it clear: Burnham must define ‘public control’",
-      "topic": "current_affairs",
+      "col": 4,
+      "answer": "ALIA",
+      "clue": "First name of Bhatt, who recalls ADHD diagnosis after Raha’s birth",
+      "topic": "entertainment",
       "source": {
-        "title": "South East Water’s funding flop makes it clear: Burnham must define ‘public control’",
-        "url": "https://www.theguardian.com/business/2026/dec/15/south-east-waters-funding-flop-makes-it-clear-burnham-must-define-public-control",
+        "title": "Alia Bhatt recalls ADHD diagnosis after Raha’s birth: ‘Car that doesn’t know how to brake’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/alia-bhatt-recalls-adhd-diagnosis-after-rahas-birth-car-that-doesnt-know-how-to-brake-11006836/",
         "published_date": "2026-12-15"
       }
     },
     {
       "id": "2D",
       "direction": "down",
-      "row": 2,
-      "col": 2,
-      "answer": "ENDGAME",
-      "clue": "The last Avengers film was called ___.",
+      "row": 1,
+      "col": 9,
+      "answer": "SIDDIQUE",
+      "clue": "NCP leader Baba ___",
       "topic": "entertainment",
       "source": {
-        "title": "Avengers: Doomsday review – collapse of the multiverse as Marvel hits the skids",
-        "url": "https://www.theguardian.com/film/2026/dec/15/avengers-doomsday-review-marvel-movie-x-men-fantastic-four-doctor-doom",
-        "published_date": "2026-12-15"
-      }
-    },
-    {
-      "id": "3A",
-      "direction": "across",
-      "row": 2,
-      "col": 4,
-      "answer": "DEMAND",
-      "clue": "BP predicts fossil fuel ___ will not start to fall until 2035 as it refocuses on production",
-      "topic": "current_affairs",
-      "source": {
-        "title": "BP predicts fossil fuel demand will not start to fall until 2035 as it refocuses on production",
-        "url": "https://www.theguardian.com/business/2026/dec/15/bp-refocus-fossil-fuel-production-predicts-demand-will-rise",
+        "title": "From Ranveer Singh, Tiger Shroff to Ekta Kapoor: Bollywood battles death threats, extortion and attacks",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/from-ranveer-singh-tiger-shroff-to-ekta-kapoor-bollywood-battles-death-threats-extortion-and-attacks-11007256/",
         "published_date": "2026-12-15"
       }
     },
     {
       "id": "3D",
       "direction": "down",
-      "row": 2,
-      "col": 4,
-      "answer": "DISCS",
-      "clue": "Radio 4 names Clare Balding as new host of Desert Island ___",
-      "topic": "entertainment",
-      "source": {
-        "title": "Radio 4 names Clare Balding as new host of Desert Island Discs",
-        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/15/radio-4-names-clare-balding-new-host-desert-island-discs",
-        "published_date": "2026-12-15"
-      }
-    },
-    {
-      "id": "4A",
-      "direction": "across",
-      "row": 4,
-      "col": 4,
-      "answer": "SYKES",
-      "clue": "Hunt stuns Clayton and Searle edges out ___ on day of PDC World Darts drama",
+      "row": 3,
+      "col": 6,
+      "answer": "WARNER",
+      "clue": "Surname of David, who reignites issue with CA",
       "topic": "sports",
       "source": {
-        "title": "Hunt stuns Clayton and Searle edges out Sykes on day of PDC World Darts drama",
-        "url": "https://www.theguardian.com/sport/2026/dec/15/pdc-world-darts-ryan-searle-tom-sykes-jonny-clayton-archie-self",
+        "title": "David Warner reignites issue with CA; talking to psychologist post Sandpapergate",
+        "url": "https://indianexpress.com/article/sports/cricket/david-warner-reignites-sandpaper-gate-issue-mental-toll-psychologist-11006802/",
         "published_date": "2026-12-15"
       }
     },
     {
-      "id": "5D",
+      "id": "4D",
       "direction": "down",
-      "row": 5,
-      "col": 9,
-      "answer": "ROBYN",
-      "clue": "The 50 best albums of 2026: No 4 – ___: Sexistential",
+      "row": 4,
+      "col": 1,
+      "answer": "SAFARI",
+      "clue": "Apple upgrades Siri AI and ___, introduces a redesigned Health app",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Apple upgrades Siri AI and Safari, introduces a redesigned Health app",
+        "url": "https://indianexpress.com/article/technology/artificial-intelligence/apple-upgrades-siri-ai-and-safari-introduces-a-redesigned-health-app-11006797/",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 3,
+      "answer": "KARAN",
+      "clue": "First name of Johar, who calls Shah Rukh Khan’s film ‘beyond blockbuster’",
       "topic": "entertainment",
       "source": {
-        "title": "The 50 best albums of 2026: No 4 – Robyn: Sexistential",
-        "url": "https://www.theguardian.com/music/2026/dec/15/the-50-best-albums-of-2026-no-4-robyn-sexistential",
+        "title": "King trailer: Karan Johar calls Shah Rukh Khan’s film ‘beyond blockbuster’; RGV says ‘answer to South films’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/shah-rukh-khan-film-king-trailer-karan-johar-ram-gopal-varma-atlee-reactions-11007133/",
         "published_date": "2026-12-15"
       }
     },
@@ -102,12 +88,12 @@
       "direction": "across",
       "row": 6,
       "col": 1,
-      "answer": "WATSON",
-      "clue": "Sanders opened this season as the backup to Deshaun ___, who suffered a season-ending knee injury in week 10.",
+      "answer": "FLEMING",
+      "clue": "Super Kings coach Stephen ___",
       "topic": "sports",
       "source": {
-        "title": "Deion Sanders says critics tried to paint son Shedeur as a ‘dumb Negro’ before NFL draft",
-        "url": "https://www.theguardian.com/sport/2026/dec/15/deion-sanders-shedeur-critics-nfl-draft-cleveland-browns",
+        "title": "Ex-CSK coach says Pakistan Super League’s signings have ‘rocked the foundations’",
+        "url": "https://indianexpress.com/article/sports/cricket/ex-csk-coach-says-pakistan-super-leagues-signings-have-rocked-the-foundations-11007122/",
         "published_date": "2026-12-15"
       }
     },
@@ -115,13 +101,27 @@
       "id": "7A",
       "direction": "across",
       "row": 8,
-      "col": 1,
-      "answer": "ZELENSKYY",
-      "clue": "Trump refused to condemn Putin, saying ___ should call elections in Ukraine despite Russia’s continued aggression.",
+      "col": 5,
+      "answer": "PRICE",
+      "clue": "The P in MIP",
       "topic": "current_affairs",
       "source": {
-        "title": "G20 declaration makes no mention of Ukraine war after Lavrov controversy",
-        "url": "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches",
+        "title": "India–US trade deal economic ‘death warrant’ for apple growers: Sanyukt Kisan Manch",
+        "url": "https://indianexpress.com/article/business/india-us-interim-trade-deal-economic-death-warrant-for-apple-growers-skm-piyush-goyal-mulls-higher-mip-11006713/",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "IPL",
+      "clue": "Gen Z-focused ___ set to start on March 27",
+      "topic": "sports",
+      "source": {
+        "title": "Gen Z-focused IPL set to start on March 27",
+        "url": "https://indianexpress.com/article/sports/cricket/gen-z-focused-ipl-set-to-start-on-march-27-11007169/",
         "published_date": "2026-12-15"
       }
     }
@@ -131,28 +131,28 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "4A",
-          "guess": "SYKES"
-        },
-        {
-          "word": "6A",
-          "guess": "WATSON"
-        },
-        {
-          "word": "3A",
-          "guess": "DEMAND"
-        },
-        {
           "word": "1D",
-          "guess": "WATER"
+          "guess": "ALIA"
         },
         {
-          "word": "5D",
-          "guess": "ROBYN"
+          "word": "5A",
+          "guess": "KARAN"
         },
         {
           "word": "3D",
-          "guess": "DISCS"
+          "guess": "WARNER"
+        },
+        {
+          "word": "6A",
+          "guess": "FLEMING"
+        },
+        {
+          "word": "8A",
+          "guess": "IPL"
+        },
+        {
+          "word": "4D",
+          "guess": "SAFARI"
         },
         {
           "word": "2D",
@@ -170,28 +170,28 @@
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "4A",
-          "guess": "SYKES"
-        },
-        {
-          "word": "3A",
-          "guess": "DEMAND"
-        },
-        {
           "word": "1D",
-          "guess": "WATER"
+          "guess": "ALIA"
         },
         {
-          "word": "5D",
-          "guess": "ROBYN"
-        },
-        {
-          "word": "2D",
-          "guess": "ENDGAME"
+          "word": "5A",
+          "guess": "KARAN"
         },
         {
           "word": "3D",
-          "guess": "DISCS"
+          "guess": "WARNER"
+        },
+        {
+          "word": "4D",
+          "guess": "SAFARI"
+        },
+        {
+          "word": "8A",
+          "guess": "IPL"
+        },
+        {
+          "word": "2D",
+          "guess": "SIDDIQUE"
         },
         {
           "word": "6A",
@@ -209,28 +209,28 @@
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "4A",
-          "guess": "SYKES"
+          "word": "3D",
+          "guess": "WARNER"
         },
         {
-          "word": "7A",
-          "guess": "ZELENSKYY"
-        },
-        {
-          "word": "3A",
-          "guess": "DEMAND"
+          "word": "5A",
+          "guess": "KARAN"
         },
         {
           "word": "1D",
-          "guess": "WATER"
+          "guess": "ALIA"
         },
         {
-          "word": "5D",
-          "guess": "ROBYN"
+          "word": "8A",
+          "guess": "IPL"
         },
         {
-          "word": "3D",
-          "guess": "DISCS"
+          "word": "4D",
+          "guess": "SAFARI"
+        },
+        {
+          "word": "7A",
+          "guess": "PRICE"
         },
         {
           "word": "2D",

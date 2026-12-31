@@ -2,126 +2,126 @@
   "puzzle_id": "final-3",
   "news_date": "2026-12-30",
   "grid": [
-    "#####F###",
-    "#C###A###",
-    "#H#FIDEL#",
-    "#R#R#E###",
-    "WIGAN#R##",
-    "#S#N##O##",
-    "#TAKING##",
-    "######E##",
-    "###ALONSO"
+    "####K####",
+    "##PARTY##",
+    "####I#A##",
+    "##F#S#S#A",
+    "SMITH#H#W",
+    "##L#N#A#A",
+    "TAMTA#S#R",
+    "######V#D",
+    "#VINICIUS"
   ],
   "words": [
     {
       "id": "1D",
       "direction": "down",
       "row": 1,
-      "col": 6,
-      "answer": "FADE",
-      "clue": "From squelchy, sinister ___ Out to the femme fatale breakbeat of Ongaku, the whole album is a thrill.",
+      "col": 5,
+      "answer": "KRISHNA",
+      "clue": "First name of Mukherjee, who announces separation after 3 years of marriage",
       "topic": "entertainment",
       "source": {
-        "title": "Midwest emo, jazz manouche and innards-wobbling metal: the best old music we discovered in 2026",
-        "url": "https://www.theguardian.com/music/2026/dec/30/the-best-old-music-we-discovered-in-2026",
+        "title": "Krishna Mukherjee announces separation after 3 years of marriage: ‘To new beginnings’",
+        "url": "https://indianexpress.com/article/entertainment/television/krishna-mukherjee-announces-separation-husband-chirag-batliwala-after-3-years-of-marriage-11027091/",
         "published_date": "2026-12-30"
       }
     },
     {
-      "id": "2D",
-      "direction": "down",
-      "row": 2,
-      "col": 2,
-      "answer": "CHRIST",
-      "clue": "Trump as ___ and a robot kicking a child: seven dumb AI moments in 2026",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Trump as Christ and a robot kicking a child: seven dumb AI moments in 2026",
-        "url": "https://www.theguardian.com/technology/2026/dec/30/ai-wrap-2026",
-        "published_date": "2026-12-30"
-      }
-    },
-    {
-      "id": "3A",
+      "id": "2A",
       "direction": "across",
-      "row": 3,
-      "col": 4,
-      "answer": "FIDEL",
-      "clue": "The 41-year-old is the grandson of Raúl Castro, the former president and brother of ___ Castro.",
+      "row": 2,
+      "col": 3,
+      "answer": "PARTY",
+      "clue": "Congress leaders dismiss Samajwadi ___’s offer of 44 seats for UP polls",
       "topic": "current_affairs",
       "source": {
-        "title": "‘The focus on the family is intentional’: the Castros who could be key to how Cuba crisis plays out",
-        "url": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out",
+        "title": "‘A joke’: Congress leaders dismiss Samajwadi Party’s offer of 44 seats for UP polls",
+        "url": "https://indianexpress.com/article/political-pulse/up-alliance-on-brink-samajwadi-party-offers-50-seats-congress-rejects-akhilesh-yadav-priyanka-gandhi-talks-11027242/",
         "published_date": "2026-12-30"
       }
     },
     {
       "id": "3D",
       "direction": "down",
-      "row": 3,
-      "col": 4,
-      "answer": "FRANK",
-      "clue": "A late penalty from Justin Kluivert only rubbed salt in ___’s wounds.",
+      "row": 2,
+      "col": 7,
+      "answer": "YASHASVI",
+      "clue": "Former Indian selector on ___ Jaiswal",
       "topic": "sports",
       "source": {
-        "title": "Bournemouth end winless run to push Crystal Palace deeper into trouble",
-        "url": "https://www.theguardian.com/football/2026/dec/30/crystal-palace-bournemouth-premier-league-match-report",
+        "title": "‘Very hard to ignore him’: Former Indian selector on Yashasvi Jaiswal",
+        "url": "https://indianexpress.com/article/sports/cricket/dilip-vengsarkar-backs-yashasvi-jaiswal-2027-world-cup-vijay-hazare-trophy-11027124/",
         "published_date": "2026-12-30"
       }
     },
     {
-      "id": "4A",
-      "direction": "across",
-      "row": 5,
-      "col": 1,
-      "answer": "WIGAN",
-      "clue": "Share your memories of northern soul and all-nighters at the ___ Casino",
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "FILM",
+      "clue": "The F in CBFC",
       "topic": "entertainment",
       "source": {
-        "title": "Share your memories of northern soul and all-nighters at the Wigan Casino",
-        "url": "https://www.theguardian.com/music/2026/dec/30/share-your-memories-of-northern-soul-and-all-nighters-at-the-wigan-casino",
+        "title": "‘Satluj was released legally, banned illegally,’ says director: ‘It brought Punjab together’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/satluj-was-released-legally-banned-illegally-honey-trehan-brought-punjab-together-11026863/",
         "published_date": "2026-12-30"
       }
     },
     {
       "id": "5D",
       "direction": "down",
-      "row": 5,
-      "col": 7,
-      "answer": "ROGEN",
-      "clue": "Joyce Carol Oates apologises to Seth ___’s mother after calling actor ‘thoroughly unattractive’",
+      "row": 4,
+      "col": 9,
+      "answer": "AWARDS",
+      "clue": "Koffee With Karan’s Koffee ___",
       "topic": "entertainment",
       "source": {
-        "title": "Joyce Carol Oates apologises to Seth Rogen’s mother after calling actor ‘thoroughly unattractive’",
-        "url": "https://www.theguardian.com/film/2026/dec/30/joyce-carol-oates-apology-seth-rogen-mother-the-invite",
+        "title": "Koffee With Karan’s Koffee Awards: Shah Rukh Khan wins despite being a no-show",
+        "url": "https://indianexpress.com/article/entertainment/web-series/koffee-with-karan-koffee-awards-winners-list-shah-rukh-khan-ravi-kishan-ibrahim-ali-khan-kareena-kapoor-11027359/",
         "published_date": "2026-12-30"
       }
     },
     {
       "id": "6A",
       "direction": "across",
-      "row": 7,
-      "col": 2,
-      "answer": "TAKING",
-      "clue": "Bet365 boss receives £276m in pay and dividends, ___ lifetime earnings past £3bn",
-      "topic": "current_affairs",
+      "row": 5,
+      "col": 1,
+      "answer": "SMITH",
+      "clue": "Former South Africa captain Graeme ___",
+      "topic": "sports",
       "source": {
-        "title": "Bet365 boss receives £276m in pay and dividends, taking lifetime earnings past £3bn",
-        "url": "https://www.theguardian.com/business/2026/dec/30/bet365-boss-pay-dividends-earnings-denise-coates-gambling",
+        "title": "Former England cricketer accused of sexual assault and spiking drinks",
+        "url": "https://indianexpress.com/article/sports/cricket/former-england-cricketer-spiking-sexual-assault-file-passed-to-cps-11027219/",
         "published_date": "2026-12-30"
       }
     },
     {
       "id": "7A",
       "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "TAMTA",
+      "clue": "Almora MP Ajay ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "BJP’s big women push for Uttarakhand polls, appoints Ritu Khanduri as campaign panel head",
+        "url": "https://indianexpress.com/article/political-pulse/bjp-women-push-for-uttarakhand-polls-ritu-khanduri-campaign-panel-head-11027053/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
       "row": 9,
-      "col": 4,
-      "answer": "ALONSO",
-      "clue": "The lack of reliability that Xabi ___’s Chelsea have shown, particularly earlier this season, remained untested.",
+      "col": 2,
+      "answer": "VINICIUS",
+      "clue": "Brazilian goalkeeper Diogenes ___ da Silva",
       "topic": "sports",
       "source": {
-        "title": "Moisés Caicedo double sets Chelsea up for dominant win at leaderless Ipswich",
-        "url": "https://www.theguardian.com/football/2026/dec/30/ipswich-chelsea-premier-league-match-report",
+        "title": "Neymar’s teammate Diogenes goes missing after fatal boat accident kills his mother, son",
+        "url": "https://indianexpress.com/article/sports/football/santos-goalkeeper-diogenes-vinicius-missing-brazil-boat-accident-buzios-11027065/",
         "published_date": "2026-12-30"
       }
     }
@@ -131,35 +131,35 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "5D",
-          "guess": "ROGEN"
-        },
-        {
-          "word": "7A",
-          "guess": "ALONSO"
-        },
-        {
-          "word": "6A",
-          "guess": "TAKING"
-        },
-        {
-          "word": "2D",
-          "guess": "CHRIST"
-        },
-        {
-          "word": "3D",
-          "guess": "FRANK"
-        },
-        {
-          "word": "4A",
-          "guess": "WIGAN"
+          "word": "2A",
+          "guess": "PARTY"
         },
         {
           "word": "1D",
+          "guess": "KRISHNA"
+        },
+        {
+          "word": "3D",
+          "guess": "YASHASVI"
+        },
+        {
+          "word": "8A",
+          "guess": "VINICIUS"
+        },
+        {
+          "word": "6A",
+          "guess": "SMITH"
+        },
+        {
+          "word": "5D",
+          "guess": "AWARDS"
+        },
+        {
+          "word": "4D",
           "guess": ""
         },
         {
-          "word": "3A",
+          "word": "7A",
           "guess": ""
         }
       ],
@@ -170,35 +170,35 @@
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "5D",
-          "guess": "ROGEN"
-        },
-        {
-          "word": "6A",
-          "guess": "TAKING"
+          "word": "2A",
+          "guess": "PARTY"
         },
         {
           "word": "1D",
-          "guess": "FADE"
-        },
-        {
-          "word": "2D",
-          "guess": "CHRIST"
-        },
-        {
-          "word": "4A",
-          "guess": "WIGAN"
-        },
-        {
-          "word": "3A",
-          "guess": ""
+          "guess": "KRISHNA"
         },
         {
           "word": "3D",
+          "guess": "YASHASVI"
+        },
+        {
+          "word": "5D",
+          "guess": "AWARDS"
+        },
+        {
+          "word": "4D",
+          "guess": "FILM"
+        },
+        {
+          "word": "6A",
           "guess": ""
         },
         {
           "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
           "guess": ""
         }
       ],
@@ -209,35 +209,35 @@
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "5D",
-          "guess": "ROGEN"
-        },
-        {
-          "word": "6A",
-          "guess": "TAKING"
-        },
-        {
-          "word": "2D",
-          "guess": "CHRIST"
-        },
-        {
-          "word": "3A",
-          "guess": "FIDEL"
-        },
-        {
-          "word": "4A",
-          "guess": "WIGAN"
-        },
-        {
           "word": "1D",
-          "guess": ""
+          "guess": "KRISHNA"
+        },
+        {
+          "word": "2A",
+          "guess": "PARTY"
         },
         {
           "word": "3D",
-          "guess": ""
+          "guess": "YASHASVI"
+        },
+        {
+          "word": "5D",
+          "guess": "AWARDS"
         },
         {
           "word": "7A",
+          "guess": "TAMTA"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
           "guess": ""
         }
       ],

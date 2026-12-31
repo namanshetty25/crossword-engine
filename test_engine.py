@@ -1,82 +1,156 @@
+import hashlib
 import json
+from pathlib import Path
 import re
 import unittest
-from pathlib import Path
 
 from check_puzzle import check
-from engine import Creator, evaluate
-from player import LIMITS, Slot, play, reader
+from engine import Creator, evaluate, load, scores, KINDS
+from player import LIMITS, Slot, play, reader, reading, index_text
 
 
-class Tests(unittest.TestCase):
+def read(path):
+    return json.loads(Path(path).read_bytes())
+
+
+class PlayerTests(unittest.TestCase):
     def test_access(self):
-        news = [dict(topic=p[:-4], title="headline", body=p) for p in LIMITS]
+        articles = [
+            dict(
+                topic=p[:-4],
+                reading=dict(headline=["title"], body=[[p]]),
+                options="hidden",
+            )
+            for p in LIMITS
+        ]
         for p in LIMITS:
-            texts = list(reader(news, p))
-            self.assertEqual(texts.count("headline"), 3)
-            self.assertEqual(set(texts), {"headline", p})
+            texts = list(reader(articles, p))
+            self.assertEqual(texts.count(["title"]), 3)
+            self.assertEqual([x for x in texts if x != ["title"]], [[p]])
+        self.assertEqual(set(Slot.__dataclass_fields__), {"id", "clue", "cells"})
 
-    def test_stop(self):
+    def test_consecutive_misses(self):
+        slots = [
+            Slot(str(i), "Find the unknown", ((i, 0), (i, 1), (i, 2))) for i in range(8)
+        ]
         for limit in LIMITS.values():
-            slots = [
-                Slot(str(i), "Find ___ here", ((i, 0), (i, 1), (i, 2)))
-                for i in range(8)
-            ]
             result = play(slots, [], limit, lambda w, g: False)
             self.assertTrue(result["gave_up"])
             self.assertEqual(len(result["attempts"]), limit)
 
-    def test_feedback_changes_plan(self):
-        c = Creator()
-        before = c.plan()
-        plays = [
-            dict(
-                persona=p,
-                attempts=[dict(word="A", guess="WIN"), dict(word="B", guess="")],
-            )
-            for p in LIMITS
-        ]
-        c.update({"A": "headline", "B": "sports"}, plays, {"A": "WIN", "B": "LOSS"})
-        self.assertNotEqual(before, c.plan())
+    def test_crossing_and_reset(self):
+        a = Slot("1A", "Red fruit", ((0, 0), (0, 1), (0, 2), (0, 3)))
+        b = Slot("2D", "River bank", ((0, 1), (1, 1), (2, 1), (3, 1)))
+        contexts = [index_text(s) for s in ["River bank Lake Ford", "Red fruit Plum"]]
+        # LAKE and FORD tie until PLUM confirms the L.
+        first = play([b, a], contexts, 3, lambda w, g: g in {"LAKE", "PLUM"})
+        self.assertEqual([r["guess"] for r in first["attempts"]], ["PLUM", "LAKE"])
+        second = play([b], contexts, 3, lambda w, g: False)
+        self.assertEqual(second["attempts"][0]["guess"], "")
 
-    def test_puzzles(self):
-        files = list(Path("output").glob("round-*.json")) + list(
-            Path("output").glob("final-*.json")
+    def test_reject_unconfirmed_crossing(self):
+        slots = [
+            Slot("A", "River bank", tuple(range(4))),
+            Slot("B", "Red fruit", tuple(range(4))),
+        ]
+        answers = play(
+            slots,
+            [index_text("River bank Lake Ford"), index_text("Red fruit Plum")],
+            3,
+            lambda w, g: False,
         )
-        self.assertEqual(len(files), 8)
-        manifest = json.loads(Path("sources.json").read_text(encoding="utf8"))
-        dates = set()
-        for f in files:
-            puzzle = json.loads(f.read_text(encoding="utf8"))
+        self.assertEqual(answers["attempts"][-1]["guess"], "")
+
+
+class ExperimentTests(unittest.TestCase):
+    def test_sensitivity(self):
+        plans = []
+        for winner in ("headline", "sports"):
+            learner = Creator()
+            plays = [
+                dict(
+                    persona=p,
+                    attempts=[
+                        dict(word=k, guess="OK" if k == winner else "") for k in KINDS
+                    ],
+                )
+                for p in LIMITS
+            ]
+            learner.update({k: k for k in KINDS}, plays, {k: "OK" for k in KINDS})
+            plans.append(learner.plan())
+        self.assertGreater(plans[0][0], plans[1][0])
+        self.assertGreater(plans[1][1], plans[0][1])
+
+    def test_outputs(self):
+        manifest = {a["url"]: a for a in read("sources.json")}
+        days = sorted(Path("snapshot").glob("*.json.gz"))
+        self.assertEqual(len(days), 8)
+        creator = Creator()
+        log = read("output/improvement_log.json")
+        comparison = read("output/comparison.json")
+        self.assertEqual((len(log), len(comparison)), (5, 3))
+        used = set()
+        for i, day in enumerate(days):
+            news = load(day)
+            for a in news:
+                self.assertEqual(manifest[a["url"]]["published_date"], day.name[:10])
+                self.assertEqual(manifest[a["url"]]["topic"], a["topic"])
+                self.assertNotIn(a["url"], used)
+                used.add(a["url"])
+            pid = f"round-{i+1}" if i < 5 else f"final-{i-4}"
+            puzzle = read(f"output/{pid}.json")
             self.assertEqual(check(puzzle), [])
-            dates.add(puzzle["news_date"])
+            self.assertEqual(puzzle["puzzle_id"], pid)
+            self.assertEqual(puzzle["news_date"], day.name[:10])
             answers = {w["answer"] for w in puzzle["words"]}
-            cache = Path("cache", puzzle["news_date"] + ".json")
-            if cache.exists():
-                news = json.loads(cache.read_text(encoding="utf8"))
-                expected = puzzle["plays"]
-                evaluate(puzzle, news)
-                self.assertEqual(expected, puzzle["plays"])
+            self.assertEqual(len({w["source"]["url"] for w in puzzle["words"]}), 8)
+            self.assertEqual(len({a.rstrip("S") for a in answers}), 8)
+            types = {}
             for w in puzzle["words"]:
                 self.assertFalse(answers & set(re.findall("[A-Z]+", w["clue"].upper())))
-                self.assertTrue(
-                    any(
-                        all(a[k] == v for k, v in w["source"].items())
-                        and a["topic"] == w["topic"]
-                        for a in manifest
-                    )
+                row = next(a for a in news if a["url"] == w["source"]["url"])
+                self.assertEqual(w["source"], {k: row[k] for k in w["source"]})
+                self.assertEqual(w["topic"], row["topic"])
+                opt = next(
+                    o
+                    for o in row["options"]
+                    if o["answer"] == w["answer"] and o["clue"] == w["clue"]
                 )
-                if cache.exists():
-                    article = next(a for a in news if a["url"] == w["source"]["url"])
+                self.assertIn(w["answer"], opt["evidence"].upper())
+                types[w["id"]] = "headline" if opt["headline"] else w["topic"]
+            expected = puzzle["plays"]
+            key = evaluate(puzzle, news)
+            self.assertEqual(expected, puzzle["plays"])
+            if i < 5:
+                self.assertEqual(log[i]["before"], dict(zip(KINDS, creator.plan())))
+                self.assertEqual(log[i]["solved"], scores(puzzle))
+                self.assertEqual(log[i]["types"], types)
+                creator.update(types, expected, key)
+                self.assertEqual(log[i]["after"], dict(zip(KINDS, creator.plan())))
+            else:
+                self.assertEqual(comparison[i - 5]["learned"], scores(puzzle))
+        self.assertEqual(used, set(manifest))
 
-                    def clean(s):
-                        return re.sub(r"\s+", "", s.replace("\u200b", "")).lower()
-
+    @unittest.skipUnless(
+        Path("cache/news/2026-12-14.json").exists(),
+        "Optional publisher downloads absent",
+    )
+    def test_original_evidence(self):
+        manifest = {a["url"]: a for a in read("sources.json")}
+        for day in sorted(Path("snapshot").glob("*.json.gz")):
+            original = read(Path("cache/news", day.stem))
+            for a, source in zip(load(day), original, strict=True):
+                self.assertEqual(a["url"], source["url"])
+                raw = source["title"] + "\n" + source["body"]
+                self.assertEqual(
+                    hashlib.sha256(raw.encode()).hexdigest(),
+                    manifest[a["url"]]["sha256"],
+                )
+                self.assertEqual(a["reading"], reading(source))
+                for opt in a["options"]:
                     self.assertIn(
-                        clean(w["clue"].replace("___", w["answer"])),
-                        clean(article["title"] + " " + article["body"]),
+                        opt["evidence"], source["title" if opt["headline"] else "body"]
                     )
-        self.assertEqual(len(dates), 8)
 
 
 if __name__ == "__main__":

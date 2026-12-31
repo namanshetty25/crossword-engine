@@ -1,128 +1,128 @@
 {
   "puzzle_id": "final-2",
-  "news_date": "2026-12-22",
+  "news_date": "2026-12-24",
   "grid": [
-    "###D#####",
-    "ROYAL####",
-    "U##V#####",
-    "S#MILES##",
-    "S##D##M##",
-    "O###M#I##",
-    "###WALTON",
-    "####T#H##",
-    "##CITY###"
+    "SUPER###C",
+    "####AWAMI",
+    "####N#G#N",
+    "####A#A#E",
+    "##SQUERI#",
+    "##I#T#K##",
+    "##N###A##",
+    "##G###R##",
+    "FAHADH###"
   ],
   "words": [
     {
-      "id": "1D",
-      "direction": "down",
-      "row": 1,
-      "col": 4,
-      "answer": "DAVID",
-      "clue": "Mr Irrelevant review – ___ Corenswet sports drama has heft and heart",
-      "topic": "entertainment",
-      "source": {
-        "title": "Mr Irrelevant review – David Corenswet sports drama has heft and heart",
-        "url": "https://www.theguardian.com/film/2026/dec/22/mr-irrelevant-movie-review-david-corenswet",
-        "published_date": "2026-12-22"
-      }
-    },
-    {
-      "id": "2A",
+      "id": "1A",
       "direction": "across",
-      "row": 2,
+      "row": 1,
       "col": 1,
-      "answer": "ROYAL",
-      "clue": "MPs call in ___ Mail bosses to address ‘national scandal’ of very late deliveries",
-      "topic": "current_affairs",
+      "answer": "SUPER",
+      "clue": "The S in PSL",
+      "topic": "sports",
       "source": {
-        "title": "MPs call in Royal Mail bosses to address ‘national scandal’ of very late deliveries",
-        "url": "https://www.theguardian.com/business/2026/dec/22/mps-call-in-royal-mail-bosses-to-address-national-scandal-of-very-late-deliveries",
-        "published_date": "2026-12-22"
+        "title": "David Warner likely to move to PSL, could replace Rizwan as Pindiz captain",
+        "url": "https://indianexpress.com/article/sports/cricket/david-warner-pakistan-super-league-replace-rizwan-pindiz-11019695/",
+        "published_date": "2026-12-24"
       }
     },
     {
       "id": "2D",
       "direction": "down",
-      "row": 2,
-      "col": 1,
-      "answer": "RUSSO",
-      "clue": "The Avengers director Joe ___ referenced Henriksen’s Aliens role in a post remembering the actor.",
+      "row": 1,
+      "col": 5,
+      "answer": "RANAUT",
+      "clue": "Surname of Kangana, who praises ‘beautiful’ Shraddha Kapoor’s performance in Eetha",
       "topic": "entertainment",
       "source": {
-        "title": "James Cameron, Ben Stiller and more pay tribute to Lance Henriksen: ‘He always inspired me’",
-        "url": "https://www.theguardian.com/film/2026/dec/22/lance-henriksen-tributes-james-cameron-ben-stiller",
-        "published_date": "2026-12-22"
+        "title": "‘Your time is now my friend’: Kangana Ranaut praises ‘beautiful’ Shraddha Kapoor’s performance in Eetha",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/kangana-ranaut-praises-beautiful-shraddha-kapoors-performance-in-eetha-11020076/",
+        "published_date": "2026-12-24"
       }
     },
     {
-      "id": "3A",
-      "direction": "across",
-      "row": 4,
-      "col": 3,
-      "answer": "MILES",
-      "clue": "Memphis football player Xavier ___ dies after medical emergency at team facility",
-      "topic": "sports",
-      "source": {
-        "title": "Memphis football player Xavier Miles dies after medical emergency at team facility",
-        "url": "https://www.theguardian.com/sport/2026/dec/22/xavier-miles-university-of-memphis-football-dies",
-        "published_date": "2026-12-22"
-      }
-    },
-    {
-      "id": "4D",
+      "id": "3D",
       "direction": "down",
-      "row": 4,
-      "col": 7,
-      "answer": "SMITH",
-      "clue": "Flying Scotsman Gary Anderson steamrolls Michael ___ in battle of former champions",
-      "topic": "sports",
+      "row": 1,
+      "col": 9,
+      "answer": "CINE",
+      "clue": "The C in FWICE",
+      "topic": "entertainment",
       "source": {
-        "title": "Flying Scotsman Gary Anderson steamrolls Michael Smith in battle of former champions",
-        "url": "https://www.theguardian.com/sport/2026/dec/22/darts-pdc-world-championship-round-two-gary-anderson-beats-michael-smith",
-        "published_date": "2026-12-22"
+        "title": "‘Ridiculous to ask for apology’: Raees director, Sayani Gupta on Naseeruddin Shah-Dhurandhar row",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/naseeruddin-shah-dhurandhar-controversy-raees-director-rahul-dholakia-sayani-gupta-react-11019850/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 2,
+      "col": 5,
+      "answer": "AWAMI",
+      "clue": "Bangladesh prosecutor urges India to arrest ___ League fugitives",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Sheikh Hasina return: Bangladesh prosecutor urges India to arrest Awami League fugitives",
+        "url": "https://indianexpress.com/article/world/bangladesh-ict-prosecutor-urges-india-arrest-sheikh-hasina-extradition-dhaka-return-threat-11020030/",
+        "published_date": "2026-12-24"
       }
     },
     {
       "id": "5D",
       "direction": "down",
-      "row": 6,
-      "col": 5,
-      "answer": "MATT",
-      "clue": "At Adelaide, New Zealand also had a second-string attack, with ___ Henry, Kyle Jamieson and Will O’Rourke all injured.",
+      "row": 2,
+      "col": 7,
+      "answer": "AGARKAR",
+      "clue": "Who opens up on why Suryakumar Yadav was dropped after T20 World Cup win?",
       "topic": "sports",
       "source": {
-        "title": "England feel different with Stokes in Australian crowds rather than on South African pitches",
-        "url": "https://www.theguardian.com/sport/2026/dec/22/england-feel-different-ben-stokes-joe-root-cricket-south-africa",
-        "published_date": "2026-12-22"
+        "title": "Agarkar opens up on why Suryakumar Yadav was dropped after T20 World Cup win",
+        "url": "https://indianexpress.com/article/sports/cricket/ajit-agarkar-reasons-suryakumar-yadav-drop-india-t20-world-cup-11020058/",
+        "published_date": "2026-12-24"
       }
     },
     {
       "id": "6A",
       "direction": "across",
-      "row": 7,
-      "col": 4,
-      "answer": "WALTON",
-      "clue": "When a hospital in Fort ___, Florida, introduced a new AI tool to set schedules for nurses, it wreaked havoc.",
+      "row": 5,
+      "col": 3,
+      "answer": "SQUERI",
+      "clue": "American Express CEO Steve ___",
       "topic": "current_affairs",
       "source": {
-        "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
-        "url": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
-        "published_date": "2026-12-22"
+        "title": "American Express CEO sued by bodyguard over alleged racist remarks about Indians, Jews",
+        "url": "https://indianexpress.com/article/world/american-express-ceo-steve-squeri-sued-by-bodyguard-racist-sexist-remarks-indians-lawsuit-11020082/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 3,
+      "answer": "SINGH",
+      "clue": "Surname of Prabhsimran, who will keep wickets in the second innings",
+      "topic": "sports",
+      "source": {
+        "title": "Why did Kishan not come out to the field during India vs Sri Lanka 2nd innings",
+        "url": "https://indianexpress.com/article/sports/cricket/ishan-kishan-injury-back-spasms-india-sri-lanka-cuttack-11020102/",
+        "published_date": "2026-12-24"
       }
     },
     {
       "id": "7A",
       "direction": "across",
       "row": 9,
-      "col": 3,
-      "answer": "CITY",
-      "clue": "Manchester ___ and Liverpool are in the top four despite ranking 17th and 20th respectively for distance difference.",
-      "topic": "sports",
+      "col": 1,
+      "answer": "FAHADH",
+      "clue": "First name of Faasil, who is at mercy of a mysterious caller in C Prem Kumar’s thriller",
+      "topic": "entertainment",
       "source": {
-        "title": "Miles better? The running data that could help Premier League teams go the distance",
-        "url": "https://www.theguardian.com/football/2026/dec/22/miles-better-the-running-data-that-could-help-premier-league-teams-go-the-distance",
-        "published_date": "2026-12-22"
+        "title": "Asareeri trailer: Fahadh Faasil is at mercy of a mysterious caller in C Prem Kumar’s thriller",
+        "url": "https://indianexpress.com/article/entertainment/tamil/asareeri-trailer-fahadh-faasil-is-at-mercy-of-a-mysterious-caller-in-c-prem-kumars-thriller-11020067/",
+        "published_date": "2026-12-24"
       }
     }
   ],
@@ -131,31 +131,31 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "4D",
-          "guess": "SMITH"
-        },
-        {
-          "word": "5D",
-          "guess": "MATT"
-        },
-        {
-          "word": "3A",
-          "guess": "MILES"
-        },
-        {
-          "word": "1D",
-          "guess": "DAVID"
-        },
-        {
-          "word": "2A",
-          "guess": "ROYAL"
+          "word": "6D",
+          "guess": "SINGH"
         },
         {
           "word": "7A",
-          "guess": "CITY"
+          "guess": "FAHADH"
+        },
+        {
+          "word": "4A",
+          "guess": "AWAMI"
         },
         {
           "word": "2D",
+          "guess": "RANAUT"
+        },
+        {
+          "word": "5D",
+          "guess": "AGARKAR"
+        },
+        {
+          "word": "1A",
+          "guess": "SUPER"
+        },
+        {
+          "word": "3D",
           "guess": ""
         },
         {
@@ -170,27 +170,27 @@
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "4D",
-          "guess": "SMITH"
+          "word": "7A",
+          "guess": "FAHADH"
+        },
+        {
+          "word": "4A",
+          "guess": "AWAMI"
         },
         {
           "word": "2D",
-          "guess": "RUSSO"
-        },
-        {
-          "word": "3A",
-          "guess": "MILES"
-        },
-        {
-          "word": "1D",
-          "guess": "DAVID"
-        },
-        {
-          "word": "2A",
-          "guess": "ROYAL"
+          "guess": "RANAUT"
         },
         {
           "word": "5D",
+          "guess": "AGARKAR"
+        },
+        {
+          "word": "3D",
+          "guess": "CINE"
+        },
+        {
+          "word": "1A",
           "guess": ""
         },
         {
@@ -198,7 +198,7 @@
           "guess": ""
         },
         {
-          "word": "7A",
+          "word": "6D",
           "guess": ""
         }
       ],
@@ -209,35 +209,35 @@
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "4D",
-          "guess": "SMITH"
+          "word": "7A",
+          "guess": "FAHADH"
         },
         {
           "word": "6A",
-          "guess": "WALTON"
-        },
-        {
-          "word": "3A",
-          "guess": "MILES"
-        },
-        {
-          "word": "1D",
-          "guess": "DAVID"
-        },
-        {
-          "word": "2A",
-          "guess": "ROYAL"
+          "guess": "SQUERI"
         },
         {
           "word": "2D",
-          "guess": ""
+          "guess": "RANAUT"
+        },
+        {
+          "word": "4A",
+          "guess": "AWAMI"
         },
         {
           "word": "5D",
+          "guess": "AGARKAR"
+        },
+        {
+          "word": "1A",
           "guess": ""
         },
         {
-          "word": "7A",
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
           "guess": ""
         }
       ],

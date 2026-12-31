@@ -1,6 +1,7 @@
 """Turn articles into separate linguistic evidence and reader indexes."""
 
 import argparse
+from collections import Counter
 import gzip
 import json
 from pathlib import Path
@@ -56,10 +57,11 @@ def questions(doc, headline):
         not text
         or not text[0].isupper()
         or re.search(
-            r'[“”"…;|?!]|\b(?:congratulations|soon|then|he|she|they|him|them|their|we|it|i|this|these|here|there|you|our|also|meanwhile|according|however|earlier|watch|then|that|another|definitely|reportedly|former teammate)\b',
+            r'[“”"…;|?!]|\b(?:soon|then|he|she|they|him|them|their|we|it|i|this|these|here|there|you|our|also|meanwhile|according|however|earlier|watch|then|that|another|definitely|reportedly|former teammate|aka|her|his|congratulations)\b',
             text,
             re.I,
         )
+        or re.search(r"\.\s+[A-Z]|,\s+(?:chose|said|says|adds|added|told)\b", text)
         or text.count("‘") > text.count("’")
         or "(" in text
         or ")" in text
@@ -114,7 +116,9 @@ def questions(doc, headline):
                     yield ent[
                         0
                     ].text, f"First name of {ent[1].text}, who {tail}", "first", 4.3
-            elif len(ent) == 1:
+            elif len(ent) == 1 and any(
+                t.ent_type_ in ("ORG", "GPE", "PERSON") for t in doc[ent.end :]
+            ):
                 yield ent.text, f"Who {tail}?", "who", 4.9
         if (
             len(ent) == 1
@@ -127,7 +131,23 @@ def questions(doc, headline):
 
     # Invert a simple active sentence ending in a place.
     for ent in doc.ents:
-        if ent.label_ not in ("GPE", "LOC") or len(ent) != 1 or not valid(ent.text):
+        if (
+            root.lemma_
+            not in {
+                "visit",
+                "meet",
+                "open",
+                "host",
+                "arrive",
+                "win",
+                "launch",
+                "hold",
+                "build",
+            }
+            or ent.label_ not in ("GPE", "LOC")
+            or len(ent) != 1
+            or not valid(ent.text)
+        ):
             continue
         if (
             ent.end_char != len(text)
@@ -228,7 +248,26 @@ def roles(text):
             and text[m.end() + 1 : m.end() + 2].isupper()
         ):
             continue
-        yield last, f"{role} {first} ___", m[0]
+        prefix = re.search(
+            r"\b(?:former|ex|then|acting|interim|outgoing|incoming) $",
+            text[: m.start()],
+            re.I,
+        )
+        suffix = re.match(r" (?:da|de|dos|van|von|del|di) [A-Z][a-z]+", text[m.end() :])
+        start = prefix.start() if prefix else m.start()
+        end = m.end() + (suffix.end() if suffix else 0)
+        clue = text[start : m.start(3)] + "___" + text[m.end() : end]
+        yield last, clue[0].upper() + clue[1:], text[start:end]
+
+
+def suspicious(word, counts):
+    """Drop isolated transpositions of common spellings, without guessing a correction."""
+    w = word.lower()
+    if counts[w] > 1 or len(w) < 4:
+        return False
+    return any(
+        counts[w[:i] + w[i : i + 2][::-1] + w[i + 2 :]] >= 2 for i in range(len(w) - 1)
+    )
 
 
 def extract(article, docs):
@@ -305,7 +344,11 @@ def extract(article, docs):
                 quality=round(4.8 - 0.2 * abs(len(word) - 5), 2),
                 evidence=m[0],
             )
-    best = sorted(options.values(), key=lambda a: -a["quality"])
+    counts = Counter(words(article["title"] + " " + article["body"]))
+    best = sorted(
+        (o for o in options.values() if not suspicious(o["answer"], counts)),
+        key=lambda a: -a["quality"],
+    )
     return [
         c
         for flag in (True, False)

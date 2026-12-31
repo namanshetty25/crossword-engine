@@ -2,70 +2,70 @@
   "puzzle_id": "round-3",
   "news_date": "2026-12-16",
   "grid": [
-    "MUSEUM###",
-    "##P######",
-    "##R######",
-    "A#I#J####",
-    "SANTA#B##",
-    "L#G#PEAK#",
-    "A#E#A#Q##",
-    "N#RANGE##",
-    "######R##"
+    "I########",
+    "N##S#####",
+    "D#KINGS##",
+    "I##V##I##",
+    "A#PATANI#",
+    "N#A###G##",
+    "SHRADDHA#",
+    "##I######",
+    "##SONNY##"
   ],
   "words": [
     {
-      "id": "1A",
-      "direction": "across",
+      "id": "1D",
+      "direction": "down",
       "row": 1,
       "col": 1,
-      "answer": "MUSEUM",
-      "clue": "A pair of comedy villains, one British, one Greek, stand in the British ___ in front of the Parthenon marbles.",
-      "topic": "entertainment",
+      "answer": "INDIANS",
+      "clue": "Two ___ arrested in US over $200 million Nvidia chip theft",
+      "topic": "current_affairs",
       "source": {
-        "title": "Bookish: The Crown of Destiny review – silly crime-solving fun with crypts, codes … and a fatal crossword feud",
-        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/16/bookish-the-crown-of-destiny-review-mark-gatiss",
+        "title": "Two Indians arrested in US over $200 million Nvidia chip theft",
+        "url": "https://indianexpress.com/article/world/indian-nationals-arrested-southern-california-200-million-stolen-nvidia-chips-11009047/",
         "published_date": "2026-12-16"
       }
     },
     {
       "id": "2D",
       "direction": "down",
-      "row": 1,
-      "col": 3,
-      "answer": "SPRINGER",
-      "clue": "Niko ___, the 30th seed, survived a scare to overcome Tom Bissell 3-2.",
-      "topic": "sports",
+      "row": 2,
+      "col": 4,
+      "answer": "SIVA",
+      "clue": "Devara director Koratala ___",
+      "topic": "entertainment",
       "source": {
-        "title": "Humphries takes first step on PDC World Darts collision course with Littler",
-        "url": "https://www.theguardian.com/sport/2026/dec/16/humphries-takes-first-step-on-pdc-world-darts-collision-course-with-littler",
+        "title": "Dada trailer: Nandamuri Balakrishna promises high-octane action set in 1980s Bombay",
+        "url": "https://indianexpress.com/article/entertainment/telugu/dada-trailer-nandamuri-balakrishna-promises-high-octane-action-set-in-1980s-bombay-11008939/",
         "published_date": "2026-12-16"
       }
     },
     {
-      "id": "3D",
-      "direction": "down",
-      "row": 4,
-      "col": 1,
-      "answer": "ASLAN",
-      "clue": "The lion, the witch and the Woodbines: why does Meryl Streep’s ___ sound like she’s on 60 a day?",
-      "topic": "entertainment",
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "KINGS",
+      "clue": "The K in CSK",
+      "topic": "sports",
       "source": {
-        "title": "The lion, the witch and the Woodbines: why does Meryl Streep’s Aslan sound like she’s on 60 a day?",
-        "url": "https://www.theguardian.com/film/2026/dec/16/the-magicians-nephew-meryl-streep-voice-aslan-lion-the-witch-and-the-wardobe",
+        "title": "IPL 2027 Auction: Owners’ day out in Goa",
+        "url": "https://indianexpress.com/article/sports/cricket/ipl-auction-2027-rcb-csk-mi-kkr-lsg-gt-pbks-dc-rr-srh-takeaways-11008993/",
         "published_date": "2026-12-16"
       }
     },
     {
       "id": "4D",
       "direction": "down",
-      "row": 4,
-      "col": 5,
-      "answer": "JAPAN",
-      "clue": "Bach Collegium ___’s exhilarating, dancing Messiah is small but perfectly formed",
-      "topic": "entertainment",
+      "row": 3,
+      "col": 7,
+      "answer": "SINGH",
+      "clue": "Former CBI director Joginder ___",
+      "topic": "current_affairs",
       "source": {
-        "title": "Bach Collegium Japan’s exhilarating, dancing Messiah is small but perfectly formed",
-        "url": "https://www.theguardian.com/music/2026/dec/16/bach-collegium-japan-messiah-barbican-review-masaaki-suzuki",
+        "title": "New JD(U) chief Sanjay Jha: ‘Tough to step into Nitish’s shoes… Nishant has to lead the party’",
+        "url": "https://indianexpress.com/article/political-pulse/sanjay-jha-jdu-president-nishant-kumar-nitish-succession-11008648/",
         "published_date": "2026-12-16"
       }
     },
@@ -73,55 +73,55 @@
       "id": "5A",
       "direction": "across",
       "row": 5,
-      "col": 1,
-      "answer": "SANTA",
-      "clue": "Unrivaled heads west as ___ Monica OKs 15-year deal for women’s 3x3 league",
-      "topic": "sports",
+      "col": 3,
+      "answer": "PATANI",
+      "clue": "Disha ___ recalls visiting ‘close friend’ Tiger Shroff after firing incident",
+      "topic": "entertainment",
       "source": {
-        "title": "Unrivaled heads west as Santa Monica OKs 15-year deal for women’s 3x3 league",
-        "url": "https://www.theguardian.com/sport/2026/dec/16/unrivaled-womens-basketball-santa-monica-miami-move",
+        "title": "‘Love doesn’t fade’: Disha Patani recalls visiting ‘close friend’ Tiger Shroff after firing incident",
+        "url": "https://indianexpress.com/article/entertainment/web-series/disha-patani-visiting-close-friend-tiger-shroff-after-firing-incident-love-doesnt-fade-11008822/",
         "published_date": "2026-12-16"
       }
     },
     {
-      "id": "6D",
+      "id": "5D",
       "direction": "down",
       "row": 5,
-      "col": 7,
-      "answer": "BAQER",
-      "clue": "In May, US authorities charged Mohammad ___ Saad Dawood al-Saadi, an Iraqi national, with terrorism.",
-      "topic": "current_affairs",
+      "col": 3,
+      "answer": "PARIS",
+      "clue": "Imane Khelif, two years after ___ Olympics controversy, wins first professional bout",
+      "topic": "sports",
       "source": {
-        "title": "Canada spy chief says Iran probably behind attacks on synagogues and US consulate",
-        "url": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china",
+        "title": "Imane Khelif, two years after Paris Olympics controversy, wins first professional bout",
+        "url": "https://indianexpress.com/article/sports/imane-khelif-pro-debut-knockout-elsa-hemat-gender-controversy-11008464/",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "SHRADDHA",
+      "clue": "___ Kapoor celebrates Eetha’s Rs 129 cr box office",
+      "topic": "entertainment",
+      "source": {
+        "title": "Shraddha Kapoor celebrates Eetha’s Rs 129 cr box office: ‘Getting respect as an actor’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/shraddha-kapoor-eetha-rs-129-cr-box-office-success-getting-respect-as-an-actor-11008740/",
         "published_date": "2026-12-16"
       }
     },
     {
       "id": "7A",
       "direction": "across",
-      "row": 6,
-      "col": 5,
-      "answer": "PEAK",
-      "clue": "___ South Africa pose daunting test for Fleming’s red-ball coaching bow with England",
+      "row": 9,
+      "col": 3,
+      "answer": "SONNY",
+      "clue": "___ Baker, IPL’s second costliest buy",
       "topic": "sports",
       "source": {
-        "title": "Peak South Africa pose daunting test for Fleming’s red-ball coaching bow with England",
-        "url": "https://www.theguardian.com/sport/2026/dec/16/peak-south-africa-stephen-fleming-england-first-test",
-        "published_date": "2026-12-16"
-      }
-    },
-    {
-      "id": "8A",
-      "direction": "across",
-      "row": 8,
-      "col": 3,
-      "answer": "RANGE",
-      "clue": "The ___, Homebase and Wilko hit by cybersecurity incident",
-      "topic": "current_affairs",
-      "source": {
-        "title": "The Range, Homebase and Wilko hit by cybersecurity incident",
-        "url": "https://www.theguardian.com/business/2026/dec/16/the-range-homebase-and-wilko-hit-by-cybersecurity-incident",
+        "title": "Sonny Baker, IPL’s second costliest buy: how The Hundred became a feeder league",
+        "url": "https://indianexpress.com/article/sports/cricket/sonny-baker-ipl-second-costliest-buy-hundred-feeder-league-11008978/",
         "published_date": "2026-12-16"
       }
     }
@@ -131,35 +131,35 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "3D",
-          "guess": "ASLAN"
+          "word": "5D",
+          "guess": "PARIS"
         },
         {
           "word": "5A",
-          "guess": "SANTA"
+          "guess": "PATANI"
         },
         {
-          "word": "4D",
-          "guess": "JAPAN"
-        },
-        {
-          "word": "2D",
-          "guess": "SPRINGER"
-        },
-        {
-          "word": "8A",
-          "guess": "RANGE"
+          "word": "6A",
+          "guess": "SHRADDHA"
         },
         {
           "word": "7A",
-          "guess": "PEAK"
+          "guess": "SONNY"
         },
         {
-          "word": "1A",
+          "word": "1D",
+          "guess": "INDIANS"
+        },
+        {
+          "word": "3A",
+          "guess": "KINGS"
+        },
+        {
+          "word": "2D",
           "guess": ""
         },
         {
-          "word": "6D",
+          "word": "4D",
           "guess": ""
         }
       ],
@@ -170,35 +170,35 @@
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "1A",
-          "guess": "MUSEUM"
-        },
-        {
-          "word": "3D",
-          "guess": "ASLAN"
+          "word": "5D",
+          "guess": "PARIS"
         },
         {
           "word": "5A",
-          "guess": "SANTA"
+          "guess": "PATANI"
         },
         {
-          "word": "4D",
-          "guess": "JAPAN"
-        },
-        {
-          "word": "8A",
-          "guess": "RANGE"
+          "word": "6A",
+          "guess": "SHRADDHA"
         },
         {
           "word": "7A",
-          "guess": "PEAK"
+          "guess": "SONNY"
         },
         {
           "word": "2D",
+          "guess": "SIVA"
+        },
+        {
+          "word": "1D",
+          "guess": "INDIANS"
+        },
+        {
+          "word": "3A",
           "guess": ""
         },
         {
-          "word": "6D",
+          "word": "4D",
           "guess": ""
         }
       ],
@@ -209,35 +209,35 @@
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "3D",
-          "guess": "ASLAN"
-        },
-        {
-          "word": "6D",
-          "guess": "BAQER"
+          "word": "5D",
+          "guess": "PARIS"
         },
         {
           "word": "5A",
-          "guess": "SANTA"
+          "guess": "PATANI"
         },
         {
-          "word": "4D",
-          "guess": "JAPAN"
-        },
-        {
-          "word": "8A",
-          "guess": "RANGE"
+          "word": "6A",
+          "guess": "SHRADDHA"
         },
         {
           "word": "7A",
-          "guess": "PEAK"
+          "guess": "SONNY"
         },
         {
-          "word": "1A",
-          "guess": ""
+          "word": "4D",
+          "guess": "SINGH"
+        },
+        {
+          "word": "1D",
+          "guess": "INDIANS"
         },
         {
           "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
           "guess": ""
         }
       ],

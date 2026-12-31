@@ -2,15 +2,15 @@
   "puzzle_id": "round-4",
   "news_date": "2026-12-17",
   "grid": [
-    "#O#######",
-    "#L#######",
-    "MIDDLE###",
-    "#V####T#L",
-    "#I##TRIBE",
-    "WATER#M#A",
-    "####U#E#G",
-    "##JAMES#U",
-    "####P###E"
+    "#P#####W#",
+    "#U#MARCO#",
+    "#T#E###R#",
+    "HIGH#R#L#",
+    "#N#T#U#D#",
+    "##MARSH##",
+    "#####S###",
+    "#PINTO###",
+    "#########"
   ],
   "words": [
     {
@@ -18,82 +18,82 @@
       "direction": "down",
       "row": 1,
       "col": 2,
-      "answer": "OLIVIA",
-      "clue": "Community was the central theme of ___ Rodrigo ’s own politically driven spectacle this year.",
-      "topic": "entertainment",
+      "answer": "PUTIN",
+      "clue": "Russian President Vladimir ___",
+      "topic": "current_affairs",
       "source": {
-        "title": "Neutrality is a cop-out: why 2026 was the year for politically aware pop music",
-        "url": "https://www.theguardian.com/music/2026/dec/17/2026-politics-pop-music",
+        "title": "Modi-Meloni selfie, Trump’s ‘sexist’ joke: 5 viral moments from G20 summit",
+        "url": "https://indianexpress.com/article/world/g20-summit-miami-viral-moments-donald-trump-narendra-modi-carpet-giorgia-meloni-selfie-tayyip-erdogan-melania-trump-11010199/",
         "published_date": "2026-12-17"
       }
     },
     {
-      "id": "2A",
-      "direction": "across",
-      "row": 3,
-      "col": 1,
-      "answer": "MIDDLE",
-      "clue": "However, global oil and gas prices have fallen back in recent months amid hopes of de-escalation in the ___ East.",
-      "topic": "current_affairs",
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "WORLD",
+      "clue": "Indian men seal historic ___ Squash Team Championships medal",
+      "topic": "sports",
       "source": {
-        "title": "Bank of England leaves interest rates on hold at 4%",
-        "url": "https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy",
+        "title": "Indian men seal historic World Squash Team Championships medal",
+        "url": "https://indianexpress.com/article/sports/india-men-world-squash-team-championships-medal-confirm-11010462/",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 4,
+      "answer": "MARCO",
+      "clue": "Punjab Kings set to take legal action against ___ Jansen after late IPL 2027 exit",
+      "topic": "sports",
+      "source": {
+        "title": "Punjab Kings set to take legal action against Marco Jansen after late IPL 2027 exit",
+        "url": "https://indianexpress.com/article/sports/cricket/punjab-kings-legal-action-marco-jansen-ipl-retirement-ness-wadia-11010382/",
         "published_date": "2026-12-17"
       }
     },
     {
       "id": "3D",
       "direction": "down",
+      "row": 2,
+      "col": 4,
+      "answer": "MEHTA",
+      "clue": "Dharma Productions CEO Apoorva ___",
+      "topic": "entertainment",
+      "source": {
+        "title": "Aishwarya Rai, Abhishek Bachchan twin at Ambani school annual day; Kareena, Suriya attend",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/aishwarya-rai-abhishek-bachchan-kareena-shahid-ambani-school-annual-day-11010488/",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
       "row": 4,
-      "col": 7,
-      "answer": "TIMES",
-      "clue": "In an opinion piece for the ___, HSBC’s chief AI officer, David Rice, said the bank’s caution was justified.",
+      "col": 1,
+      "answer": "HIGH",
+      "clue": "The H in NHSRCL",
       "topic": "current_affairs",
       "source": {
-        "title": "HSBC prevents AI agents from accessing customer accounts",
-        "url": "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts",
-        "published_date": "2026-12-17"
-      }
-    },
-    {
-      "id": "4D",
-      "direction": "down",
-      "row": 4,
-      "col": 9,
-      "answer": "LEAGUE",
-      "clue": "Within four minutes of the restart a true touch of Premier ___ class put distance between the teams.",
-      "topic": "sports",
-      "source": {
-        "title": "Barry at the double as dominant Everton end Fleetwood’s Carabao Cup adventure",
-        "url": "https://www.theguardian.com/football/2026/dec/17/fleetwood-everton-carabao-cup-quarter-final-match-report",
-        "published_date": "2026-12-17"
-      }
-    },
-    {
-      "id": "5A",
-      "direction": "across",
-      "row": 5,
-      "col": 5,
-      "answer": "TRIBE",
-      "clue": "Asa ___ ‘enjoying every minute’ of remarkable England debut in South Africa",
-      "topic": "sports",
-      "source": {
-        "title": "Asa Tribe ‘enjoying every minute’ of remarkable England debut in South Africa",
-        "url": "https://www.theguardian.com/sport/2026/dec/17/tribe-enjoying-every-minute-of-remarkable-england-debut-against-south-africa",
+        "title": "Indian Railways to manufacture new bullet train of 350 kmph speed",
+        "url": "https://indianexpress.com/article/business/indian-railways-plans-b35-350-kmph-made-in-india-bullet-train-after-b28-11010208/",
         "published_date": "2026-12-17"
       }
     },
     {
       "id": "5D",
       "direction": "down",
-      "row": 5,
-      "col": 5,
-      "answer": "TRUMP",
-      "clue": "Egypt to train new police force in Gaza after deal with ___’s Board of Peace",
-      "topic": "current_affairs",
+      "row": 4,
+      "col": 6,
+      "answer": "RUSSO",
+      "clue": "Avengers Doomsday co-director Joe ___ responds to negative reviews",
+      "topic": "entertainment",
       "source": {
-        "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
-        "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
+        "title": "Avengers Doomsday co-director Joe Russo responds to negative reviews: ‘Form your own opinions’",
+        "url": "https://indianexpress.com/article/entertainment/hollywood/avengers-doomsday-co-director-joe-russo-responds-to-negative-reviews-form-your-own-opinions-11010439/",
         "published_date": "2026-12-17"
       }
     },
@@ -101,13 +101,13 @@
       "id": "6A",
       "direction": "across",
       "row": 6,
-      "col": 1,
-      "answer": "WATER",
-      "clue": "Failing ___ companies to become public-owned or not for profit, says Burnham",
-      "topic": "current_affairs",
+      "col": 3,
+      "answer": "MARSH",
+      "clue": "Australian captain Mitchell ___",
+      "topic": "sports",
       "source": {
-        "title": "Failing water companies to become public-owned or not for profit, says Burnham",
-        "url": "https://www.theguardian.com/business/2026/dec/17/failing-water-companies-public-owned-not-for-profit-burnham-10-year-plan",
+        "title": "Other leagues may not be comfortable sharing profits with players, says PSL CEO",
+        "url": "https://indianexpress.com/article/sports/cricket/psl-ceo-salman-naseer-leagues-profits-players-ipl-comparison-11010276/",
         "published_date": "2026-12-17"
       }
     },
@@ -115,13 +115,13 @@
       "id": "7A",
       "direction": "across",
       "row": 8,
-      "col": 3,
-      "answer": "JAMES",
-      "clue": "Robert Pattinson will be a ‘rock star ___ Bond’, says director Denis Villeneuve",
+      "col": 2,
+      "answer": "PINTO",
+      "clue": "Frieda ___, Siddharth star in a pretty but passionless show",
       "topic": "entertainment",
       "source": {
-        "title": "Robert Pattinson will be a ‘rock star James Bond’, says director Denis Villeneuve",
-        "url": "https://www.theguardian.com/film/2026/dec/17/robert-pattinson-rock-star-james-bond-director-denis-villeneuve",
+        "title": "Unaccustomed Earth review: Frieda Pinto, Siddharth star in a pretty but passionless show",
+        "url": "https://indianexpress.com/article/entertainment/web-series/unaccustomed-earth-review-frieda-pinto-siddharth-show-is-pretty-but-passionless-11010221/",
         "published_date": "2026-12-17"
       }
     }
@@ -131,35 +131,35 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "4D",
-          "guess": "LEAGUE"
+          "word": "2D",
+          "guess": "WORLD"
         },
         {
-          "word": "7A",
-          "guess": "JAMES"
+          "word": "3A",
+          "guess": "MARCO"
         },
         {
           "word": "5D",
-          "guess": "TRUMP"
+          "guess": "RUSSO"
         },
         {
-          "word": "5A",
-          "guess": "TRIBE"
+          "word": "7A",
+          "guess": "PINTO"
         },
         {
           "word": "6A",
-          "guess": "WATER"
+          "guess": "MARSH"
         },
         {
           "word": "1D",
           "guess": ""
         },
         {
-          "word": "2A",
+          "word": "3D",
           "guess": ""
         },
         {
-          "word": "3D",
+          "word": "4A",
           "guess": ""
         }
       ],
@@ -170,35 +170,35 @@
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "1D",
-          "guess": "OLIVIA"
+          "word": "3A",
+          "guess": "MARCO"
         },
         {
-          "word": "7A",
-          "guess": "JAMES"
+          "word": "2D",
+          "guess": "WORLD"
         },
         {
           "word": "5D",
-          "guess": "TRUMP"
+          "guess": "RUSSO"
         },
         {
-          "word": "5A",
-          "guess": "TRIBE"
-        },
-        {
-          "word": "6A",
-          "guess": "WATER"
-        },
-        {
-          "word": "2A",
-          "guess": ""
+          "word": "7A",
+          "guess": "PINTO"
         },
         {
           "word": "3D",
+          "guess": "MEHTA"
+        },
+        {
+          "word": "1D",
           "guess": ""
         },
         {
-          "word": "4D",
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
           "guess": ""
         }
       ],
@@ -209,35 +209,35 @@
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "3D",
-          "guess": "TIMES"
+          "word": "3A",
+          "guess": "MARCO"
         },
         {
-          "word": "7A",
-          "guess": "JAMES"
+          "word": "2D",
+          "guess": "WORLD"
         },
         {
           "word": "5D",
-          "guess": "TRUMP"
+          "guess": "RUSSO"
         },
         {
-          "word": "2A",
-          "guess": "MIDDLE"
-        },
-        {
-          "word": "5A",
-          "guess": "TRIBE"
-        },
-        {
-          "word": "6A",
-          "guess": "WATER"
+          "word": "7A",
+          "guess": "PINTO"
         },
         {
           "word": "1D",
+          "guess": "PUTIN"
+        },
+        {
+          "word": "4A",
+          "guess": "HIGH"
+        },
+        {
+          "word": "3D",
           "guess": ""
         },
         {
-          "word": "4D",
+          "word": "6A",
           "guess": ""
         }
       ],

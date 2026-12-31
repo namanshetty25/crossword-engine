@@ -7,17 +7,13 @@
       "entertainment_fan": 4,
       "current_affairs_fan": 4
     },
-    "types": {
-      "1A": "entertainment",
-      "2D": "current_affairs",
-      "3A": "sports",
-      "3D": "headline",
-      "4D": "current_affairs",
-      "5A": "headline",
-      "6D": "entertainment",
-      "7A": "sports"
-    },
     "before": {
+      "headline": 2,
+      "sports": 2,
+      "entertainment": 2,
+      "current_affairs": 2
+    },
+    "played": {
       "headline": 2,
       "sports": 2,
       "entertainment": 2,
@@ -28,6 +24,27 @@
       "sports": 1,
       "entertainment": 1,
       "current_affairs": 1
+    },
+    "change": "headline 2 to 5, sports 2 to 1, entertainment 2 to 1, current_affairs 2 to 1",
+    "estimated_solves_for_previous_mix": {
+      "sports_fan": 4.167,
+      "entertainment_fan": 4.0,
+      "current_affairs_fan": 4.0
+    },
+    "estimated_solves_for_next_mix": {
+      "sports_fan": 5.417,
+      "entertainment_fan": 5.333,
+      "current_affairs_fan": 5.333
+    },
+    "types": {
+      "1A": "current_affairs",
+      "2D": "headline",
+      "3D": "sports",
+      "4A": "entertainment",
+      "5A": "headline",
+      "6D": "sports",
+      "7A": "entertainment",
+      "8A": "current_affairs"
     },
     "cumulative_hits_over_attempts": {
       "sports_fan": {
@@ -58,17 +75,13 @@
       "entertainment_fan": 6,
       "current_affairs_fan": 6
     },
-    "types": {
-      "1D": "headline",
-      "2D": "entertainment",
-      "3A": "headline",
-      "3D": "headline",
-      "4A": "headline",
-      "5D": "headline",
-      "6A": "sports",
-      "7A": "current_affairs"
-    },
     "before": {
+      "headline": 5,
+      "sports": 1,
+      "entertainment": 1,
+      "current_affairs": 1
+    },
+    "played": {
       "headline": 5,
       "sports": 1,
       "entertainment": 1,
@@ -79,6 +92,27 @@
       "sports": 1,
       "entertainment": 1,
       "current_affairs": 1
+    },
+    "change": "Keep the mix and update the rate estimates",
+    "estimated_solves_for_previous_mix": {
+      "sports_fan": 5.854,
+      "entertainment_fan": 5.812,
+      "current_affairs_fan": 5.812
+    },
+    "estimated_solves_for_next_mix": {
+      "sports_fan": 5.854,
+      "entertainment_fan": 5.812,
+      "current_affairs_fan": 5.812
+    },
+    "types": {
+      "1D": "headline",
+      "2D": "entertainment",
+      "3D": "headline",
+      "4D": "headline",
+      "5A": "headline",
+      "6A": "sports",
+      "7A": "current_affairs",
+      "8A": "headline"
     },
     "cumulative_hits_over_attempts": {
       "sports_fan": {
@@ -109,17 +143,13 @@
       "entertainment_fan": 6,
       "current_affairs_fan": 6
     },
-    "types": {
-      "1A": "entertainment",
-      "2D": "sports",
-      "3D": "headline",
-      "4D": "headline",
-      "5A": "headline",
-      "6D": "current_affairs",
-      "7A": "headline",
-      "8A": "headline"
-    },
     "before": {
+      "headline": 5,
+      "sports": 1,
+      "entertainment": 1,
+      "current_affairs": 1
+    },
+    "played": {
       "headline": 5,
       "sports": 1,
       "entertainment": 1,
@@ -130,6 +160,27 @@
       "sports": 1,
       "entertainment": 1,
       "current_affairs": 2
+    },
+    "change": "headline 5 to 4, current_affairs 1 to 2",
+    "estimated_solves_for_previous_mix": {
+      "sports_fan": 5.933,
+      "entertainment_fan": 5.908,
+      "current_affairs_fan": 5.908
+    },
+    "estimated_solves_for_next_mix": {
+      "sports_fan": 5.096,
+      "entertainment_fan": 5.046,
+      "current_affairs_fan": 5.846
+    },
+    "types": {
+      "1D": "headline",
+      "2D": "entertainment",
+      "3A": "sports",
+      "4D": "current_affairs",
+      "5A": "headline",
+      "5D": "headline",
+      "6A": "headline",
+      "7A": "headline"
     },
     "cumulative_hits_over_attempts": {
       "sports_fan": {
@@ -160,17 +211,13 @@
       "entertainment_fan": 5,
       "current_affairs_fan": 6
     },
-    "types": {
-      "1D": "entertainment",
-      "2A": "current_affairs",
-      "3D": "current_affairs",
-      "4D": "sports",
-      "5A": "headline",
-      "5D": "headline",
-      "6A": "headline",
-      "7A": "headline"
-    },
     "before": {
+      "headline": 4,
+      "sports": 1,
+      "entertainment": 1,
+      "current_affairs": 2
+    },
+    "played": {
       "headline": 4,
       "sports": 1,
       "entertainment": 1,
@@ -181,6 +228,27 @@
       "sports": 1,
       "entertainment": 2,
       "current_affairs": 1
+    },
+    "change": "entertainment 1 to 2, current_affairs 2 to 1",
+    "estimated_solves_for_previous_mix": {
+      "sports_fan": 5.049,
+      "entertainment_fan": 5.025,
+      "current_affairs_fan": 5.906
+    },
+    "estimated_solves_for_next_mix": {
+      "sports_fan": 5.049,
+      "entertainment_fan": 5.87,
+      "current_affairs_fan": 5.061
+    },
+    "types": {
+      "1D": "current_affairs",
+      "2D": "headline",
+      "3A": "headline",
+      "3D": "entertainment",
+      "4A": "current_affairs",
+      "5D": "headline",
+      "6A": "sports",
+      "7A": "headline"
     },
     "cumulative_hits_over_attempts": {
       "sports_fan": {
@@ -211,17 +279,13 @@
       "entertainment_fan": 6,
       "current_affairs_fan": 5
     },
-    "types": {
-      "1D": "entertainment",
-      "2A": "entertainment",
-      "2D": "headline",
-      "3D": "headline",
-      "4A": "headline",
-      "5D": "current_affairs",
-      "6A": "headline",
-      "7A": "sports"
-    },
     "before": {
+      "headline": 4,
+      "sports": 1,
+      "entertainment": 2,
+      "current_affairs": 1
+    },
+    "played": {
       "headline": 4,
       "sports": 1,
       "entertainment": 2,
@@ -232,6 +296,27 @@
       "sports": 2,
       "entertainment": 1,
       "current_affairs": 1
+    },
+    "change": "sports 1 to 2, entertainment 2 to 1",
+    "estimated_solves_for_previous_mix": {
+      "sports_fan": 5.03,
+      "entertainment_fan": 5.914,
+      "current_affairs_fan": 5.039
+    },
+    "estimated_solves_for_next_mix": {
+      "sports_fan": 5.896,
+      "entertainment_fan": 5.048,
+      "current_affairs_fan": 5.048
+    },
+    "types": {
+      "1D": "headline",
+      "2A": "entertainment",
+      "3D": "headline",
+      "4D": "headline",
+      "5A": "headline",
+      "6D": "current_affairs",
+      "7A": "sports",
+      "8A": "entertainment"
     },
     "cumulative_hits_over_attempts": {
       "sports_fan": {

@@ -2,28 +2,28 @@
   "puzzle_id": "round-1",
   "news_date": "2026-12-14",
   "grid": [
-    "#PETER###",
-    "##G######",
-    "##Y######",
-    "##P#BOWL#",
-    "WATER##A#",
-    "#S##O##B#",
-    "WILSON#O#",
-    "#A##K##U#",
-    "#N#####R#"
+    "##TRUMP##",
+    "####L####",
+    "##D#TILAK",
+    "JOHAR####",
+    "##U#A##K#",
+    "#AMITABH#",
+    "##A#E##A#",
+    "POLICY#N#",
+    "####H####"
   ],
   "words": [
     {
       "id": "1A",
       "direction": "across",
       "row": 1,
-      "col": 2,
-      "answer": "PETER",
-      "clue": "Serkis, of course, played Gollum, the indelibly sniveling former possessor of Sauron’s ring, in ___ Jackson’s film trilogy.",
-      "topic": "entertainment",
+      "col": 3,
+      "answer": "TRUMP",
+      "clue": "US President Donald ___",
+      "topic": "current_affairs",
       "source": {
-        "title": "The Lord of the Rings: The Hunt for Gollum first trailer takes us back to Middle-earth",
-        "url": "https://www.theguardian.com/film/2026/dec/14/lord-of-the-rings-the-hunt-for-gollum-first-movie-trailer",
+        "title": "Dario Amodei’s ‘60 Minutes’ interview: What he said about dangerous AI, China race",
+        "url": "https://indianexpress.com/article/technology/artificial-intelligence/dario-amodei-60-minutes-interview-dangerous-ai-china-highlights-11005232/",
         "published_date": "2026-12-14"
       }
     },
@@ -31,69 +31,55 @@
       "id": "2D",
       "direction": "down",
       "row": 1,
-      "col": 3,
-      "answer": "EGYPT",
-      "clue": "Israel separately has peace treaties with ___ and Jordan.",
+      "col": 5,
+      "answer": "ULTRATECH",
+      "clue": "___ Cement announces Rs 13,779-cr expansion plan to meet rising infra demand",
       "topic": "current_affairs",
       "source": {
-        "title": "Morocco appoints first ambassador to Israel to deepen ties",
-        "url": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
-        "published_date": "2026-12-14"
-      }
-    },
-    {
-      "id": "3A",
-      "direction": "across",
-      "row": 4,
-      "col": 5,
-      "answer": "BOWL",
-      "clue": "All-Pro linebacker Jack Campbell and Pro ___ edge rusher Aidan Hutchinson suffered season-ending injuries last month.",
-      "topic": "sports",
-      "source": {
-        "title": "Lions’ Clark suspended after punching opponent and returning to field following ejection",
-        "url": "https://www.theguardian.com/sport/2026/dec/14/lions-clark-suspended-after-punching-opponent-and-returning-to-field-following-ejection",
+        "title": "UltraTech Cement announces Rs 13,779-cr expansion plan to meet rising infra demand",
+        "url": "https://indianexpress.com/article/business/ultratech-cement-rs-13779-crore-investment-expand-capacity-11005663/",
         "published_date": "2026-12-14"
       }
     },
     {
       "id": "3D",
       "direction": "down",
-      "row": 4,
-      "col": 5,
-      "answer": "BROOK",
-      "clue": "Harry ___’s request to pursue £7.75m Pakistan T20 league deal rejected by ECB",
+      "row": 3,
+      "col": 3,
+      "answer": "DHUMAL",
+      "clue": "IPL chairman Arun ___",
       "topic": "sports",
       "source": {
-        "title": "Harry Brook’s request to pursue £7.75m Pakistan T20 league deal rejected by ECB",
-        "url": "https://www.theguardian.com/sport/2026/dec/14/harry-brook-request-pakistan-t20-league-deal-rejected-ecb-cricket",
+        "title": "Playing for SRH in IPL 2027 is the plan ‘at the moment’ for Pat Cummins",
+        "url": "https://indianexpress.com/article/sports/cricket/pat-cummins-srh-ipl-2027-auction-australia-11005265/",
         "published_date": "2026-12-14"
       }
     },
     {
-      "id": "4D",
-      "direction": "down",
-      "row": 4,
-      "col": 8,
-      "answer": "LABOUR",
-      "clue": "The ___ government came to power with a promise to end new oil and gas exploration in the North Sea.",
-      "topic": "current_affairs",
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 5,
+      "answer": "TILAK",
+      "clue": "___ Gold Medal – Koratala Siva [MIRCHI] Best Screenplay Writer and Sri K.S",
+      "topic": "entertainment",
       "source": {
-        "title": "BP announces $3.6bn deal to exit North Sea after more than 60 years",
-        "url": "https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy",
+        "title": "Nandi Awards 2012-16 complete winners list: SS Rajamouli, Prabhas and Nani win big",
+        "url": "https://indianexpress.com/article/entertainment/telugu/nandi-awards-2012-16-complete-winners-list-ss-rajamouli-prabhas-and-nani-win-big-11005493/",
         "published_date": "2026-12-14"
       }
     },
     {
       "id": "5A",
       "direction": "across",
-      "row": 5,
+      "row": 4,
       "col": 1,
-      "answer": "WATER",
-      "clue": "South East ___ shelves cash plan as investors balk at regulatory uncertainty",
-      "topic": "current_affairs",
+      "answer": "JOHAR",
+      "clue": "Surname of Karan, who slams those questioning Bollywood’s silence on CJP protests",
+      "topic": "entertainment",
       "source": {
-        "title": "South East Water shelves cash plan as investors balk at regulatory uncertainty",
-        "url": "https://www.theguardian.com/business/2026/dec/14/south-east-water-shelves-cash-plan-as-investors-balk-at-regulatory-uncertainty",
+        "title": "‘Everyone has their reasons’: Karan Johar slams those questioning Bollywood’s silence on CJP protests",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/karan-johar-slams-those-questioning-bollywoods-silence-on-cjp-protests-11005313/",
         "published_date": "2026-12-14"
       }
     },
@@ -101,27 +87,41 @@
       "id": "6D",
       "direction": "down",
       "row": 5,
-      "col": 2,
-      "answer": "ASIAN",
-      "clue": "Renu Setna, who has died aged 97 of a heart attack, was a trailblazer for ___ actors in Britain.",
-      "topic": "entertainment",
+      "col": 8,
+      "answer": "KHAN",
+      "clue": "Surname of Musheer, who made 79 off 55 balls and Angkrish Raghuvanshi 68 off 73",
+      "topic": "sports",
       "source": {
-        "title": "Renu Setna obituary",
-        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/14/renu-setna-obituary",
+        "title": "Sooryavanshi’s ton in vain as Bihar fall four runs short in Vijay Hazare Trophy",
+        "url": "https://indianexpress.com/article/sports/cricket/vaibhav-sooryavanshi-bihar-vijay-hazare-trophy-wrap-11005553/",
         "published_date": "2026-12-14"
       }
     },
     {
       "id": "7A",
       "direction": "across",
-      "row": 7,
-      "col": 1,
-      "answer": "WILSON",
-      "clue": "Jonathan ___ and Guardian journalists bring expert analysis and reporting on the biggest stories in soccer.",
-      "topic": "sports",
+      "row": 6,
+      "col": 2,
+      "answer": "AMITABH",
+      "clue": "First name of Bachchan, who purchased two flats in the Oberoi project in 2012 for Rs",
+      "topic": "entertainment",
       "source": {
-        "title": "Don Garber says Netflix World Cup deal encapsulates ‘disruptive’ sports media environment",
-        "url": "https://www.theguardian.com/football/2026/dec/14/mls-don-garber-state-of-the-league-world-cup-netflix-apple",
+        "title": "A 308% return in 10 years: Shreya Ghoshal sells two Goregaon East apartments",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/shreya-ghoshal-and-parents-sell-two-mumbai-flats-for-rs-15-5-crore-11005137/",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "POLICY",
+      "clue": "The P in MPC",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Retail inflation stays over 6% in November, food prices rise 9%",
+        "url": "https://indianexpress.com/article/business/household-inflation-rises-to-6-17-percent-november-11005230/",
         "published_date": "2026-12-14"
       }
     }
@@ -131,31 +131,31 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "3A",
-          "guess": "BOWL"
-        },
-        {
-          "word": "5A",
-          "guess": "WATER"
-        },
-        {
-          "word": "3D",
-          "guess": "BROOK"
-        },
-        {
-          "word": "7A",
-          "guess": "WILSON"
+          "word": "2D",
+          "guess": "ULTRATECH"
         },
         {
           "word": "6D",
-          "guess": "ASIDE"
+          "guess": "KHAN"
+        },
+        {
+          "word": "5A",
+          "guess": "JOHAR"
+        },
+        {
+          "word": "3D",
+          "guess": "DHUMAL"
         },
         {
           "word": "1A",
           "guess": ""
         },
         {
-          "word": "2D",
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
           "guess": ""
         }
       ],
@@ -166,35 +166,35 @@
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "1A",
-          "guess": "PETER"
-        },
-        {
-          "word": "6D",
-          "guess": "ASIAN"
-        },
-        {
-          "word": "5A",
-          "guess": "WATER"
-        },
-        {
-          "word": "3D",
-          "guess": "BROOK"
-        },
-        {
           "word": "2D",
-          "guess": ""
-        },
-        {
-          "word": "3A",
-          "guess": ""
-        },
-        {
-          "word": "4D",
-          "guess": ""
+          "guess": "ULTRATECH"
         },
         {
           "word": "7A",
+          "guess": "AMITABH"
+        },
+        {
+          "word": "5A",
+          "guess": "JOHAR"
+        },
+        {
+          "word": "4A",
+          "guess": "TILAK"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
           "guess": ""
         }
       ],
@@ -206,26 +206,26 @@
       "attempts": [
         {
           "word": "2D",
-          "guess": "EGYPT"
+          "guess": "ULTRATECH"
         },
         {
           "word": "5A",
-          "guess": "WATER"
-        },
-        {
-          "word": "3D",
-          "guess": "BROOK"
-        },
-        {
-          "word": "4D",
-          "guess": "LABOUR"
+          "guess": "JOHAR"
         },
         {
           "word": "1A",
+          "guess": "TRUMP"
+        },
+        {
+          "word": "8A",
+          "guess": "POLICY"
+        },
+        {
+          "word": "3D",
           "guess": ""
         },
         {
-          "word": "3A",
+          "word": "4A",
           "guess": ""
         },
         {

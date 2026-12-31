@@ -1,128 +1,128 @@
 {
   "puzzle_id": "final-1",
-  "news_date": "2026-12-21",
+  "news_date": "2026-12-23",
   "grid": [
-    "######R#A",
-    "####BRAND",
-    "####R#C#E",
-    "VILLA#H#L",
-    "A#U#N#I#A",
-    "L#K#D#N#I",
-    "LEEDS###D",
-    "I#######E",
-    "#########"
+    "###T#S###",
+    "SHARMA###",
+    "O##U#R#B#",
+    "N##M#I#A#",
+    "S##PANEL#",
+    "####P##A#",
+    "####P##J#",
+    "##MALINI#",
+    "####E####"
   ],
   "words": [
     {
       "id": "1D",
       "direction": "down",
       "row": 1,
-      "col": 7,
-      "answer": "RACHIN",
-      "clue": "The match‑winning moment supplied by ___ Ravindra’s part‑time spin.",
-      "topic": "sports",
+      "col": 4,
+      "answer": "TRUMP",
+      "clue": "US President Donald ___",
+      "topic": "current_affairs",
       "source": {
-        "title": "Australia are in disarray with trans-Tasman sibling power inverted. Time to send an SOS",
-        "url": "https://www.theguardian.com/sport/2026/dec/21/australia-must-recall-nathan-lyon-as-injury-decimates-bowling-attack",
-        "published_date": "2026-12-21"
+        "title": "Nvidia H-1B filings reveal software engineer salaries of up to Rs 3.9 crore: Report",
+        "url": "https://indianexpress.com/article/world/us-news/nvidia-h1b-filings-software-engineer-salaries-11018441/",
+        "published_date": "2026-12-23"
       }
     },
     {
       "id": "2D",
       "direction": "down",
       "row": 1,
-      "col": 9,
-      "answer": "ADELAIDE",
-      "clue": "New Zealand logged a famous 77-run victory over Australia in a nerve-jangling second Test in ___.",
+      "col": 6,
+      "answer": "SARIN",
+      "clue": "Nihal ___’s wild two weeks after passport theft",
       "topic": "sports",
       "source": {
-        "title": "New Zealand secure famous last-gasp Test win over injury-ravaged Australia",
-        "url": "https://www.theguardian.com/sport/2026/dec/21/australia-new-zealand-second-test-day-five-report",
-        "published_date": "2026-12-21"
+        "title": "‘No clue how I won vs Hans Niemann’: Nihal Sarin’s wild two weeks after passport theft",
+        "url": "https://indianexpress.com/article/sports/chess/how-won-hans-niemann-nihal-sarin-wild-2-weeks-passport-theft-11018437/",
+        "published_date": "2026-12-23"
       }
     },
     {
       "id": "3A",
       "direction": "across",
       "row": 2,
-      "col": 5,
-      "answer": "BRAND",
-      "clue": "If confirmed, this would put it ahead of ___ New Day’s $360m (£282m), which was released in July.",
-      "topic": "entertainment",
+      "col": 1,
+      "answer": "SHARMA",
+      "clue": "Swashbuckling India opener Abhishek ___",
+      "topic": "sports",
       "source": {
-        "title": "Dunesday has landed: Avengers: Doomsday and Dune: Part Three break records at the box office",
-        "url": "https://www.theguardian.com/film/2026/dec/21/avengers-doomsday-dune-part-three-break-records-dunesday-box-office",
-        "published_date": "2026-12-21"
+        "title": "I’ll be there as an elder brother: Abhishek on chat with Sooryavanshi in Rajkot",
+        "url": "https://indianexpress.com/article/sports/cricket/abhishek-sharma-chat-vaibhav-sooryavanshi-india-home-debut-11018309/",
+        "published_date": "2026-12-23"
       }
     },
     {
       "id": "3D",
       "direction": "down",
       "row": 2,
-      "col": 5,
-      "answer": "BRANDS",
-      "clue": "Tobacco firm Imperial ___ rejects fresh £29bn bid from US and Japanese rivals",
+      "col": 1,
+      "answer": "SONS",
+      "clue": "Tata ___ Chairman Chandrasekaran asks employees to brace for prolonged volatility",
       "topic": "current_affairs",
       "source": {
-        "title": "Tobacco firm Imperial Brands rejects fresh £29bn bid from US and Japanese rivals",
-        "url": "https://www.theguardian.com/business/2026/dec/21/tobacco-group-imperial-brands-bid-ftse-100-altria-japan-tobacco",
-        "published_date": "2026-12-21"
-      }
-    },
-    {
-      "id": "4A",
-      "direction": "across",
-      "row": 4,
-      "col": 1,
-      "answer": "VILLA",
-      "clue": "Alysson’s double punishes Chelsea before red-card chaos engulfs Aston ___",
-      "topic": "sports",
-      "source": {
-        "title": "Alysson’s double punishes Chelsea before red-card chaos engulfs Aston Villa",
-        "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-aston-villa-premier-league-match-report",
-        "published_date": "2026-12-21"
+        "title": "Tata Sons Chairman Chandrasekaran asks employees to brace for prolonged volatility",
+        "url": "https://indianexpress.com/article/business/tata-sons-n-chandrasekaran-new-year-ai-revenue-volatility-manufacturing-jobs-11018512/",
+        "published_date": "2026-12-23"
       }
     },
     {
       "id": "4D",
       "direction": "down",
-      "row": 4,
-      "col": 1,
-      "answer": "VALLI",
-      "clue": "Under our skin: Frankie ___’s 10 greatest recordings",
+      "row": 3,
+      "col": 8,
+      "answer": "BALAJI",
+      "clue": "The show appeared on the Alt ___ app",
       "topic": "entertainment",
       "source": {
-        "title": "Under our skin: Frankie Valli’s 10 greatest recordings",
-        "url": "https://www.theguardian.com/music/2026/dec/21/under-our-skin-frankie-vallis-10-greatest-recordings",
-        "published_date": "2026-12-21"
+        "title": "Lock Upp 2 announces release date with a new promo after Govinda joins Alliance 2. Watch",
+        "url": "https://indianexpress.com/article/entertainment/television/lock-upp-2-release-date-new-promo-after-govinda-alliance-2-watch-11018114/",
+        "published_date": "2026-12-23"
       }
     },
     {
-      "id": "5D",
-      "direction": "down",
-      "row": 4,
-      "col": 3,
-      "answer": "LUKE",
-      "clue": "‘Next ___ Littler’ Archie Self wows world darts championship crowd with comeback",
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 4,
+      "answer": "PANEL",
+      "clue": "The P in CDP",
       "topic": "sports",
       "source": {
-        "title": "‘Next Luke Littler’ Archie Self wows world darts championship crowd with comeback",
-        "url": "https://www.theguardian.com/sport/2026/dec/21/pdc-world-darts-luke-littler-manchester-united-second-round",
-        "published_date": "2026-12-21"
+        "title": "How did being dropped from England’s Test squad save Brydon Carse from a suspension?",
+        "url": "https://indianexpress.com/article/sports/cricket/brydon-carse-reprimanded-avoids-ban-fine-derby-nightclub-incident-11018581/",
+        "published_date": "2026-12-23"
       }
     },
     {
-      "id": "6A",
-      "direction": "across",
-      "row": 7,
-      "col": 1,
-      "answer": "LEEDS",
-      "clue": "Verdaguer hopes to intervene by exploiting a surprise discovery made at ___ University more than a decade ago.",
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 5,
+      "answer": "APPLE",
+      "clue": "What warns iPhone users of security flaw exploited in ‘sophisticated attack’?",
       "topic": "current_affairs",
       "source": {
-        "title": "How a common mineral could help Europe’s ski resorts hold off climate crisis",
-        "url": "https://www.theguardian.com/world/2026/dec/21/how-common-mineral-could-save-europe-ski-resorts-climate-crisis",
-        "published_date": "2026-12-21"
+        "title": "Apple warns iPhone users of security flaw exploited in ‘sophisticated attack’: What to know",
+        "url": "https://indianexpress.com/article/technology/tech-news-technology/apple-iphone-users-security-flaw-exploited-cyber-attack-what-to-know-11018321/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 3,
+      "answer": "MALINI",
+      "clue": "When Hema ___ rescued a tied-up Amitabh Bachchan, Jeetendra",
+      "topic": "entertainment",
+      "source": {
+        "title": "When Hema Malini rescued a tied-up Amitabh Bachchan, Jeetendra: ‘Our films flopped so…’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/hema-malini-rescued-a-tied-up-amitabh-bachchan-jeetendra-our-films-flopped-she-was-a-success-11018159/",
+        "published_date": "2026-12-23"
       }
     }
   ],
@@ -131,35 +131,35 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "1D",
-          "guess": "RACHIN"
-        },
-        {
           "word": "3D",
-          "guess": "BRANDS"
+          "guess": "SONS"
         },
         {
-          "word": "4D",
-          "guess": "VALLI"
-        },
-        {
-          "word": "5D",
-          "guess": "LUKE"
+          "word": "7A",
+          "guess": "MALINI"
         },
         {
           "word": "2D",
-          "guess": "ADELAIDE"
-        },
-        {
-          "word": "4A",
-          "guess": "VILLA"
+          "guess": "SARIN"
         },
         {
           "word": "3A",
-          "guess": "BOARD"
+          "guess": "SHARMA"
         },
         {
-          "word": "6A",
+          "word": "6D",
+          "guess": "APPLE"
+        },
+        {
+          "word": "5A",
+          "guess": "PANEL"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
           "guess": ""
         }
       ],
@@ -170,35 +170,35 @@
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "3A",
-          "guess": "BRAND"
-        },
-        {
           "word": "3D",
-          "guess": "BRANDS"
+          "guess": "SONS"
         },
         {
           "word": "4D",
-          "guess": "VALLI"
+          "guess": "BALAJI"
         },
         {
-          "word": "5D",
-          "guess": "LUKE"
+          "word": "7A",
+          "guess": "MALINI"
         },
         {
-          "word": "4A",
-          "guess": "VILLA"
+          "word": "2D",
+          "guess": "SARIN"
+        },
+        {
+          "word": "6D",
+          "guess": "APPLE"
         },
         {
           "word": "1D",
           "guess": ""
         },
         {
-          "word": "2D",
+          "word": "3A",
           "guess": ""
         },
         {
-          "word": "6A",
+          "word": "5A",
           "guess": ""
         }
       ],
@@ -209,35 +209,35 @@
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "6A",
-          "guess": "LEEDS"
-        },
-        {
           "word": "3D",
-          "guess": "BRANDS"
+          "guess": "SONS"
         },
         {
-          "word": "4D",
-          "guess": "VALLI"
-        },
-        {
-          "word": "5D",
-          "guess": "LUKE"
-        },
-        {
-          "word": "4A",
-          "guess": "VILLA"
-        },
-        {
-          "word": "1D",
-          "guess": ""
+          "word": "7A",
+          "guess": "MALINI"
         },
         {
           "word": "2D",
-          "guess": ""
+          "guess": "SARIN"
+        },
+        {
+          "word": "6D",
+          "guess": "APPLE"
+        },
+        {
+          "word": "1D",
+          "guess": "TRUMP"
         },
         {
           "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
           "guess": ""
         }
       ],
