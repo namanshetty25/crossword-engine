@@ -1,1052 +1,1394 @@
 [
   {
-    "topic": "sports",
-    "title": "Hull accept Tottenham\u2019s festive gifts to climb into top six after Kinsky clanger",
-    "url": "https://www.theguardian.com/football/2026/dec/14/hull-tottenham-premier-league-match-report",
-    "published_date": "2026-12-14",
-    "sha256": "49fbd5cdaa28053a6c423b9ed18a711fe4021f1c44824ac3a754a2e330e7d341"
-  },
-  {
-    "topic": "sports",
-    "title": "Michael Smith delivers vintage darts display to set up PDC worlds clash with Anderson",
-    "url": "https://www.theguardian.com/sport/2026/dec/14/pdc-world-darts-michael-smith-rob-cross-muramatsu",
-    "published_date": "2026-12-14",
-    "sha256": "decd603636061931037f56d9137d2c7c83702544699042b429203c8b9d994643"
-  },
-  {
-    "topic": "sports",
-    "title": "Don Garber says Netflix World Cup deal encapsulates \u2018disruptive\u2019 sports media environment",
-    "url": "https://www.theguardian.com/football/2026/dec/14/mls-don-garber-state-of-the-league-world-cup-netflix-apple",
-    "published_date": "2026-12-14",
-    "sha256": "67c6c6995017da4628e165dffb75a91223967cd477409fd3b0314b1d29247bce"
-  },
-  {
-    "topic": "sports",
-    "title": "Lions\u2019 Clark suspended after punching opponent and returning to field following ejection",
-    "url": "https://www.theguardian.com/sport/2026/dec/14/lions-clark-suspended-after-punching-opponent-and-returning-to-field-following-ejection",
-    "published_date": "2026-12-14",
-    "sha256": "e7b9c413dc7bc1858f25336bc271cf55026a383cac47d25e7bf45f86725bc437"
-  },
-  {
-    "topic": "sports",
-    "title": "Only two Fifa council members took chance to read World Cup sell-off documents",
-    "url": "https://www.theguardian.com/football/2026/dec/14/only-two-fifa-council-members-took-chance-to-read-world-cup-sell-off-documents",
-    "published_date": "2026-12-14",
-    "sha256": "b3948f72faa44f41e55476c42ddc3888538ec7424e1be626b4f11c9be67fe6ba"
-  },
-  {
-    "topic": "sports",
-    "title": "Harry Brook\u2019s request to pursue \u00a37.75m Pakistan T20 league deal rejected by ECB",
-    "url": "https://www.theguardian.com/sport/2026/dec/14/harry-brook-request-pakistan-t20-league-deal-rejected-ecb-cricket",
-    "published_date": "2026-12-14",
-    "sha256": "b4a23ec1a76be9f3e891007d0ec8b121a91e90e42af034765038ed34693831a7"
-  },
-  {
-    "topic": "entertainment",
-    "title": "The Lord of the Rings: The Hunt for Gollum first trailer takes us back to Middle-earth",
-    "url": "https://www.theguardian.com/film/2026/dec/14/lord-of-the-rings-the-hunt-for-gollum-first-movie-trailer",
-    "published_date": "2026-12-14",
-    "sha256": "955592b4536105a5597ed5460a8cb69ef0da2dd9ab6ce2b29bffc314241e13e8"
-  },
-  {
-    "topic": "entertainment",
-    "title": "The 50 best albums of 2026: No 5 \u2013 Charli xcx: Music, Fashion, Film",
-    "url": "https://www.theguardian.com/music/2026/dec/14/the-50-best-albums-of-2026-no-5-charli-xcx-music-fashion-film",
-    "published_date": "2026-12-14",
-    "sha256": "62f7a8eec425bce361a0fd7678fef2f9cd4f49e4382122fc95435619cac45da5"
-  },
-  {
-    "topic": "entertainment",
-    "title": "Renu Setna obituary",
-    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/14/renu-setna-obituary",
-    "published_date": "2026-12-14",
-    "sha256": "50b6cac54dc0eb62558792500aecc2542b8db0ab5249f8b1f44ebea33c2b317d"
-  },
-  {
-    "topic": "entertainment",
-    "title": "Letter: Sir Michael Caine obituary",
-    "url": "https://www.theguardian.com/film/2026/dec/14/letter-sir-michael-caine-obituary",
-    "published_date": "2026-12-14",
-    "sha256": "c09e49ab729ba3f04bd0a0dffdf40902c11a8b003d59626c049fd819f493eeb9"
-  },
-  {
-    "topic": "entertainment",
-    "title": "Pierrepoint: In the Balance review \u2013 her majesty\u2019s executioner examines his conscience in new cantata",
-    "url": "https://www.theguardian.com/music/2026/dec/14/pierrepoint-in-the-balance-review-paul-honey-warren-wilson-cantata",
-    "published_date": "2026-12-14",
-    "sha256": "10a1fb315f54f6673c413ff75191b39585a19fe141880511194fa03c5074f593"
-  },
-  {
-    "topic": "entertainment",
-    "title": "Are you Jacob Reed? Meet the podcaster trying to meet all 751 of his namesakes, from Nasa employees to porn stars",
-    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/14/jacob-reed-and-me-podcast-interview",
-    "published_date": "2026-12-14",
-    "sha256": "716dd12c1c02d9af45b1523c0789040ecc619c42983e7518b178d9a46d3a69fb"
-  },
-  {
+    "url": "https://indianexpress.com/article/business/ultratech-cement-rs-13779-crore-investment-expand-capacity-11005663/",
     "topic": "current_affairs",
-    "title": "BP announces $3.6bn deal to exit North Sea after more than 60 years",
-    "url": "https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy",
     "published_date": "2026-12-14",
-    "sha256": "71e7d0757d7fc11afa1142a6ea64da547aacddea9ac6e4d68b32874f830a0b9a"
+    "sha256": "b670c3b3594af9b292416c6dee0a5aff5518919d6b28bc3271c0a8a303285e91"
   },
   {
+    "url": "https://indianexpress.com/article/world/microsoft-365-services-down-multiple-microsoft-365-services-unavailable-some-users-company-investigating-azure-11005644/",
     "topic": "current_affairs",
-    "title": "Microsoft outages cancel flights in India and disrupt range of services in Europe",
-    "url": "https://www.theguardian.com/technology/2026/dec/14/microsoft-outages-cancel-india-flights-disrupt-europe-services",
     "published_date": "2026-12-14",
-    "sha256": "98fadf33c9bc005874235648ab1d27ff8e841f57d7599c77344ac22aa81c7dee"
+    "sha256": "6c00a6cb3459bf7bfdfdc6229bedc15f7975c81ee40feb6cb0371af5d4873d42"
   },
   {
-    "topic": "current_affairs",
-    "title": "Burnham ramps up warnings on threat of \u2018catastrophic\u2019 AI event as he sets out case for G20 deal",
-    "url": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
+    "url": "https://indianexpress.com/article/sports/cricket/pcb-psl-foreign-players-ipl-mitchell-marsh-jake-fraser-mcgurk-11005629/",
+    "topic": "sports",
     "published_date": "2026-12-14",
-    "sha256": "dd35fc37d31d530e1f8750f0d2373580c11da934e6fd339b4fc23aa304fbbd14"
+    "sha256": "6e05e4c3f29bb27f2daea936480f3e7cf7cd95b88a3b24573ab75448e4399182"
   },
   {
-    "topic": "current_affairs",
-    "title": "South East Water shelves cash plan as investors balk at regulatory uncertainty",
-    "url": "https://www.theguardian.com/business/2026/dec/14/south-east-water-shelves-cash-plan-as-investors-balk-at-regulatory-uncertainty",
+    "url": "https://indianexpress.com/article/entertainment/telugu/mahesh-babu-says-ss-rajamoulis-varanasi-is-5-6-times-bigger-than-rrr-11005622/",
+    "topic": "entertainment",
     "published_date": "2026-12-14",
-    "sha256": "cb7f2e752e4fe5b296023b4b65f7e847bbec630568eb6f6b9aed3f4c6f96f6a2"
+    "sha256": "e3c58a73b4a6577f3c69ea697dba77e194d2def0650bc4b1da4875d2de023345"
   },
   {
+    "url": "https://indianexpress.com/article/business/goods-trade-deficit-in-november-record-high-china-imports-us-deal-west-asia-impact-11005618/",
     "topic": "current_affairs",
-    "title": "Morocco appoints first ambassador to Israel to deepen ties",
-    "url": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
     "published_date": "2026-12-14",
-    "sha256": "42daabda9778e21a30d0042abeccf7ae9dd8dc8e0bbc9c27b4a4a66a5e8ec9bc"
+    "sha256": "f74719cd250a34caa3f51a5289c3b51f89c9f780b67f8b8d4ea7e9b3922f8973"
   },
   {
+    "url": "https://indianexpress.com/article/sports/football/disgraceful-joke-legends-fume-as-relegation-fear-grips-manchester-united-11005611/",
     "topic": "sports",
-    "title": "Barcelona bus attacked by Real Zaragoza fans on way to Copa del Rey match",
-    "url": "https://www.theguardian.com/football/2026/dec/15/barcelona-bus-attacked-by-real-zaragoza-fans-on-way-to-copa-del-rey-match",
-    "published_date": "2026-12-15",
-    "sha256": "327dddc13363d26c11b8a40271d4c3cb1ca6f7f28e3025ffd3f30a323b81b37c"
+    "published_date": "2026-12-14",
+    "sha256": "e6199bd759fb075755a37880e5c245a58dd01fe259aebb17c9df59ef30fe081d"
   },
   {
-    "topic": "sports",
-    "title": "Hunt stuns Clayton and Searle edges out Sykes on day of PDC World Darts drama",
-    "url": "https://www.theguardian.com/sport/2026/dec/15/pdc-world-darts-ryan-searle-tom-sykes-jonny-clayton-archie-self",
-    "published_date": "2026-12-15",
-    "sha256": "e7a9ad189951b5baf7f132d6f66d5abfd31b79fbc1d40f19da704c1f0e53ca90"
-  },
-  {
-    "topic": "sports",
-    "title": "Prince William claims Premier League financial rules are \u2018not fit for purpose\u2019",
-    "url": "https://www.theguardian.com/football/2026/dec/15/prince-william-claims-premier-league-financial-rules-are-not-fit-for-purpose",
-    "published_date": "2026-12-15",
-    "sha256": "f03677f67446d336acb6b3790412f13a4171cb79eb2dc039c6d2b1987d598c7d"
-  },
-  {
-    "topic": "sports",
-    "title": "Deion Sanders says critics tried to paint son Shedeur as a \u2018dumb Negro\u2019 before NFL draft",
-    "url": "https://www.theguardian.com/sport/2026/dec/15/deion-sanders-shedeur-critics-nfl-draft-cleveland-browns",
-    "published_date": "2026-12-15",
-    "sha256": "a9de8a47b7605e23717906fdbd73d0603055366bb748092fbbedc8c27bd9bbfd"
-  },
-  {
-    "topic": "sports",
-    "title": "Cherki runs show as Manchester City rout 10-man Bradford to reach semis",
-    "url": "https://www.theguardian.com/football/2026/dec/15/manchester-city-bradford-carabao-cup-quarter-final-match-report",
-    "published_date": "2026-12-15",
-    "sha256": "afc4c7d54b109478aa4819ef61a44515c527fdf4dce228c02f2bef0a1aa33f20"
-  },
-  {
-    "topic": "sports",
-    "title": "Jofra Archer can take his England career to next level if used properly in South Africa",
-    "url": "https://www.theguardian.com/sport/2026/dec/15/jofra-archer-england-south-africa-cricket",
-    "published_date": "2026-12-15",
-    "sha256": "54167baacefffa57afe6f6d50dce966a2ae99960eb056ab3083b9edb149549ae"
-  },
-  {
-    "topic": "entertainment",
-    "title": "Avengers: Doomsday review \u2013 collapse of the multiverse as Marvel hits the skids",
-    "url": "https://www.theguardian.com/film/2026/dec/15/avengers-doomsday-review-marvel-movie-x-men-fantastic-four-doctor-doom",
-    "published_date": "2026-12-15",
-    "sha256": "d98d67bf50c3b3e9a49215f8e4c4287cfc56f187829519ee773f4873a27c1275"
-  },
-  {
-    "topic": "entertainment",
-    "title": "Trees: In Six Parts review \u2013 Caroline Shaw\u2019s striking soundtrack surges, circles and entwines Sam Green\u2019s documentary",
-    "url": "https://www.theguardian.com/music/2026/dec/15/trees-in-six-parts-review-caroline-shaw-barbican-sam-green",
-    "published_date": "2026-12-15",
-    "sha256": "927fb5aa4a2b42fee3278412498598c415a8c6a4e14a8b0b603c33d2b0253fa5"
-  },
-  {
-    "topic": "entertainment",
-    "title": "Skyclimber: Scaling the Eiffel Tower review \u2013 you will be clutching your sofa for dear life",
-    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/15/skyclimber-adam-lockwood-scaling-the-eiffel-tower-review",
-    "published_date": "2026-12-15",
-    "sha256": "f09e3aec4336f71a5d5bc5560ccf6057c193ebfb1bd83bd9f8166046a51d2fac"
-  },
-  {
-    "topic": "entertainment",
-    "title": "Johnny Depp to take part in Netflix docuseries: \u2018Nothing was off limits\u2019",
-    "url": "https://www.theguardian.com/film/2026/dec/15/johnny-depp-netflix-docuseries",
-    "published_date": "2026-12-15",
-    "sha256": "2ce9dc84f2aa6029c51bac89fe683223bae49b72a5a60ec60a4c15f56d83ab33"
-  },
-  {
-    "topic": "entertainment",
-    "title": "The 50 best albums of 2026: No 4 \u2013 Robyn: Sexistential",
-    "url": "https://www.theguardian.com/music/2026/dec/15/the-50-best-albums-of-2026-no-4-robyn-sexistential",
-    "published_date": "2026-12-15",
-    "sha256": "32bb3cce11b02b5f6a490dbb7d9d4cbee09d060343a85dbb7e459ed20abed7ce"
-  },
-  {
-    "topic": "entertainment",
-    "title": "Radio 4 names Clare Balding as new host of Desert Island Discs",
-    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/15/radio-4-names-clare-balding-new-host-desert-island-discs",
-    "published_date": "2026-12-15",
-    "sha256": "e8a021d08d805a2dae4fdac60ae68cd047f356cf18a944836a07060749e6d12d"
-  },
-  {
+    "url": "https://indianexpress.com/article/world/indian-crew-missing-injured-uae-vessel-msv-emirates-attack-strait-of-hormuz-oman-mea-11005599/",
     "topic": "current_affairs",
-    "title": "BP predicts fossil fuel demand will not start to fall until 2035 as it refocuses on production",
-    "url": "https://www.theguardian.com/business/2026/dec/15/bp-refocus-fossil-fuel-production-predicts-demand-will-rise",
-    "published_date": "2026-12-15",
-    "sha256": "e57182bf2219eca20f12a25c46ea30ffc83ea11adba1f94a056bb9da10ce64ea"
+    "published_date": "2026-12-14",
+    "sha256": "9158ae10b840b4f00b803271bff2ffefe83e0f455246b120a393a86400cdac6a"
   },
   {
-    "topic": "current_affairs",
-    "title": "Trump rejects AI restrictions \u2018to protect brilliant geniuses\u2019 as UK seeks international safety pact",
-    "url": "https://www.theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement",
-    "published_date": "2026-12-15",
-    "sha256": "a574f54a6dacd9e6804198de543d99af00236f8520ae654f1527236101a77a8a"
-  },
-  {
-    "topic": "current_affairs",
-    "title": "G20 declaration makes no mention of Ukraine war after Lavrov controversy",
-    "url": "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches",
-    "published_date": "2026-12-15",
-    "sha256": "2fd57445160fd003dae39b08dd4e3ba1c31a3202f195979eb13972251c2b7a3d"
-  },
-  {
-    "topic": "current_affairs",
-    "title": "South East Water\u2019s funding flop makes it clear: Burnham must define \u2018public control\u2019",
-    "url": "https://www.theguardian.com/business/2026/dec/15/south-east-waters-funding-flop-makes-it-clear-burnham-must-define-public-control",
-    "published_date": "2026-12-15",
-    "sha256": "4e40b0e200a542c056c75da2d5d53e00a3afc3d7ace2e1fc1e6642aa0d56db9f"
-  },
-  {
-    "topic": "current_affairs",
-    "title": "Cyber-attacks are on the rise: how are you adapting?",
-    "url": "https://www.theguardian.com/technology/2026/dec/15/cyber-attacks-are-on-the-rise-how-are-you-adapting",
-    "published_date": "2026-12-15",
-    "sha256": "6d4956bd1faf8bf22574349d30466041a2f3ea54da76895e3dcd5af4fc8f4bde"
-  },
-  {
-    "topic": "current_affairs",
-    "title": "New Israeli foreign minister promises to crack down on settler violence",
-    "url": "https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame",
-    "published_date": "2026-12-15",
-    "sha256": "9e400d22203b3800be960bbcd6881ba873f7dcecb396758754ff177583558c0e"
-  },
-  {
+    "url": "https://indianexpress.com/article/sports/cricket/sanjay-manjrekar-gautam-gambhir-bcci-media-diktat-archaic-11005580/",
     "topic": "sports",
-    "title": "Shaw helps see off Austria Vienna but Manchester City must settle for WCL playoffs",
-    "url": "https://www.theguardian.com/football/2026/dec/16/manchester-city-austria-vienna-womens-champions-league-match-report",
-    "published_date": "2026-12-16",
-    "sha256": "f7da014150f646b25ee2a6e83c001daa36c9c4f8c49d3833a0ca0ad7c0edb41a"
+    "published_date": "2026-12-14",
+    "sha256": "e434df3b304b3b18a451f9d8749b60a324eb95f550a400419529977e8620174f"
   },
   {
+    "url": "https://indianexpress.com/article/sports/cricket/vaibhav-sooryavanshi-bihar-vijay-hazare-trophy-wrap-11005553/",
     "topic": "sports",
-    "title": "Humphries takes first step on PDC World Darts collision course with Littler",
-    "url": "https://www.theguardian.com/sport/2026/dec/16/humphries-takes-first-step-on-pdc-world-darts-collision-course-with-littler",
-    "published_date": "2026-12-16",
-    "sha256": "762eab83dd453eff6601ab0381d487184d9a060bb7b4110ae34fed5eab27a5b3"
+    "published_date": "2026-12-14",
+    "sha256": "cebe882ca1ec8e9bd03186241854186e055ccd91ac985420ab7e530d17526cd9"
   },
   {
-    "topic": "sports",
-    "title": "Mu\u00f1oz at the double as Liverpool sweep aside Bournemouth to reach Carabao Cup semis",
-    "url": "https://www.theguardian.com/football/2026/dec/16/liverpool-bournemouth-carabao-cup-quarter-final-match-report",
-    "published_date": "2026-12-16",
-    "sha256": "69148cfff5fce58e7cdf23c80544c0237ac2513bd9622cf3a29b81a5847cfc00"
-  },
-  {
-    "topic": "sports",
-    "title": "Peak South Africa pose daunting test for Fleming\u2019s red-ball coaching bow with England",
-    "url": "https://www.theguardian.com/sport/2026/dec/16/peak-south-africa-stephen-fleming-england-first-test",
-    "published_date": "2026-12-16",
-    "sha256": "c995a465b6221bf79fa3706d39f75f8cccc722575c4dc17c6f88b673c7cf5cd3"
-  },
-  {
-    "topic": "sports",
-    "title": "Crystal Palace\u2019s Quinten Timber fells Sunderland to book Carabao Cup semi-final",
-    "url": "https://www.theguardian.com/football/2026/dec/16/crystal-palace-sunderland-carabao-cup-quarter-final-match-report",
-    "published_date": "2026-12-16",
-    "sha256": "51bf8b90a85a3ada8eb6b441db90ee5ca2d8b8ad68683778aa52a93c706ea110"
-  },
-  {
-    "topic": "sports",
-    "title": "Unrivaled heads west as Santa Monica OKs 15-year deal for women\u2019s 3x3 league",
-    "url": "https://www.theguardian.com/sport/2026/dec/16/unrivaled-womens-basketball-santa-monica-miami-move",
-    "published_date": "2026-12-16",
-    "sha256": "3652eb56246c10e847f2b486416bf9deaf2c6507ebc137acd49b3d1b665fabbb"
-  },
-  {
+    "url": "https://indianexpress.com/article/entertainment/hollywood/kevin-feige-says-a-marvel-project-in-india-could-let-the-studio-try-something-new-11005549/",
     "topic": "entertainment",
-    "title": "Sebastian Stan to star in Volodymyr Zelenskyy biopic",
-    "url": "https://www.theguardian.com/film/2026/dec/16/sebastian-stan-volodymyr-zelenskyy-biopic",
-    "published_date": "2026-12-16",
-    "sha256": "3dad481227fa325d17d287d8cc7dd81d26380ff74574f2b852ad62eba6342e9f"
+    "published_date": "2026-12-14",
+    "sha256": "18226dced8902469b36f94d13996f17839df579fa3e30e7c1d0c267c177e874a"
   },
   {
+    "url": "https://indianexpress.com/article/entertainment/tamil/asareeri-teaser-fahadh-faasil-and-c-prem-kumars-next-is-unnerving-11005532/",
     "topic": "entertainment",
-    "title": "Bach Collegium Japan\u2019s exhilarating, dancing Messiah is small but perfectly formed",
-    "url": "https://www.theguardian.com/music/2026/dec/16/bach-collegium-japan-messiah-barbican-review-masaaki-suzuki",
-    "published_date": "2026-12-16",
-    "sha256": "ca918a7ed9dae55bde00f80cd4b0eac248b05c0bbe1dd5d484314af05941f8ce"
+    "published_date": "2026-12-14",
+    "sha256": "61d5ec2714015b79e207d025d4ab7f5895c9a1744eded4a28de53d9b8b3e5c0c"
   },
   {
+    "url": "https://indianexpress.com/article/entertainment/telugu/nandi-awards-2012-16-complete-winners-list-ss-rajamouli-prabhas-and-nani-win-big-11005493/",
     "topic": "entertainment",
-    "title": "Bookish: The Crown of Destiny review \u2013 silly crime-solving fun with crypts, codes \u2026 and a fatal crossword feud",
-    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/16/bookish-the-crown-of-destiny-review-mark-gatiss",
-    "published_date": "2026-12-16",
-    "sha256": "65f708aaa1da7a0e7795202f09a6e430304b0cf8f26bedbcba5cc1284a2ee3bf"
+    "published_date": "2026-12-14",
+    "sha256": "5a504a33cc1b6a27b345f7ba71790035f459f6fb9b994dd537d779b12b6fa862"
   },
   {
+    "url": "https://indianexpress.com/article/entertainment/bollywood/did-salman-khan-and-kabir-khan-have-a-fallout-mini-mathur-clears-the-air-11005481/",
     "topic": "entertainment",
-    "title": "The lion, the witch and the Woodbines: why does Meryl Streep\u2019s Aslan sound like she\u2019s on 60 a day?",
-    "url": "https://www.theguardian.com/film/2026/dec/16/the-magicians-nephew-meryl-streep-voice-aslan-lion-the-witch-and-the-wardobe",
-    "published_date": "2026-12-16",
-    "sha256": "c9677232879e26eb0ea31fa61981d6ce342226480e1eb3df7a047eb77416a1e6"
+    "published_date": "2026-12-14",
+    "sha256": "73f151cb110ff9d3d5a98d9b9f617fccd08ed3334ce2a641f3706c0a9d1cc040"
   },
   {
-    "topic": "entertainment",
-    "title": "The 50 best albums of 2026: No 3 \u2013 Fontaines DC: Dopamine Chamber",
-    "url": "https://www.theguardian.com/music/2026/dec/16/the-50-best-albums-of-2026-no-3-fontaines-dc-dopamine-chamber",
-    "published_date": "2026-12-16",
-    "sha256": "8d44aad8096e695660694e8f438cdc5f695529f143f8b86bd3fbc88a7fef38dc"
-  },
-  {
-    "topic": "entertainment",
-    "title": "The 50 best TV shows of 2026: No 4 \u2013 Small Prophets",
-    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/16/the-50-best-tv-shows-of-2026-no-4-small-prophets",
-    "published_date": "2026-12-16",
-    "sha256": "db43a0c8300defd2b4cb7c29eaccf6919746431d604c966b1666701d961c8a96"
-  },
-  {
-    "topic": "current_affairs",
-    "title": "The Range, Homebase and Wilko hit by cybersecurity incident",
-    "url": "https://www.theguardian.com/business/2026/dec/16/the-range-homebase-and-wilko-hit-by-cybersecurity-incident",
-    "published_date": "2026-12-16",
-    "sha256": "0019aa8ff0c098ae8cd7ae38382ac90a7e303a39eccb153e09acc728274539f1"
-  },
-  {
-    "topic": "current_affairs",
-    "title": "Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal",
-    "url": "https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools",
-    "published_date": "2026-12-16",
-    "sha256": "9ccecca907fd7cf16efcd9d86863611cd5b00d092f799f66f41ae1f18063ce60"
-  },
-  {
-    "topic": "current_affairs",
-    "title": "UN likely to appoint first caretaker secretary general in 65 years as security council remains deadlocked",
-    "url": "https://www.theguardian.com/world/2026/dec/16/prospect-of-leaderless-un-exposes-deep-divisions-and-protracted-procedures",
-    "published_date": "2026-12-16",
-    "sha256": "8cba9c50732cd8d976eca60a9b8bb92d7b03e3af0ebea58d3e467cb6ea1e9596"
-  },
-  {
-    "topic": "current_affairs",
-    "title": "FCA chair backs chief executive after shock cancellation of \u00a39.1bn compensation scheme",
-    "url": "https://www.theguardian.com/business/2026/dec/16/fca-chair-backs-chief-executive-data-error-leads-to-shock-cancellation-of-91bn-compensation-scheme",
-    "published_date": "2026-12-16",
-    "sha256": "7a1b5d37cf931a31b589576a2955af481119ce40526abb8eed7662f7eff0760b"
-  },
-  {
-    "topic": "current_affairs",
-    "title": "Meta planned to scan and destroy books to train AI systems, documents show",
-    "url": "https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show",
-    "published_date": "2026-12-16",
-    "sha256": "d4a36417881f39e90209a6219cf09a65f119de199b25a770e6f9845d3f103320"
-  },
-  {
-    "topic": "current_affairs",
-    "title": "Canada spy chief says Iran probably behind attacks on synagogues and US consulate",
-    "url": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china",
-    "published_date": "2026-12-16",
-    "sha256": "ccd26237ac54329cfa715e13a766956af35cb49753bbf20edc721ae15b261d9a"
-  },
-  {
+    "url": "https://indianexpress.com/article/sports/cricket/sunil-gavaskar-ipl-foreign-players-marco-jansen-mitch-marsh-11005470/",
     "topic": "sports",
-    "title": "Barry at the double as dominant Everton end Fleetwood\u2019s Carabao Cup adventure",
-    "url": "https://www.theguardian.com/football/2026/dec/17/fleetwood-everton-carabao-cup-quarter-final-match-report",
+    "published_date": "2026-12-14",
+    "sha256": "dc7242d4332468fde6e29485aa9c754aec52ba2d1af98634ddf589c809bb7f1f"
+  },
+  {
+    "url": "https://indianexpress.com/article/sports/motor-sport/ferrari-infighting-lands-first-casualty-fred-vasseur-11005432/",
+    "topic": "sports",
+    "published_date": "2026-12-14",
+    "sha256": "be00aec7689615eb1ade8e04c622902c3a89e418f586dd4b5b5d22fe33c871e2"
+  },
+  {
+    "url": "https://indianexpress.com/article/world/hafiz-saeed-party-pmml-to-contest-pakistan-punjab-local-government-elections-11005414/",
+    "topic": "current_affairs",
+    "published_date": "2026-12-14",
+    "sha256": "158a294a1e5249cf4b3361e84e5104e438b5169442aa90f8b04199da00c2ab81"
+  },
+  {
+    "url": "https://indianexpress.com/article/sports/shacarri-richardson-interview-makeup-sprinting-olympics-11005406/",
+    "topic": "sports",
+    "published_date": "2026-12-14",
+    "sha256": "df9d589d58cf1e7d52247875d8d6b9c17dc7101fc76d17dabd9d007886eb300e"
+  },
+  {
+    "url": "https://indianexpress.com/article/sports/cricket/nitish-kumar-reddy-weak-link-sunil-gavaskar-india-sri-lanka-11005392/",
+    "topic": "sports",
+    "published_date": "2026-12-14",
+    "sha256": "e2d3aa21cf6987351816da8229ae6d4dd2848dfde032f94a17d4d7de2b127e88"
+  },
+  {
+    "url": "https://indianexpress.com/article/world/jeffreyland-inside-epstein-web-of-powerful-men-and-exploited-women-11005337/",
+    "topic": "current_affairs",
+    "published_date": "2026-12-14",
+    "sha256": "5ea1196ba4b82bc9b589a2ee6fd6f3c680448f6fa4f5ae37fd3809a52b973654"
+  },
+  {
+    "url": "https://indianexpress.com/article/entertainment/bollywood/karan-johar-slams-those-questioning-bollywoods-silence-on-cjp-protests-11005313/",
+    "topic": "entertainment",
+    "published_date": "2026-12-14",
+    "sha256": "bc15043c1651528ec1ac555e64e363fdfa5154ff55606cdfc3a32d4a0d00e497"
+  },
+  {
+    "url": "https://indianexpress.com/article/sports/cricket/kl-rahul-dc-captain-not-sacrifice-strike-rate-quest-stability-ipl-11005275/",
+    "topic": "sports",
+    "published_date": "2026-12-14",
+    "sha256": "162446cc8893671d0a012576775b419ffbdc138bc164ece8faf34e2d33e06a95"
+  },
+  {
+    "url": "https://indianexpress.com/article/entertainment/bollywood/dia-mirza-recalls-buying-her-first-house-in-mumbai-after-3-flops-at-19-it-was-terrifying-11005270/",
+    "topic": "entertainment",
+    "published_date": "2026-12-14",
+    "sha256": "6b24ac2f5d8ea48556b5e284004a3d1860489a7d30f1c5168a865df1bb0abd1f"
+  },
+  {
+    "url": "https://indianexpress.com/article/sports/cricket/pat-cummins-srh-ipl-2027-auction-australia-11005265/",
+    "topic": "sports",
+    "published_date": "2026-12-14",
+    "sha256": "23b61bdcc5861d5d358af253c2e0875a4e3587af1bdda1d5a241adf2b1b5c935"
+  },
+  {
+    "url": "https://indianexpress.com/article/entertainment/web-series/alia-bhatt-hrithik-roshan-suriya-and-nani-give-baar-baar-din-ye-aaye-a-fresh-spin-11005235/",
+    "topic": "entertainment",
+    "published_date": "2026-12-14",
+    "sha256": "1be146f613c36a95c81494c8ec6b7f53c5c4d63d4c2a2649d39c4eb6c3fd0f37"
+  },
+  {
+    "url": "https://indianexpress.com/article/technology/artificial-intelligence/dario-amodei-60-minutes-interview-dangerous-ai-china-highlights-11005232/",
+    "topic": "current_affairs",
+    "published_date": "2026-12-14",
+    "sha256": "dabb2acf3c359dd60dac26ea112ba51a035b49ab111db9818ded289f4f40a242"
+  },
+  {
+    "url": "https://indianexpress.com/article/business/household-inflation-rises-to-6-17-percent-november-11005230/",
+    "topic": "current_affairs",
+    "published_date": "2026-12-14",
+    "sha256": "915f8a6da4f3e6e2c9c78ffdb83b39349a2759cd8b13900c737fe552ce8a0cd7"
+  },
+  {
+    "url": "https://indianexpress.com/article/world/us-news/india-born-nithya-raman-sworn-in-los-angeles-first-south-asian-mayor-11005207/",
+    "topic": "current_affairs",
+    "published_date": "2026-12-14",
+    "sha256": "2b31e98acc72712ae9068aee0be2a3305adf7d0cbcccf99ba43b64c376a18066"
+  },
+  {
+    "url": "https://indianexpress.com/article/entertainment/bollywood/shreya-ghoshal-and-parents-sell-two-mumbai-flats-for-rs-15-5-crore-11005137/",
+    "topic": "entertainment",
+    "published_date": "2026-12-14",
+    "sha256": "d57815388d5401fbe19bd74fe1c0f7c720f0e87eb525a54c85a524cb30ada6a5"
+  },
+  {
+    "url": "https://indianexpress.com/article/entertainment/bollywood/archana-puran-singhs-son-aaryamann-in-debt-till-2-years-ago-buys-mumbai-3-bhk-with-youtube-fee-11005136/",
+    "topic": "entertainment",
+    "published_date": "2026-12-14",
+    "sha256": "60e7525fd4fd7b644df2d330272c238536811632c6cc49655d9303fa2a833494"
+  },
+  {
+    "url": "https://indianexpress.com/article/sports/hockey/hockey-danger-axed-2032-olympics-t20-cricket-included-11007342/",
+    "topic": "sports",
+    "published_date": "2026-12-15",
+    "sha256": "8efbd55edbb4d8a3c7cbf4529a17ead71e844508471ea4733eba71a02b64349e"
+  },
+  {
+    "url": "https://indianexpress.com/article/business/nitin-gadkari-app-based-mobility-10-crore-jobs-2030-11007257/",
+    "topic": "current_affairs",
+    "published_date": "2026-12-15",
+    "sha256": "98678f6d71f46a156e175b10d8102b7b45954e60cfa76a49b16f19d857c79089"
+  },
+  {
+    "url": "https://indianexpress.com/article/entertainment/bollywood/from-ranveer-singh-tiger-shroff-to-ekta-kapoor-bollywood-battles-death-threats-extortion-and-attacks-11007256/",
+    "topic": "entertainment",
+    "published_date": "2026-12-15",
+    "sha256": "68d529c7c80c6a3bb3ddb30c3618326e1e9a2b39e5141b2e837d83f8d66b1923"
+  },
+  {
+    "url": "https://indianexpress.com/article/sports/cricket/chinnaswamy-stadium-rcb-fans-vigil-virat-kohli-last-bengaluru-odi-11007196/",
+    "topic": "sports",
+    "published_date": "2026-12-15",
+    "sha256": "e47d632e7604b9d1eab2be34a288c9d5932f89bc0c0f7544fcda4f33c1462148"
+  },
+  {
+    "url": "https://indianexpress.com/article/world/warren-buffett-will-beneficiaries-family-berkshire-employees-cnbc-becky-quick-11007181/",
+    "topic": "current_affairs",
+    "published_date": "2026-12-15",
+    "sha256": "4c8a91cef6d75f6ac5fc2f364eca4c62a9d5a9f186953034585d69c219cf8c93"
+  },
+  {
+    "url": "https://indianexpress.com/article/sports/cricket/gen-z-focused-ipl-set-to-start-on-march-27-11007169/",
+    "topic": "sports",
+    "published_date": "2026-12-15",
+    "sha256": "418f121e0f322da4cca7209f6476416926ad73cff8eea0da9f41aad95446ee89"
+  },
+  {
+    "url": "https://indianexpress.com/article/entertainment/bollywood/aamir-khan-lectured-global-investor-on-commodity-prices-ruchir-sharma-11007155/",
+    "topic": "entertainment",
+    "published_date": "2026-12-15",
+    "sha256": "1f8aef53f98e4a3340177eca682e744af54e94c1d1d0530ca09c354525fd6a83"
+  },
+  {
+    "url": "https://indianexpress.com/article/entertainment/bollywood/shah-rukh-khan-film-king-trailer-karan-johar-ram-gopal-varma-atlee-reactions-11007133/",
+    "topic": "entertainment",
+    "published_date": "2026-12-15",
+    "sha256": "e73f31799b8517aa3c1818483e4ef597e42c5d1e5e58c8dc68b06a9b355362e1"
+  },
+  {
+    "url": "https://indianexpress.com/article/sports/cricket/ex-csk-coach-says-pakistan-super-leagues-signings-have-rocked-the-foundations-11007122/",
+    "topic": "sports",
+    "published_date": "2026-12-15",
+    "sha256": "7d212e2d5eb9e694957188e28c7db0d6b7a14b1d327b94e073f4108d84be4e12"
+  },
+  {
+    "url": "https://indianexpress.com/article/sports/cricket/why-mohammed-siraj-left-out-india-odi-xi-morne-morkel-answer-issues-11007120/",
+    "topic": "sports",
+    "published_date": "2026-12-15",
+    "sha256": "f2d52fc83900b06bef1e632855d0f633d7e109f13fe82c43cd1988aa908e91d7"
+  },
+  {
+    "url": "https://indianexpress.com/article/sports/cricket/bumrah-or-bust-indias-bowling-crisis-as-world-cup-approaches-11007097/",
+    "topic": "sports",
+    "published_date": "2026-12-15",
+    "sha256": "846965872fe101b8f68e249337d2f831788a58e56f8238468a81db48d0bf3782"
+  },
+  {
+    "url": "https://indianexpress.com/article/entertainment/telugu/megaverse-promo-chiranjeevi-asks-nagarjuna-about-tabu-rumours-11007034/",
+    "topic": "entertainment",
+    "published_date": "2026-12-15",
+    "sha256": "c0c2d35970d6d2dc997cba81e5dd047ff8697d1c60aaf5f718a46f5c8e6e223e"
+  },
+  {
+    "url": "https://indianexpress.com/article/sports/cricket/ipl-2027-auction-top-overseas-players-withdraw-goa-psl-contracts-11007010/",
+    "topic": "sports",
+    "published_date": "2026-12-15",
+    "sha256": "e4520e5b8961cf4ff71cd5a42977ff1dfbdfe74c2047741da3ce820e69d7bede"
+  },
+  {
+    "url": "https://indianexpress.com/article/world/vladimir-putin-defends-ukraine-war-g20-summit-miami-macron-carney-reaction-11007000/",
+    "topic": "current_affairs",
+    "published_date": "2026-12-15",
+    "sha256": "ad123b9d29d4a0718f36573a381d8a7cec60bbe969d4f2486073c430e4666b6a"
+  },
+  {
+    "url": "https://indianexpress.com/article/technology/artificial-intelligence/how-tetris-vintage-video-games-derail-ai-agent-cyber-attacks-11006995/",
+    "topic": "current_affairs",
+    "published_date": "2026-12-15",
+    "sha256": "60180799f206e987fe1ce0a9f9e3f6c02e5511ef5e002c3d0c2934ad513c4e58"
+  },
+  {
+    "url": "https://indianexpress.com/article/sports/chess/javokhir-sindarov-mistake-gukesh-world-champion-obliged-to-win-11006942/",
+    "topic": "sports",
+    "published_date": "2026-12-15",
+    "sha256": "5be9e257254c986a82f2f6a2d050cdaad5354d566fe2eb9af752f626b2cdd07b"
+  },
+  {
+    "url": "https://indianexpress.com/article/political-pulse/randeep-singh-surjewala-congress-rjd-alliance-bihar-11006922/",
+    "topic": "current_affairs",
+    "published_date": "2026-12-15",
+    "sha256": "002bc48e6832b88816fa14e5848f5a04b5df7d4083852124913f9b95eefa862e"
+  },
+  {
+    "url": "https://indianexpress.com/article/entertainment/tamil/jyotika-says-scene-broke-tamil-star-cliches-with-no-songs-climax-action-11006911/",
+    "topic": "entertainment",
+    "published_date": "2026-12-15",
+    "sha256": "7008d75cd2fb0105369b774d175fca05410abcdcbc120c2ac08338f33d50c4ec"
+  },
+  {
+    "url": "https://indianexpress.com/article/political-pulse/from-the-urdu-press-congress-faces-india-bloc-test-could-it-break-up-with-pawar-lalu-11006910/",
+    "topic": "current_affairs",
+    "published_date": "2026-12-15",
+    "sha256": "bff59782b7ab4b841cbbb5e6dbd93445fa1e6ef111ffcf6ab39bb4ddb201f681"
+  },
+  {
+    "url": "https://indianexpress.com/article/entertainment/bollywood/laxman-utekar-says-vithabais-family-knew-about-eetha-questions-sudden-objections-11006899/",
+    "topic": "entertainment",
+    "published_date": "2026-12-15",
+    "sha256": "8f3de0f6b7b5c979100584ed9afcfc11840650d838b82cc59b698b570321161d"
+  },
+  {
+    "url": "https://indianexpress.com/article/sports/cricket/vaughan-where-psl-money-coming-ipl-foreign-underpaid-11006841/",
+    "topic": "sports",
+    "published_date": "2026-12-15",
+    "sha256": "3e80481be06a50c7db7b5b8a24da5901565d8741c49d82f18a75276453c2d428"
+  },
+  {
+    "url": "https://indianexpress.com/article/entertainment/bollywood/alia-bhatt-recalls-adhd-diagnosis-after-rahas-birth-car-that-doesnt-know-how-to-brake-11006836/",
+    "topic": "entertainment",
+    "published_date": "2026-12-15",
+    "sha256": "34a2340288efdc548ab8fe9621740a2979ac06d116ba8d93b6eaab08f1da1132"
+  },
+  {
+    "url": "https://indianexpress.com/article/entertainment/bollywood/alia-bhatt-mahesh-bhatt-married-five-times-opened-up-about-his-affair-11006830/",
+    "topic": "entertainment",
+    "published_date": "2026-12-15",
+    "sha256": "9c8d1d15b14523080b522df458204977251f0278babaf85288b814b1182a8b3f"
+  },
+  {
+    "url": "https://indianexpress.com/article/world/us-news/new-york-jfk-airport-plane-collision-el-al-endeavor-air-passengers-injured-11006816/",
+    "topic": "current_affairs",
+    "published_date": "2026-12-15",
+    "sha256": "49be34bd92446417e1b6643ba5ff7a2edac64089cec9976af97ee30e46c797f8"
+  },
+  {
+    "url": "https://indianexpress.com/article/sports/cricket/david-warner-reignites-sandpaper-gate-issue-mental-toll-psychologist-11006802/",
+    "topic": "sports",
+    "published_date": "2026-12-15",
+    "sha256": "68a7d2ddfb7ee4c190ed85c3fa916f7a94a9da51d645d9fea4fc33fd52965fae"
+  },
+  {
+    "url": "https://indianexpress.com/article/technology/artificial-intelligence/apple-upgrades-siri-ai-and-safari-introduces-a-redesigned-health-app-11006797/",
+    "topic": "current_affairs",
+    "published_date": "2026-12-15",
+    "sha256": "e0551cbe4af3cdbf58088a474da23547100e3f7f67765e26ec0e2b9fa43333b8"
+  },
+  {
+    "url": "https://indianexpress.com/article/entertainment/bollywood/shah-rukh-khans-king-from-deepika-padukone-to-rani-whos-in-and-whos-missing-from-trailer-11006739/",
+    "topic": "entertainment",
+    "published_date": "2026-12-15",
+    "sha256": "5ce591792b03d81e944b8383b785ce75b177340d2e370ae72f60956ef121604f"
+  },
+  {
+    "url": "https://indianexpress.com/article/business/aviation/spicejet-cancels-all-flights-till-end-of-year-as-trouble-mounts-11006723/",
+    "topic": "current_affairs",
+    "published_date": "2026-12-15",
+    "sha256": "88de4da2efb34b4e9d0c85ab6d9d0d6eeca258526b92a6a3bd23774bcca14839"
+  },
+  {
+    "url": "https://indianexpress.com/article/business/india-us-interim-trade-deal-economic-death-warrant-for-apple-growers-skm-piyush-goyal-mulls-higher-mip-11006713/",
+    "topic": "current_affairs",
+    "published_date": "2026-12-15",
+    "sha256": "20d29e1bdae349d76b333911d541032b2e1bc3ffaf4af5662a1ff21ee1178592"
+  },
+  {
+    "url": "https://indianexpress.com/article/entertainment/bollywood/saif-ali-khan-defends-posing-with-orry-amid-latters-feud-with-sara-ibrahim-ali-khan-11006692/",
+    "topic": "entertainment",
+    "published_date": "2026-12-15",
+    "sha256": "0b05344ff271ca5a2fcf3701b8ceb7059e88fec7ad5e2e821eeceb22be3ef2fa"
+  },
+  {
+    "url": "https://indianexpress.com/article/business/eu-lifts-scrap-export-curbs-to-india-ahead-of-trade-deal-easing-carbon-tax-fears-11009073/",
+    "topic": "current_affairs",
+    "published_date": "2026-12-16",
+    "sha256": "4926a371454f14f2ec4ccec38f791f606d05feb0a5eabc9bfd20a36e8671423a"
+  },
+  {
+    "url": "https://indianexpress.com/article/sports/cricket/rohit-sharma-quotes-life-future-india-sri-lanka-2nd-odi-179-11009057/",
+    "topic": "sports",
+    "published_date": "2026-12-16",
+    "sha256": "b1741dd6b622f9283e4bad32bf79c19de8fe24197d2ad3fdb94cc55035ccd7e2"
+  },
+  {
+    "url": "https://indianexpress.com/article/world/indian-nationals-arrested-southern-california-200-million-stolen-nvidia-chips-11009047/",
+    "topic": "current_affairs",
+    "published_date": "2026-12-16",
+    "sha256": "5d7b800b0901fd2ac88fd1e239ac8f2792e7935e30c1ad2b80989e70a80adc28"
+  },
+  {
+    "url": "https://indianexpress.com/article/sports/kajal-dhaka-defeated-vinesh-phogat-final-loss-haryana-trials-11009040/",
+    "topic": "sports",
+    "published_date": "2026-12-16",
+    "sha256": "a53dfd8c616d1727bd89da6f4991e7dd42a41997d5be8470d1ef64cd817b24dd"
+  },
+  {
+    "url": "https://indianexpress.com/article/sports/cricket/mohammed-siraj-rohit-sharma-dunith-wellalage-india-defeat-sri-lanka-11009017/",
+    "topic": "sports",
+    "published_date": "2026-12-16",
+    "sha256": "804af2abde243be3762dba5b0a1eee7a5c78067108895f38f52aae7ef8daec1a"
+  },
+  {
+    "url": "https://indianexpress.com/article/sports/cricket/ipl-auction-2027-rcb-csk-mi-kkr-lsg-gt-pbks-dc-rr-srh-takeaways-11008993/",
+    "topic": "sports",
+    "published_date": "2026-12-16",
+    "sha256": "92a7362dea6f8c71bac0b595cff4b00a1034ee873f15532742e7bce4f498189c"
+  },
+  {
+    "url": "https://indianexpress.com/article/political-pulse/who-was-kamal-kishore-sharma-congress-leader-shot-dead-in-punjab-11008980/",
+    "topic": "current_affairs",
+    "published_date": "2026-12-16",
+    "sha256": "84bcc1650d34fbf31da764735e094b63826b0b4c3815f278ea5d89ca46a9d983"
+  },
+  {
+    "url": "https://indianexpress.com/article/sports/cricket/sonny-baker-ipl-second-costliest-buy-hundred-feeder-league-11008978/",
+    "topic": "sports",
+    "published_date": "2026-12-16",
+    "sha256": "7c4c2f4ff1d6feb6fd75c2af344be34211fdc7799ab907de0d1c5b385984239f"
+  },
+  {
+    "url": "https://indianexpress.com/article/business/sebi-cracks-down-on-grey-market-premium-tells-intermediaries-not-to-publish-figures-11008954/",
+    "topic": "current_affairs",
+    "published_date": "2026-12-16",
+    "sha256": "e475c9eec9aed458c835e25ed413f6c22b1148345029ee29c3d39aae2321de56"
+  },
+  {
+    "url": "https://indianexpress.com/article/sports/cricket/matheesha-pathirana-mumbai-indians-hunted-down-rs-28-crore-ipl-2027-11008943/",
+    "topic": "sports",
+    "published_date": "2026-12-16",
+    "sha256": "d8ce4d94969d50f96f49c2c9a52068fade339e8e405916b3ab010a3d76c8463d"
+  },
+  {
+    "url": "https://indianexpress.com/article/entertainment/telugu/dada-trailer-nandamuri-balakrishna-promises-high-octane-action-set-in-1980s-bombay-11008939/",
+    "topic": "entertainment",
+    "published_date": "2026-12-16",
+    "sha256": "b53c5815ed2c7b99cf81e1d1d94501f2a22f301fc76823597086f45ffcfdd398"
+  },
+  {
+    "url": "https://indianexpress.com/article/world/bangladesh-ncp-leaders-united-bengal-distorted-map-indian-states-victory-day-11008936/",
+    "topic": "current_affairs",
+    "published_date": "2026-12-16",
+    "sha256": "2ff0cdb53b8eca1b8b77621ef356885052087f68f28ccf4317f63dda1cc2d0fe"
+  },
+  {
+    "url": "https://indianexpress.com/article/business/railways-to-run-third-vande-bharat-between-jammu-and-srinagar-check-details-11008871/",
+    "topic": "current_affairs",
+    "published_date": "2026-12-16",
+    "sha256": "02653b0d1630781c7dd4c42802c22db00ce498b9a11d43727d61f4ec3eb9f637"
+  },
+  {
+    "url": "https://indianexpress.com/article/entertainment/television/bigg-boss-20-aamrapali-dubey-gets-evicted-days-before-grand-finale-11008870/",
+    "topic": "entertainment",
+    "published_date": "2026-12-16",
+    "sha256": "3154708aba19dd97f52bfa9803dcc2e989e6fc5cf50b291fec8524cc6fdc7017"
+  },
+  {
+    "url": "https://indianexpress.com/article/business/lt-chairman-emeritus-a-m-naik-dies-mumbai-11008852/",
+    "topic": "current_affairs",
+    "published_date": "2026-12-16",
+    "sha256": "89d52f89a15c9e3ae532e185bd41955040baa76d0ee6a45c3ba96d4ae2de2a7c"
+  },
+  {
+    "url": "https://indianexpress.com/article/entertainment/bollywood/tara-sutaria-ap-dhillon-veer-pahariya-concert-controversy-smear-campaign-11008842/",
+    "topic": "entertainment",
+    "published_date": "2026-12-16",
+    "sha256": "ff20948b70af41e8f887ba6a735c2cff876dfa0fbd154ee53695dc683f988857"
+  },
+  {
+    "url": "https://indianexpress.com/article/entertainment/web-series/disha-patani-visiting-close-friend-tiger-shroff-after-firing-incident-love-doesnt-fade-11008822/",
+    "topic": "entertainment",
+    "published_date": "2026-12-16",
+    "sha256": "13b58482fa52dc7d4e6a107bf1e633135983eb8e9fb052fd30434fcd535a6046"
+  },
+  {
+    "url": "https://indianexpress.com/article/technology/artificial-intelligence/openai-report-ai-agent-adoption-indian-businesses-2026-11008805/",
+    "topic": "current_affairs",
+    "published_date": "2026-12-16",
+    "sha256": "f5c7ce954e0f17d91cf5ce76a1a465311e79e98cdd127099f5b5a6b564fee3f4"
+  },
+  {
+    "url": "https://indianexpress.com/article/sports/cricket/rohit-sharma-turns-back-clock-missed-runs-177-india-sri-lanka-11008788/",
+    "topic": "sports",
+    "published_date": "2026-12-16",
+    "sha256": "7205c8ac2c9329aa25500b9443d2a7fd7dae1b2a51c66b8529f3f793798fdd5a"
+  },
+  {
+    "url": "https://indianexpress.com/article/entertainment/television/bigg-boss-20-finale-voting-online-how-to-vote-voting-lines-closing-time-11008785/",
+    "topic": "entertainment",
+    "published_date": "2026-12-16",
+    "sha256": "42e103ab5271b684cc49ce882c408fa7cd1ac7a1d5d2cde8e207bd96d105efb0"
+  },
+  {
+    "url": "https://indianexpress.com/article/sports/vinesh-phogat-haryana-trials-loss-kajal-dhaka-comeback-stalled-11008749/",
+    "topic": "sports",
+    "published_date": "2026-12-16",
+    "sha256": "13426d6f08d4a311b5b22993405d1d88ba7ac1c1ab411f6d5aec98e0b57026dc"
+  },
+  {
+    "url": "https://indianexpress.com/article/world/uk-pm-andy-burnham-replaces-bbc-licence-fee-universal-household-levy-11008746/",
+    "topic": "current_affairs",
+    "published_date": "2026-12-16",
+    "sha256": "ef1a2af3b5383a3b764557f4e672fca81696167bbc324bd9a3175c3dd67ecaa1"
+  },
+  {
+    "url": "https://indianexpress.com/article/entertainment/bollywood/shraddha-kapoor-eetha-rs-129-cr-box-office-success-getting-respect-as-an-actor-11008740/",
+    "topic": "entertainment",
+    "published_date": "2026-12-16",
+    "sha256": "ba389a777cc5624d097a7f09aa09c57c1bbc0bb132c134c8ec332f96177dc76f"
+  },
+  {
+    "url": "https://indianexpress.com/article/entertainment/telugu/ruhani-sharma-hits-back-at-rumours-linking-her-to-pavan-sadineni-11008734/",
+    "topic": "entertainment",
+    "published_date": "2026-12-16",
+    "sha256": "ef463a2c753128c7b0cd84bfbca73658d1f5172d34bdd5b92ccfbc0d2cbd0784"
+  },
+  {
+    "url": "https://indianexpress.com/article/political-pulse/sanjay-jha-jdu-president-nishant-kumar-nitish-succession-11008648/",
+    "topic": "current_affairs",
+    "published_date": "2026-12-16",
+    "sha256": "f96999b42367f612c97b878df22efd69a92758b90cacbbea710f3b9fd28c33ef"
+  },
+  {
+    "url": "https://indianexpress.com/article/entertainment/telugu/ravi-shankar-walks-out-of-nandi-awards-ceremony-name-confusion-felt-humiliated-11008603/",
+    "topic": "entertainment",
+    "published_date": "2026-12-16",
+    "sha256": "0a5abbb8c4f465115209bbc19399f0cae0c2e4637d7325aa02d9de03c7b6765a"
+  },
+  {
+    "url": "https://indianexpress.com/article/sports/cricket/sonny-baker-delhi-capitals-ipl-2027-auction-rs-24-crore-11008489/",
+    "topic": "sports",
+    "published_date": "2026-12-16",
+    "sha256": "e14058c5e48cdb31d12d49f052fccf480169257cdf4a521efd47d2a7ad53f9d6"
+  },
+  {
+    "url": "https://indianexpress.com/article/sports/imane-khelif-pro-debut-knockout-elsa-hemat-gender-controversy-11008464/",
+    "topic": "sports",
+    "published_date": "2026-12-16",
+    "sha256": "152834cd5990c6463c3fff4f84933dbdf8289f2765c0b0ec66a33fe399dcd50a"
+  },
+  {
+    "url": "https://indianexpress.com/article/entertainment/tamil/anirudh-ravichander-meditates-performs-seva-rishikesh-glamorous-wedding-kavya-maran-11008450/",
+    "topic": "entertainment",
+    "published_date": "2026-12-16",
+    "sha256": "c02187e9037d17b498c8e2c68b2560f651d6565d5914e497b92d2ea2a8d13f10"
+  },
+  {
+    "url": "https://indianexpress.com/article/world/us-house-votes-415-5-override-president-donald-trump-veto-jeffrey-epstein-files-bill-senate-11010541/",
+    "topic": "current_affairs",
     "published_date": "2026-12-17",
-    "sha256": "feabede2a3e87a7fbf936c4b72c4f957dff74b7779615294f35162f1d1ad7535"
+    "sha256": "281b5bd807f0e2f927a2de8eb425ba715f192df6e8a32a7daa6fa7c341660b72"
   },
   {
-    "topic": "sports",
-    "title": "Gerwyn Price crashes out of World Darts in shock defeat to Raymond Smith",
-    "url": "https://www.theguardian.com/sport/2026/dec/17/stephen-bunting-relieved-win-motomu-sakai-gerwyn-price-pdc-world-darts",
-    "published_date": "2026-12-17",
-    "sha256": "5c3d39d16d000bc2c446ae9b3ca4805a4f5748a93e65441084da084ee625c828"
-  },
-  {
-    "topic": "sports",
-    "title": "RB Leipzig ready to block January move by Arsenal for Antonio Nusa",
-    "url": "https://www.theguardian.com/football/2026/dec/17/rb-leipzig-ready-block-january-move-arsenal-antonio-nusa",
-    "published_date": "2026-12-17",
-    "sha256": "ceca89148dc301db6da1bc634fb318f931127a44fd9571d3ec7dbf48656eeebb"
-  },
-  {
-    "topic": "sports",
-    "title": "Asa Tribe \u2018enjoying every minute\u2019 of remarkable England debut in South Africa",
-    "url": "https://www.theguardian.com/sport/2026/dec/17/tribe-enjoying-every-minute-of-remarkable-england-debut-against-south-africa",
-    "published_date": "2026-12-17",
-    "sha256": "d83acc82e645ba36374aa47ba8b83c32e1a5cc530b26b3d1547ed85956e0aaf1"
-  },
-  {
-    "topic": "sports",
-    "title": "\u2018Decisions were made\u2019: Matt Turner on the dream of winning MLS Cup and his USMNT snubs",
-    "url": "https://www.theguardian.com/football/2026/dec/17/matt-turner-interview-mls-cup-usmnt-new-england-revolution",
-    "published_date": "2026-12-17",
-    "sha256": "d30e94930aff37708c2ed6fe666a647c8d9d3a9be707cf8f1f47f6a2776b46b5"
-  },
-  {
-    "topic": "sports",
-    "title": "Duckett and Gay offer glimpse of a new England before familiar clatter of wickets",
-    "url": "https://www.theguardian.com/sport/2026/dec/17/for-two-happy-hours-it-was-possible-to-forget-who-england-have-been-and-dream-of-who-they-can-become",
-    "published_date": "2026-12-17",
-    "sha256": "2e592501bfb7aaf7d2f3dc1fbd580e9bd407a0e9955a1d02921f54ea4d89ec43"
-  },
-  {
+    "url": "https://indianexpress.com/article/entertainment/bollywood/aishwarya-rai-abhishek-bachchan-kareena-shahid-ambani-school-annual-day-11010488/",
     "topic": "entertainment",
-    "title": "Robert Pattinson will be a \u2018rock star James Bond\u2019, says director Denis Villeneuve",
-    "url": "https://www.theguardian.com/film/2026/dec/17/robert-pattinson-rock-star-james-bond-director-denis-villeneuve",
     "published_date": "2026-12-17",
-    "sha256": "b577906da7de1b75455405c9039047f58a1388e2191f8c1a82f661a184017170"
+    "sha256": "8f89636ea4bc5f51f67e76d90b36069aea77501be7b7965be2e863fffae82616"
   },
   {
-    "topic": "entertainment",
-    "title": "Neutrality is a cop-out: why 2026 was the year for politically aware pop music",
-    "url": "https://www.theguardian.com/music/2026/dec/17/2026-politics-pop-music",
-    "published_date": "2026-12-17",
-    "sha256": "e95cf99fb7d1db7a3217141c326ada2cd13821036438567ff9eb74c4dc5115d4"
-  },
-  {
-    "topic": "entertainment",
-    "title": "Epstein: Secrets, Power and Lies With Emily Maitlis review \u2013 she took on Andrew \u2026 now she\u2019s digging into the files",
-    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/17/jeffrey-epstein-secrets-power-and-lies-with-emily-maitlis-review-channel-4",
-    "published_date": "2026-12-17",
-    "sha256": "fdbc47353d7720be432b2ff64eed36f3c53f1df6723938704df38e33a7ae1775"
-  },
-  {
-    "topic": "entertainment",
-    "title": "\u2018I think my dad would be honoured\u2019: Clark Gable\u2019s son defends licensing his father\u2019s likeness for an AI-generated \u2018microdrama\u2019",
-    "url": "https://www.theguardian.com/film/2026/dec/17/ai-generated-clark-gable-online-microdrama",
-    "published_date": "2026-12-17",
-    "sha256": "5c31faa72f34066ce1ecbd549c545f3ca4964c4b4374c5ebd942f0c5658c4e64"
-  },
-  {
-    "topic": "current_affairs",
-    "title": "Bank of England leaves interest rates on hold at 4%",
-    "url": "https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy",
-    "published_date": "2026-12-17",
-    "sha256": "bb89e91397d6471cc58f47e02133950e64a7290aebf07d5e64141c11d7821379"
-  },
-  {
-    "topic": "current_affairs",
-    "title": "TikTok hit with record \u20ac1.9bn EU fine over impact of \u2018slot machine-like\u2019 app",
-    "url": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
-    "published_date": "2026-12-17",
-    "sha256": "7120b3df032dbfcc2439b4f951ac8f4625846230cbed55122053bf584799dcdd"
-  },
-  {
-    "topic": "current_affairs",
-    "title": "Egypt to train new police force in Gaza after deal with Trump\u2019s Board of Peace",
-    "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
-    "published_date": "2026-12-17",
-    "sha256": "bfd1c3f39645767eb43efbfb14997a77f5e2030511c085a582a62701fb8328d9"
-  },
-  {
-    "topic": "current_affairs",
-    "title": "Failing water companies to become public-owned or not for profit, says Burnham",
-    "url": "https://www.theguardian.com/business/2026/dec/17/failing-water-companies-public-owned-not-for-profit-burnham-10-year-plan",
-    "published_date": "2026-12-17",
-    "sha256": "16cc9ea9e44fb19a60276e18d87a394ac0fd786bf036f303323bc993ded13004"
-  },
-  {
-    "topic": "current_affairs",
-    "title": "HSBC prevents AI agents from accessing customer accounts",
-    "url": "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts",
-    "published_date": "2026-12-17",
-    "sha256": "bbb3ab1ccd1221d5c4388c613fbb2829d15fd98dc3d46038fc422c3d6668df18"
-  },
-  {
+    "url": "https://indianexpress.com/article/sports/india-men-world-squash-team-championships-medal-confirm-11010462/",
     "topic": "sports",
-    "title": "European football: Lazio tighten grip on top spot in Serie A after thrashing Frosinone",
-    "url": "https://www.theguardian.com/football/2026/dec/18/europe-lazio-serie-a-frosinone-bundesliga-bayern-munich-werder-bremen",
+    "published_date": "2026-12-17",
+    "sha256": "ff9b6de361b8bade7bc512d1323df13f30f829ddb6d70884d3cb299cc0d382c8"
+  },
+  {
+    "url": "https://indianexpress.com/article/world/nvidia-ai-chips-scandal-alice-huang-indictment-howard-lutnick-senate-hearing-jensen-huang-11010452/",
+    "topic": "current_affairs",
+    "published_date": "2026-12-17",
+    "sha256": "746824f1352f727cf49fd714bc9635b8a67dd54fee28cb38836392b9cbb343a1"
+  },
+  {
+    "url": "https://indianexpress.com/article/entertainment/hollywood/avengers-doomsday-co-director-joe-russo-responds-to-negative-reviews-form-your-own-opinions-11010439/",
+    "topic": "entertainment",
+    "published_date": "2026-12-17",
+    "sha256": "cb9be5bfe71884ebcc8dc46b7fea0939fb1f9df803b7409dd4a05a48aab6646d"
+  },
+  {
+    "url": "https://indianexpress.com/article/political-pulse/maharashtra-congress-ncp-sp-india-bloc-delimitation-bill-11010416/",
+    "topic": "current_affairs",
+    "published_date": "2026-12-17",
+    "sha256": "8aed4e468e230fd91f13100a9b638064c7bdbd2a56e8d9a5786df8de3d38c7c7"
+  },
+  {
+    "url": "https://indianexpress.com/article/sports/cricket/punjab-kings-legal-action-marco-jansen-ipl-retirement-ness-wadia-11010382/",
+    "topic": "sports",
+    "published_date": "2026-12-17",
+    "sha256": "9ed30aed886ec263996c75ac115967bcb268803a4e16deead8fd8c819082e6eb"
+  },
+  {
+    "url": "https://indianexpress.com/article/entertainment/web-series/harry-potter-series-first-reactions-critics-praise-young-cast-faithful-adaptation-11010335/",
+    "topic": "entertainment",
+    "published_date": "2026-12-17",
+    "sha256": "4ba6bde47a05bd066d737a1c2acdee9dc4d1fa07eaadf7372ca8b3866decf6f4"
+  },
+  {
+    "url": "https://indianexpress.com/article/entertainment/opinion-entertainment/disha-patani-koffee-with-karan-rapid-fire-shows-she-is-much-more-than-a-lesbian-with-no-ribs-11010311/",
+    "topic": "entertainment",
+    "published_date": "2026-12-17",
+    "sha256": "8c6e1c3e6d670cb133710e3d45e48f4982b449bbec275c4349e985469972aec8"
+  },
+  {
+    "url": "https://indianexpress.com/article/sports/cricket/who-knew-paul-walter-sonny-baker-dc-lsg-already-family-11010302/",
+    "topic": "sports",
+    "published_date": "2026-12-17",
+    "sha256": "1d75f0fab4a6ec021b31f94bc68c4722b3cfcc6a86353a0ee48a78abb67a3fd3"
+  },
+  {
+    "url": "https://indianexpress.com/article/sports/cricket/psl-ceo-salman-naseer-leagues-profits-players-ipl-comparison-11010276/",
+    "topic": "sports",
+    "published_date": "2026-12-17",
+    "sha256": "ced0216b6a212fc53bd899c7971f68a0b0e6efb96406249bdc447eef8994923b"
+  },
+  {
+    "url": "https://indianexpress.com/article/technology/tech-news-technology/annas-archive-goes-offline-what-to-know-shadow-library-11010259/",
+    "topic": "current_affairs",
+    "published_date": "2026-12-17",
+    "sha256": "ce3fb33367eb1e38460ffe94545b8bc19e7bd337e5897dbf0718b807857ce032"
+  },
+  {
+    "url": "https://indianexpress.com/article/entertainment/malayalam/athimanoharam-trailer-mohanlal-eccentric-cop-lands-in-trouble-in-tharun-moorthy-film-11010256/",
+    "topic": "entertainment",
+    "published_date": "2026-12-17",
+    "sha256": "11f61b490ec0ede8eefa510763f5a28a232618d743de5afb61616016ea65600d"
+  },
+  {
+    "url": "https://indianexpress.com/article/business/govt-counts-on-imports-to-ease-sugar-supply-position-sanjeev-chopra-11010229/",
+    "topic": "current_affairs",
+    "published_date": "2026-12-17",
+    "sha256": "2f749d4593f1d792c1aaaa207dcb69b3559950fcec6f657148777cedeecb43c5"
+  },
+  {
+    "url": "https://indianexpress.com/article/world/uk-abolish-house-of-lords-pm-andy-burnham-elected-senate-nations-regions-11010222/",
+    "topic": "current_affairs",
+    "published_date": "2026-12-17",
+    "sha256": "4cec8baea8d8c82bc9fad1ba7fcb17eca3e75ebecaf9b4fc3e9dd62bcbc290ae"
+  },
+  {
+    "url": "https://indianexpress.com/article/entertainment/web-series/unaccustomed-earth-review-frieda-pinto-siddharth-show-is-pretty-but-passionless-11010221/",
+    "topic": "entertainment",
+    "published_date": "2026-12-17",
+    "sha256": "3f708077d92bab3dfff46f540428de61979bcb2f4a01ed556c3b39f596c8cd49"
+  },
+  {
+    "url": "https://indianexpress.com/article/sports/cricket/liam-livingstone-ipl-retirement-csk-karachi-kings-psl-2027-11010215/",
+    "topic": "sports",
+    "published_date": "2026-12-17",
+    "sha256": "80c80fcfc93da3725bd87caebd969eae4eb3606fe06e5b10565438809016f255"
+  },
+  {
+    "url": "https://indianexpress.com/article/business/indian-railways-plans-b35-350-kmph-made-in-india-bullet-train-after-b28-11010208/",
+    "topic": "current_affairs",
+    "published_date": "2026-12-17",
+    "sha256": "b36697a85b902cd9a70355e555dbe0febf3589605f5312506aabce572d7ca73f"
+  },
+  {
+    "url": "https://indianexpress.com/article/world/g20-summit-miami-viral-moments-donald-trump-narendra-modi-carpet-giorgia-meloni-selfie-tayyip-erdogan-melania-trump-11010199/",
+    "topic": "current_affairs",
+    "published_date": "2026-12-17",
+    "sha256": "02daa050a18c9a9ad5f6e1ce073c905aff6e9a6e32147178089e3b4e3638e4d0"
+  },
+  {
+    "url": "https://indianexpress.com/article/sports/manisha-bhanwala-world-champion-olympic-glory-haryana-trials-11010176/",
+    "topic": "sports",
+    "published_date": "2026-12-17",
+    "sha256": "97df2d621ea3b84c05bdf7e82b90f59655ee3544eac2dfffd69abfcac3269f2d"
+  },
+  {
+    "url": "https://indianexpress.com/article/entertainment/telugu/telugu-actor-poojitha-jonnalagadda-dies-at-50-son-charitharyan-pens-note-11010169/",
+    "topic": "entertainment",
+    "published_date": "2026-12-17",
+    "sha256": "227b8c7ab15501c13e69bb7c0e77d7fdef8ea8fadb715fa30249cf495764b1de"
+  },
+  {
+    "url": "https://indianexpress.com/article/sports/cricket/yashasvi-jaiswal-rajasthan-royals-sangakkara-options-committed-11010142/",
+    "topic": "sports",
+    "published_date": "2026-12-17",
+    "sha256": "27c8d1a42719642392d8f1ec2a8150c6cb5af88d8a12dd00ca56b26aed045d58"
+  },
+  {
+    "url": "https://indianexpress.com/article/entertainment/bollywood/rakhi-sawant-was-called-fat-uneducated-says-no-bollywood-star-came-for-mothers-funeral-11010140/",
+    "topic": "entertainment",
+    "published_date": "2026-12-17",
+    "sha256": "083dd71682d0d5666c29bdf99d5f8003069ef77f732f4d725da0400a375d8566"
+  },
+  {
+    "url": "https://indianexpress.com/article/sports/cricket/shubman-gill-14-months-still-waiting-defining-odi-series-win-11010132/",
+    "topic": "sports",
+    "published_date": "2026-12-17",
+    "sha256": "bf3241253a9d0ecec43dda685fe5f3b84e189e7a65c2def9b7e2041819ad65a3"
+  },
+  {
+    "url": "https://indianexpress.com/article/entertainment/hollywood/avengers-doomsday-box-office-collection-day-1-early-report-rs-281-crore-11010110/",
+    "topic": "entertainment",
+    "published_date": "2026-12-17",
+    "sha256": "6ef944c1680e67cf3f60442c5a9b43498e6c73a254c35345d2e6811521c94bbe"
+  },
+  {
+    "url": "https://indianexpress.com/article/entertainment/music/banjaare-brothers-chatgpts-help-promote-bairan-india-breakout-hit-2026-100-ideas-11010054/",
+    "topic": "entertainment",
+    "published_date": "2026-12-17",
+    "sha256": "f2627465827a12375a251671c34f75c742fb551bbbeefb2fe44ab747c14724a6"
+  },
+  {
+    "url": "https://indianexpress.com/article/sports/chess/kirill-shevchenko-apology-cheating-scandal-sindarov-world-cship-11010037/",
+    "topic": "sports",
+    "published_date": "2026-12-17",
+    "sha256": "98303a5286c9cdb25e69bc736ca0b890048139b1dd9262a6094fcad80c25b05a"
+  },
+  {
+    "url": "https://indianexpress.com/article/world/microsoft-365-services-down-outage-users-face-login-issues-503-errors-11010023/",
+    "topic": "current_affairs",
+    "published_date": "2026-12-17",
+    "sha256": "baa2c091afa0f7ddd28998714c6e53f60505c6177b0472660e62239a3b03116a"
+  },
+  {
+    "url": "https://indianexpress.com/article/sports/badminton/pv-sindhu-ayush-shetty-coach-irwansyah-badminton-association-of-india-11009953/",
+    "topic": "sports",
+    "published_date": "2026-12-17",
+    "sha256": "7a12974972a07ca6df517e151cef5cc3735ef279bbf191c7f926eaabfc2a1bcc"
+  },
+  {
+    "url": "https://indianexpress.com/article/entertainment/bollywood/shah-rukh-khan-praises-sachin-jigar-duos-music-in-king-picks-his-favourite-song-11011979/",
+    "topic": "entertainment",
     "published_date": "2026-12-18",
-    "sha256": "a2a962626f4d9b4e7609dfaaa8be335d926931b26774310cfab0dd46e4e7d997"
+    "sha256": "d0821f9b41c4e88510c178a6f537ddf07cb5b986f17866bf6a925dbdf3fbee7f"
   },
   {
-    "topic": "sports",
-    "title": "You went to a game with your partner. Now your relationship is a reality TV show",
-    "url": "https://www.theguardian.com/sport/2026/dec/18/sports-tv-viral-couples-kiss-cam-fan-privacy",
+    "url": "https://indianexpress.com/article/entertainment/telugu/chiranjeevi-recalls-being-jealous-of-nagarjuna-over-geethanjali-kissing-scene-11011933/",
+    "topic": "entertainment",
     "published_date": "2026-12-18",
-    "sha256": "0cf587b9781e29df2efaee03aaeb39246207d2b667573fb6647a6a5854d9fd7e"
+    "sha256": "73fb4ff7036077067b9120533d2155561f76bad0e5ea466f07c1eeb01190652a"
   },
   {
+    "url": "https://indianexpress.com/article/sports/cricket/srh-ipl-2027-auction-varun-aaron-shai-hope-shimron-hetmyer-11011929/",
     "topic": "sports",
-    "title": "Roberto Mart\u00ednez is polite, pleasant and an uninspiring choice to lead the USMNT",
-    "url": "https://www.theguardian.com/football/2026/dec/18/roberto-martinez-usmnt-coaching-job",
     "published_date": "2026-12-18",
-    "sha256": "105c4b56d437db217a8754a5b2484939e32af039204a1fff36747a41c0fdbed6"
+    "sha256": "5b189646a03b35499750834e49d8f3c45dde8d0ef42eef91a63a0599b16f2581"
   },
   {
-    "topic": "sports",
-    "title": "South Africa admit they were \u2018well and truly outplayed\u2019 by Baker and England",
-    "url": "https://www.theguardian.com/sport/2026/dec/18/cricket-first-test-day-two-south-africa-admit-they-were-well-and-truly-outplayed-by-baker-and-england",
+    "url": "https://indianexpress.com/article/entertainment/telugu/nagarjuna-was-deeply-hurt-after-son-naga-chaitanya-divorce-from-samantha-ruth-prabu-11011898/",
+    "topic": "entertainment",
     "published_date": "2026-12-18",
-    "sha256": "73bcc9b0016c06716dd02728e23841c24b3a7f5a7b518aaa10e7834bca3f1187"
+    "sha256": "b3c3e785e3c0a837f985f310249571f7bab4be54cb406266907a18afd7aac6ae"
   },
   {
-    "topic": "entertainment",
-    "title": "Baluji Shrivastav obituary",
-    "url": "https://www.theguardian.com/music/2026/dec/18/baluji-shrivastav-obituary",
+    "url": "https://indianexpress.com/article/sports/cricket/marco-jansen-kevin-pietersen-down-in-dumps-ipl-psl-controversy-11011888/",
+    "topic": "sports",
     "published_date": "2026-12-18",
-    "sha256": "c23ec044c421a65d666af867888891be5a33e1f80e3844893345ad96bfb55863"
+    "sha256": "8d4bf6df39ed033a5f128160fb5b204754644b76814b0e9c6fac799add583f5f"
   },
   {
+    "url": "https://indianexpress.com/article/entertainment/television/bigg-boss-20-finalist-qazi-touqeer-gets-support-from-amaal-mallik-11011880/",
     "topic": "entertainment",
-    "title": "Avengers: Doomsday has shown that Hollywood has learned nothing in 2026",
-    "url": "https://www.theguardian.com/film/2026/dec/18/avengers-doomsday-hollywood-marvel",
     "published_date": "2026-12-18",
-    "sha256": "aa551fadf37b131097b6acd2be6306cf0f76940440f0d3792f9b02305291ecfa"
+    "sha256": "1e4fa61ddd5e0764208767873798eec78ffae331a7bb3118cced6cb29e118e8d"
   },
   {
+    "url": "https://indianexpress.com/article/entertainment/malayalam/iffk-2026-cm-promises-permanent-venue-for-fest-gugus-world-chevittorma-and-selvi-win-big-11011879/",
     "topic": "entertainment",
-    "title": "Harvey Goldsmith obituary",
-    "url": "https://www.theguardian.com/music/2026/dec/18/harvey-goldsmith-obituary",
     "published_date": "2026-12-18",
-    "sha256": "a65f1084e199db687446515a90ec60db364b9686aaf2aac9a7022686bdddbd3f"
+    "sha256": "3bbc8f4b7705c84c68913cdf93bce5e5aa3b14266322f897860cd1d6b04a98d3"
   },
   {
-    "topic": "current_affairs",
-    "title": "Christmas \u2018panic weekend\u2019 shopping expected to hit record \u00a33.6bn in UK",
-    "url": "https://www.theguardian.com/business/2026/dec/18/christmas-panic-weekend-shopping-sales-uk",
+    "url": "https://indianexpress.com/article/sports/india-historic-bronze-world-squash-team-championships-france-semi-11011877/",
+    "topic": "sports",
     "published_date": "2026-12-18",
-    "sha256": "e9284c49dbb540a653ffd661546b5398ea81936025decc7828fb43a90a23f038"
+    "sha256": "66939a147011ea5b7028e3f13d7dd6b398ae9bb39b641df1fce8171b4330bdcb"
   },
   {
+    "url": "https://indianexpress.com/article/business/rbi-mpc-minutes-sanjay-malhotra-repo-rate-6-percent-inflation-tightening-11011856/",
     "topic": "current_affairs",
-    "title": "Leading Google AI researcher resigns, warning of \u2018AI Chernobyl\u2019 and calling for slowdown",
-    "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
     "published_date": "2026-12-18",
-    "sha256": "e1b0b48003ae8b10878c00cdb65689436f71888c1782887ccab2ed8bc200aa53"
+    "sha256": "f1d6a00536ab5f9ce7db5e4cdb0425dac3e4709abcf1beedc606cc2be0f955cb"
   },
   {
-    "topic": "current_affairs",
-    "title": "First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment",
-    "url": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
+    "url": "https://indianexpress.com/article/sports/cricket/nahid-rana-ipl-auction-rajasthan-royals-15-cr-bangladesh-pacer-11011853/",
+    "topic": "sports",
     "published_date": "2026-12-18",
-    "sha256": "e1bdef11c9b3db4ed04d053454dcb9172d8e1e912c2cc01697548597d273edce"
+    "sha256": "4ba6286f01b26e4ed9b269dd8a4009bc140d0b9228e1e7cdb2d52ecd6f0414df"
   },
   {
+    "url": "https://indianexpress.com/article/technology/artificial-intelligence/adobe-launches-new-tools-to-help-businesses-adapt-to-ai-powered-online-shopping-11011832/",
     "topic": "current_affairs",
-    "title": "Vinted investigates fraudulent ad that directed app users to scam website",
-    "url": "https://www.theguardian.com/business/2026/dec/18/vinted-investigation-fraudulent-ad-scam-website",
     "published_date": "2026-12-18",
-    "sha256": "49cdc0a0146f5c41939a74d773181047c4984a25dc4ccdad97dc1f23238673ba"
+    "sha256": "f26cf8e3d4169684dc266fbd7e441022a6363e374f60ffce0a4146060e55d774"
   },
   {
+    "url": "https://indianexpress.com/article/business/no-ai-companions-doomscrolling-india-proposes-sweeping-social-media-curbs-kids-11011829/",
     "topic": "current_affairs",
-    "title": "Anthropic paid UK staff \u00a31.2m on average last year",
-    "url": "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year",
     "published_date": "2026-12-18",
-    "sha256": "1c4688c8625dbf098fae38ee3b836747d3a2cb325295a33615ef948ed1e7585e"
+    "sha256": "1ed8426d3536c73dcfc5ebc795bb04bf55dfc21d25d725caa9a963e0fe6156c3"
   },
   {
-    "topic": "current_affairs",
-    "title": "Palestinian woman with terminal cancer held by Israel for two months for carrying headphones",
-    "url": "https://www.theguardian.com/world/2026/dec/18/palestinian-woman-with-terminal-cancer-held-by-israel-for-two-months-for-carrying-headphones",
+    "url": "https://indianexpress.com/article/sports/cricket/india-spin-unravels-ravindra-jadeja-kuldeep-yadav-struggle-11011775/",
+    "topic": "sports",
     "published_date": "2026-12-18",
-    "sha256": "331feeaf6be84164197325733dcb3954211a7b29fa28ef321e1fa7f349d9268e"
+    "sha256": "564a6458eba017a70bef10f22b3fc13ab555b93fb6e519af1bfc649e459e975c"
   },
   {
-    "topic": "sports",
-    "title": "\u2018A soft situation\u2019: Alonso unhappy with Chelsea defending after loss to 10-man Aston Villa",
-    "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-aston-villa-xabi-alonso-unai-emery-reaction",
-    "published_date": "2026-12-21",
-    "sha256": "89adc36cdce009f730e3a4d659599eac0bcf07d7cb3a9d84bcf712eeedd62687"
+    "url": "https://indianexpress.com/article/world/foxconn-fires-staff-100-nvidia-chips-stolen-taiwan-smuggle-china-hong-kong-jensen-huang-11011752/",
+    "topic": "current_affairs",
+    "published_date": "2026-12-18",
+    "sha256": "be6161336e24d9c8dbb6738a31aa75d4f1614223acf9342dba2646ddbf50f52c"
   },
   {
-    "topic": "sports",
-    "title": "\u2018Next Luke Littler\u2019 Archie Self wows world darts championship crowd with comeback",
-    "url": "https://www.theguardian.com/sport/2026/dec/21/pdc-world-darts-luke-littler-manchester-united-second-round",
-    "published_date": "2026-12-21",
-    "sha256": "8dca8056ab342a6284cc46d9b166ad01430d10e12ece87f52bfa452430932ad5"
-  },
-  {
-    "topic": "sports",
-    "title": "Manchester City\u2019s appeal hearing \u2018all finished\u2019 with verdict expected in January",
-    "url": "https://www.theguardian.com/football/2026/dec/21/manchester-city-appeal-hearing-finished-verdict-expected-january-premier-league",
-    "published_date": "2026-12-21",
-    "sha256": "08173aa0b0af53de1bf8b7773aea16a13768bf745cd74531c6660ccaff3ca7c1"
-  },
-  {
-    "topic": "sports",
-    "title": "New Zealand secure famous last-gasp Test win over injury-ravaged Australia",
-    "url": "https://www.theguardian.com/sport/2026/dec/21/australia-new-zealand-second-test-day-five-report",
-    "published_date": "2026-12-21",
-    "sha256": "3d6b4c4f300420e8947ce80dafd162de864a54fc0dc295f0b84c0c174336a4e4"
-  },
-  {
-    "topic": "sports",
-    "title": "Alysson\u2019s double punishes Chelsea before red-card chaos engulfs Aston Villa",
-    "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-aston-villa-premier-league-match-report",
-    "published_date": "2026-12-21",
-    "sha256": "4c59455e1d14b0793d3dc40eeffc8585effc90191bbaa6738e4cb00c2512233a"
-  },
-  {
-    "topic": "sports",
-    "title": "Clamour for switching Derby back to midweek slot is seriously misplaced",
-    "url": "https://www.theguardian.com/sport/2026/dec/21/clamour-switching-derby-wednesday-slot-seriously-misplaced-horse-racing",
-    "published_date": "2026-12-21",
-    "sha256": "2e70b6203cf6cf37ba2a51deab07955d996021ee9bbfceba0e199bef6f4c21f1"
-  },
-  {
-    "topic": "sports",
-    "title": "Manchester United, take heart: the teams bottom on Christmas Day who beat the drop",
-    "url": "https://www.theguardian.com/football/2026/dec/21/manchester-united-christmas-day-bottom-relegation-west-brom-sunderland-leicester-wolves-premier-league",
-    "published_date": "2026-12-21",
-    "sha256": "760a5db40a4c19e5f9e2afad138c577f038d0bafb62938d7409dda5f146e75dd"
-  },
-  {
-    "topic": "sports",
-    "title": "Australia are in disarray with trans-Tasman sibling power inverted. Time to send an SOS",
-    "url": "https://www.theguardian.com/sport/2026/dec/21/australia-must-recall-nathan-lyon-as-injury-decimates-bowling-attack",
-    "published_date": "2026-12-21",
-    "sha256": "d497a077548c68293600a868ee747a553db1f7fea3be0ef93934b15cb7861753"
-  },
-  {
+    "url": "https://indianexpress.com/article/entertainment/bollywood/shah-rukh-khan-reveals-the-funniest-rumour-hes-heard-about-himself-11011749/",
     "topic": "entertainment",
-    "title": "The Angry Birds Movie 3 review \u2013 phone game spinoff runs out of gas as it birdsplains climate crisis",
-    "url": "https://www.theguardian.com/film/2026/dec/21/angry-birds-movie-3-review-jason-sudeikis-animation",
-    "published_date": "2026-12-21",
-    "sha256": "11b0bfef653fc8375c58e0e6b4c686bc855451d531ed24692646232b24795aa8"
+    "published_date": "2026-12-18",
+    "sha256": "38106eef3bb8dabde6c810019292ea6f407e6e7a5a0df1cadf7ff74f727ea59c"
   },
   {
+    "url": "https://indianexpress.com/article/business/no-blanket-extension-for-domestic-solar-cell-mandate-mnre-waaree-premier-energies-stocks-fall-11011745/",
+    "topic": "current_affairs",
+    "published_date": "2026-12-18",
+    "sha256": "1b458d9ba9fde9cdc89e4584658692cd6043840fa62d4386c6133c4f81691cb9"
+  },
+  {
+    "url": "https://indianexpress.com/article/political-pulse/sarva-adivasi-samaj-chhattisgarh-assembly-protest-32-percent-st-quota-11011737/",
+    "topic": "current_affairs",
+    "published_date": "2026-12-18",
+    "sha256": "885181f4ee3c4374e48317a3a955ab0add456a0141afb83ce1b35077e798bc09"
+  },
+  {
+    "url": "https://indianexpress.com/article/entertainment/web-series/naveen-kasturia-shubhanjali-sharma-blessed-with-a-baby-girl-11011696/",
     "topic": "entertainment",
-    "title": "Frankie Valli obituary",
-    "url": "https://www.theguardian.com/music/2026/dec/21/frankie-valli-obituary",
-    "published_date": "2026-12-21",
-    "sha256": "d670c29d1376c0441b4340735982451a759d69d5b48babc286b002577ceb47d7"
+    "published_date": "2026-12-18",
+    "sha256": "e4d4928064257b025753d9db34239f7fb6e932b61d6394c8beb98371f3f74a21"
   },
   {
-    "topic": "entertainment",
-    "title": "Cracking Job Gromit: Aardman at 50 review \u2013 this magical journey into stop-motion will make you weep",
-    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/21/cracking-job-gromit-aardman-at-50-review-bbc-documentary",
-    "published_date": "2026-12-21",
-    "sha256": "4c709e299b418514c6b576e26f0f1198a08aac06ce4603566c415273eb9e161c"
-  },
-  {
-    "topic": "entertainment",
-    "title": "Why would I deceive you? How the techlash took over screens in 2026",
-    "url": "https://www.theguardian.com/film/2026/dec/21/how-techlash-took-over-screens-2026",
-    "published_date": "2026-12-21",
-    "sha256": "3eb2b4dc2d1db0fdacee0feba823108679cab2b2323cb57db1149586a14241e8"
-  },
-  {
-    "topic": "entertainment",
-    "title": "Under our skin: Frankie Valli\u2019s 10 greatest recordings",
-    "url": "https://www.theguardian.com/music/2026/dec/21/under-our-skin-frankie-vallis-10-greatest-recordings",
-    "published_date": "2026-12-21",
-    "sha256": "aee11a7fd2968f64eab2b5921130599ae433f31ec051ede49e7efead86da66f5"
-  },
-  {
-    "topic": "entertainment",
-    "title": "\u2018I clearly blacked out \u2013 because I threw a grenade!\u2019 Emmy Rossum on rage, refusing to be nice and her smash-hit TV thriller",
-    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/21/emmy-rossum-furious-smash-hit-tv-thriller",
-    "published_date": "2026-12-21",
-    "sha256": "124f4c3a885492fd4ea660aa0be9f805fff2b13d31593704deda2dc0a3903352"
-  },
-  {
-    "topic": "entertainment",
-    "title": "Dunesday has landed: Avengers: Doomsday and Dune: Part Three break records at the box office",
-    "url": "https://www.theguardian.com/film/2026/dec/21/avengers-doomsday-dune-part-three-break-records-dunesday-box-office",
-    "published_date": "2026-12-21",
-    "sha256": "392f11eea77d69d2fa48ffa036e01c3746c25aaf0e47f72adc71bb3d814888ae"
-  },
-  {
-    "topic": "entertainment",
-    "title": "He mentored Dylan, inspired Kerouac and battled a snowstorm with Johnny Cash \u2013 is singing cowboy Ramblin\u2019 Jack Elliott finally having his day?",
-    "url": "https://www.theguardian.com/music/2026/dec/21/ramblin-jack-elliott-rodeo-woody-guthrie-bob-dylan",
-    "published_date": "2026-12-21",
-    "sha256": "e6e1479d29e24e4de330d2f2e03fd92b0f10f682eee9600c777284b1d437598a"
-  },
-  {
-    "topic": "current_affairs",
-    "title": "Tobacco firm Imperial Brands rejects fresh \u00a329bn bid from US and Japanese rivals",
-    "url": "https://www.theguardian.com/business/2026/dec/21/tobacco-group-imperial-brands-bid-ftse-100-altria-japan-tobacco",
-    "published_date": "2026-12-21",
-    "sha256": "beb8dc650e63ee31a89a15244979aa0283b3e664aac33fa520d7250d84f26c80"
-  },
-  {
-    "topic": "current_affairs",
-    "title": "OpenAI shuts down test model after it creates \u2018daughter\u2019, holds group wedding and starts writing poetry",
-    "url": "https://www.theguardian.com/technology/2026/dec/21/openai-shuts-down-model-daughter-wedding-poetry",
-    "published_date": "2026-12-21",
-    "sha256": "e106c8c0af68a3f1f1a74365cf08fa506f4c776d1c8e7bda674bb979749061bb"
-  },
-  {
-    "topic": "current_affairs",
-    "title": "UN forced to appoint caretaker secretary general as UK row with UAE deepens",
-    "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh",
-    "published_date": "2026-12-21",
-    "sha256": "99d370a7cb4788e2b4306846d87941f78eb44d4d5e28d32ac93c2ebf75703bff"
-  },
-  {
-    "topic": "current_affairs",
-    "title": "EU and UK agree to suspend tariffs on each other\u2019s EV exports",
-    "url": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
-    "published_date": "2026-12-21",
-    "sha256": "df3bea655716b6b574e2ff9484bbfd2d3aa2797a1270bf12f4aeb4734ee80067"
-  },
-  {
-    "topic": "current_affairs",
-    "title": "How a common mineral could help Europe\u2019s ski resorts hold off climate crisis",
-    "url": "https://www.theguardian.com/world/2026/dec/21/how-common-mineral-could-save-europe-ski-resorts-climate-crisis",
-    "published_date": "2026-12-21",
-    "sha256": "881293f9d60eb748cb7802d43d996d1175732b6f17b738523851a847c58683ba"
-  },
-  {
-    "topic": "current_affairs",
-    "title": "Plans for overhaul of UK corporate reporting put savers at risk, campaigners warn",
-    "url": "https://www.theguardian.com/business/2026/dec/21/uk-corporate-reporting-rules-changes-letter-campaign-groups-experts",
-    "published_date": "2026-12-21",
-    "sha256": "aff9ce8e70d28907e6621f3714d79733f29bcf69c27c57cca2142dc253261910"
-  },
-  {
-    "topic": "current_affairs",
-    "title": "Israel tightens minister\u2019s protection as he warns of \u2018Netanyahu\u2019s intifada\u2019",
-    "url": "https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests",
-    "published_date": "2026-12-21",
-    "sha256": "0c0bbf76e9a512c566cd356e447e0c6b39494c4c466f48109119afcd116eef13"
-  },
-  {
-    "topic": "current_affairs",
-    "title": "Eurostar hit by cyber-attack that may have stolen customer travel details",
-    "url": "https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe",
-    "published_date": "2026-12-21",
-    "sha256": "32551d64e3ba72a099abedf5f7c18fc3ee4a524fb13354a5e81782c49e12011f"
-  },
-  {
+    "url": "https://indianexpress.com/article/sports/cricket/sairaj-bahutule-mohammed-siraj-odi-world-cup-chances-india-11011683/",
     "topic": "sports",
-    "title": "\u2018I prefer to lose than be dishonest\u2019: De Zerbi claims Spurs will not play-act for penalties",
-    "url": "https://www.theguardian.com/football/2026/dec/22/roberto-de-zerbi-spurs-not-play-act-penalties",
-    "published_date": "2026-12-22",
-    "sha256": "7f575010ad272121d87b62c01036953b07c18bf5a2d29e3b994aa48622472293"
+    "published_date": "2026-12-18",
+    "sha256": "499c08aada1b716f4006e0d1acd579650d2073d83878868965e5bdafe709df93"
   },
   {
-    "topic": "sports",
-    "title": "Flying Scotsman Gary Anderson steamrolls Michael Smith in battle of former champions",
-    "url": "https://www.theguardian.com/sport/2026/dec/22/darts-pdc-world-championship-round-two-gary-anderson-beats-michael-smith",
-    "published_date": "2026-12-22",
-    "sha256": "c584447e20ad6dbacd273694b37eeaf3f8fe2f4e8f98b427fc3c4f233aee85e2"
-  },
-  {
-    "topic": "sports",
-    "title": "Gustav Isaksen double fires Lazio to Supercoppa glory against Inter",
-    "url": "https://www.theguardian.com/football/2026/dec/22/inter-lazio-supercoppa-italiana-final-gustav-isaksen",
-    "published_date": "2026-12-22",
-    "sha256": "4d64bf1a02e095c6541bbb39d29bc34bf5e166d7f04acdc3d5b713938d6575af"
-  },
-  {
-    "topic": "sports",
-    "title": "England feel different with Stokes in Australian crowds rather than on South African pitches",
-    "url": "https://www.theguardian.com/sport/2026/dec/22/england-feel-different-ben-stokes-joe-root-cricket-south-africa",
-    "published_date": "2026-12-22",
-    "sha256": "b1bd01fa6bbefea7964fa3e421ce02b0596feb407d8fd7d39757035ada03aa55"
-  },
-  {
-    "topic": "sports",
-    "title": "England assistant Anthony Barry in talks to become Ipswich manager",
-    "url": "https://www.theguardian.com/football/2026/dec/22/ipswich-england-assistant-anthony-barry-new-manager",
-    "published_date": "2026-12-22",
-    "sha256": "842fe3fcc43d1a9975f08daf5fa44a141d5f8e7b1f03ee83eab88f15445a35b6"
-  },
-  {
-    "topic": "sports",
-    "title": "Memphis football player Xavier Miles dies after medical emergency at team facility",
-    "url": "https://www.theguardian.com/sport/2026/dec/22/xavier-miles-university-of-memphis-football-dies",
-    "published_date": "2026-12-22",
-    "sha256": "925fbacc88c7dc9e4018cf9a18e79e507186337c36e40bd14757221795b5ef0e"
-  },
-  {
-    "topic": "sports",
-    "title": "Miles better? The running data that could help Premier League teams go the distance",
-    "url": "https://www.theguardian.com/football/2026/dec/22/miles-better-the-running-data-that-could-help-premier-league-teams-go-the-distance",
-    "published_date": "2026-12-22",
-    "sha256": "2ec4e8f78997f10e085e3ae6f3689e78821b809b3221471d5405c316749a8ec6"
-  },
-  {
-    "topic": "sports",
-    "title": "What happens to a club\u2019s academy after an unexpected promotion to the Premier League?",
-    "url": "https://www.theguardian.com/sport/2026/dec/22/club-academy-unexpected-promotion-premier-league-ipswich-luton",
-    "published_date": "2026-12-22",
-    "sha256": "23c133831650677aec5d02572b578d34c4e00f31520116eeeb7b665b7aaf987e"
-  },
-  {
+    "url": "https://indianexpress.com/article/entertainment/hollywood/jumanji-open-world-trailer-dwayne-johnson-kevin-hart-jack-black-karen-gillan-11011594/",
     "topic": "entertainment",
-    "title": "Mr Irrelevant review \u2013 David Corenswet sports drama has heft and heart",
-    "url": "https://www.theguardian.com/film/2026/dec/22/mr-irrelevant-movie-review-david-corenswet",
-    "published_date": "2026-12-22",
-    "sha256": "cfa83fb7dc9af30056132358d2169a26b1f82f52615396acbdd669b7a4feefbd"
+    "published_date": "2026-12-18",
+    "sha256": "6d6ec300560d086bc78e0d3be938b93abd1ef47909d649b2a96b1bf545f72284"
   },
   {
-    "topic": "entertainment",
-    "title": "New York governor pardons 50 Cent for decades-old drug convictions",
-    "url": "https://www.theguardian.com/music/2026/dec/22/50-cent-pardon-kathy-hochul",
-    "published_date": "2026-12-22",
-    "sha256": "149d72cbe3e988cad3dd37166c5deefaeb32fbae425c017a34781b9a352d1a9b"
-  },
-  {
-    "topic": "entertainment",
-    "title": "The Secret Diary of Adrian Mole Aged 13 \u00be review \u2013 maybe this TV version should never have happened",
-    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/22/the-secret-diary-of-adrian-mole-aged-13-review-bbc",
-    "published_date": "2026-12-22",
-    "sha256": "fbfe5da8b31e0120ba87284e739371ef72f98a70aaa4278c15a27789baacd951"
-  },
-  {
-    "topic": "entertainment",
-    "title": "James Cameron, Ben Stiller and more pay tribute to Lance Henriksen: \u2018He always inspired me\u2019",
-    "url": "https://www.theguardian.com/film/2026/dec/22/lance-henriksen-tributes-james-cameron-ben-stiller",
-    "published_date": "2026-12-22",
-    "sha256": "3b5b943de65aa38a534e3017e42fb151bace567b3ada1b3302a065634e51e904"
-  },
-  {
-    "topic": "entertainment",
-    "title": "The 10 best jazz albums of 2026",
-    "url": "https://www.theguardian.com/music/2026/dec/22/the-10-best-jazz-albums-of-2026",
-    "published_date": "2026-12-22",
-    "sha256": "237b4b7a56f7d68a943a4e369cd4a4f21c301e7203ba9eb0a4111c0a571fca03"
-  },
-  {
-    "topic": "entertainment",
-    "title": "\u2018Full marks from me!\u2019 It\u2019s your top TV of 2026",
-    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/22/full-marks-from-me-its-your-top-tv-of-2026",
-    "published_date": "2026-12-22",
-    "sha256": "ceab33fe0a06b9e7d33c463b8e8408a390baf89336378decf383dbc227b5ace4"
-  },
-  {
-    "topic": "entertainment",
-    "title": "Jumanji: Open World review \u2013 final time around the block for Dwayne Johnson\u2019s rumble in the jungle",
-    "url": "https://www.theguardian.com/film/2026/dec/22/jumanji-open-world-review-dwayne-johnson-rumble-in-the-jungle",
-    "published_date": "2026-12-22",
-    "sha256": "605562527dd96a5fbf7f4a4865d4417bbe5b855e45c2442a4f397d592bac45e9"
-  },
-  {
-    "topic": "entertainment",
-    "title": "My Christmas ritual at this little London jazz shop has brought so much to my life",
-    "url": "https://www.theguardian.com/music/2026/dec/22/my-christmas-ritual-at-this-little-london-jazz-shop-has-brought-so-much-to-my-life",
-    "published_date": "2026-12-22",
-    "sha256": "4c105d9f33167016686a84b76086ae5d1d1625cd8a14e16223716fc3219984df"
-  },
-  {
+    "url": "https://indianexpress.com/article/business/piyush-goyal-india-us-trade-deal-17-percent-tariffs-canada-investment-11011593/",
     "topic": "current_affairs",
-    "title": "Tough new rules for water firms could blow \u00a34bn hole in public finances, No 10 told",
-    "url": "https://www.theguardian.com/business/2026/dec/22/tough-new-rules-for-water-firms-could-blow-4bn-hole-in-public-finances-no-10-told",
-    "published_date": "2026-12-22",
-    "sha256": "b892a8177610ba290aeca63be76b5b3a712d0cc54b14b17b271f86de68500b12"
+    "published_date": "2026-12-18",
+    "sha256": "2f53e9cb4495347d3f1a1e97193872ee2e56c8504c5a856fb68b941cfb7937c0"
   },
   {
-    "topic": "current_affairs",
-    "title": "\u2018Otherwise you\u2019ll get replaced\u2019: how AI is forcing entry-level workers to \u2018seniorize\u2019",
-    "url": "https://www.theguardian.com/technology/2026/dec/22/new-entry-level-jobs-ai",
-    "published_date": "2026-12-22",
-    "sha256": "5cbe056cd777e9260c4e1977a9b933f01bba6e19a44e3c8ec1ebeb5a88416442"
-  },
-  {
-    "topic": "current_affairs",
-    "title": "12-day-old boy dies in Gaza as UN says Eisenkot government still blocking aid",
-    "url": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
-    "published_date": "2026-12-22",
-    "sha256": "0b5c37c8d6edd607455ef5e0dabaf22344330159d7deed807f11bf9e5d065bcf"
-  },
-  {
-    "topic": "current_affairs",
-    "title": "MPs call in Royal Mail bosses to address \u2018national scandal\u2019 of very late deliveries",
-    "url": "https://www.theguardian.com/business/2026/dec/22/mps-call-in-royal-mail-bosses-to-address-national-scandal-of-very-late-deliveries",
-    "published_date": "2026-12-22",
-    "sha256": "da29c508007bfc5ea5f5834357442649abbd7cfabaaf128aaab93877e98388c6"
-  },
-  {
-    "topic": "current_affairs",
-    "title": "Chinese spies thought to have targeted US news site reporting on national security",
-    "url": "https://www.theguardian.com/technology/2026/dec/22/chinese-spies-the-intercept-us-national-security-hewa-network",
-    "published_date": "2026-12-22",
-    "sha256": "5e650bbccb71968e2acc939ec5f75b674662d004b53215fde93a1062bc62163f"
-  },
-  {
-    "topic": "current_affairs",
-    "title": "Tehran vows \u2018painful revenge\u2019 after US strike kills three Iranians inside Iraq",
-    "url": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq",
-    "published_date": "2026-12-22",
-    "sha256": "467066585c8435bb63d5cad3865b240ae88378926e6574f97d569ac53003cb7b"
-  },
-  {
-    "topic": "current_affairs",
-    "title": "Waterstones owner said to be weighing up \u00a31.5bn bid for Vue cinema chain",
-    "url": "https://www.theguardian.com/business/2026/dec/22/elliott-advisors-hedge-fund-investment-vue-cinema",
-    "published_date": "2026-12-22",
-    "sha256": "fe4576764637c31ad48dfa73009d8d1cf92fd8ad7e96820a3cdc221fa8e8bb62"
-  },
-  {
-    "topic": "current_affairs",
-    "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
-    "url": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
-    "published_date": "2026-12-22",
-    "sha256": "708b54cb9f4b0e32bc939e337dbbdb0ccd746ca86ebaa87995cbb277906b86fb"
-  },
-  {
+    "url": "https://indianexpress.com/article/sports/cricket/cricket-south-africa-claims-blocking-marco-jansens-psl-move-11011591/",
     "topic": "sports",
-    "title": "Mois\u00e9s Caicedo double sets Chelsea up for dominant win at leaderless Ipswich",
-    "url": "https://www.theguardian.com/football/2026/dec/30/ipswich-chelsea-premier-league-match-report",
-    "published_date": "2026-12-30",
-    "sha256": "3417499e9ce753f2efaa3dea40bb7e472f0a6b1ddbe142de382638dbd6ae95cd"
+    "published_date": "2026-12-18",
+    "sha256": "6637d5897f7b4b91800aa1fdfc7cb8ed72f5da9eb4595b14d66657dc77ca4348"
   },
   {
+    "url": "https://indianexpress.com/article/sports/cricket/shoaib-akhtar-slams-india-pakistan-players-conduct-recent-matches-11011588/",
     "topic": "sports",
-    "title": "British chess prodigy Bodhana Sivanandan, 11, breaks new ground at world final",
-    "url": "https://www.theguardian.com/sport/2026/dec/30/bodhana-sivanandan-british-chess-prodigy-world-blitz-final",
-    "published_date": "2026-12-30",
-    "sha256": "7e3e63d896e226605e190f58fc50a23da16a2ad775efc5e4d992bc22c915f92a"
+    "published_date": "2026-12-18",
+    "sha256": "cd0698953cc8655899957c10e0e367c74476134258be01cefc07be112df94673"
   },
   {
+    "url": "https://indianexpress.com/article/world/stanford-student-chatgpt-reassemble-shredded-epstein-files-fbi-11011551/",
+    "topic": "current_affairs",
+    "published_date": "2026-12-18",
+    "sha256": "d55a023d09f4ba3250cb2559f97daa827c6735eb55dc697655f4926e35744518"
+  },
+  {
+    "url": "https://indianexpress.com/article/sports/cricket/shoaib-akhtar-virat-kohli-test-retirement-100-centuries-11011546/",
     "topic": "sports",
-    "title": "Rashford and Fernandes sink Sunderland as Manchester United turn on style",
-    "url": "https://www.theguardian.com/football/2026/dec/30/manchester-united-sunderland-premier-league-match-report",
-    "published_date": "2026-12-30",
-    "sha256": "ab4cfc3cfbb4380612c009b4bc23272b9e8c9c54e2677cbc773503c25fba9ee8"
+    "published_date": "2026-12-18",
+    "sha256": "46bb953ce22317a3f6cd16109c4efe7a219d2e71b830f64fd01ee82633c25a39"
   },
   {
-    "topic": "sports",
-    "title": "Cox-Smith job swap went wrong and Bedingham seized his chance: Test match takeaways",
-    "url": "https://www.theguardian.com/sport/2026/dec/30/cox-smith-bedingham-test-match-takeaways-south-africa-england-cricket",
-    "published_date": "2026-12-30",
-    "sha256": "664fd0eff3af1f34776e8a6eb86e5cbee04aad5d86731d688962000d58e10276"
-  },
-  {
-    "topic": "sports",
-    "title": "Bournemouth end winless run to push Crystal Palace deeper into trouble",
-    "url": "https://www.theguardian.com/football/2026/dec/30/crystal-palace-bournemouth-premier-league-match-report",
-    "published_date": "2026-12-30",
-    "sha256": "759144e0da8fc406dcf35bfb2f8eb984c29ff055dfa622df93b973fbf4ca4d35"
-  },
-  {
-    "topic": "sports",
-    "title": "There is a sense of Australian cricket falling apart after miserable year to forget",
-    "url": "https://www.theguardian.com/sport/2026/dec/30/australia-new-zealand-cricket-analysis",
-    "published_date": "2026-12-30",
-    "sha256": "38a21a09105cb389f1c0f211d907fb5e503f6d4647183900e29b603458b84d7c"
-  },
-  {
-    "topic": "sports",
-    "title": "Igor Thiago pulls the strings as Brentford punish 10-man Coventry",
-    "url": "https://www.theguardian.com/football/2026/dec/30/coventry-brentford-premier-league-match-report",
-    "published_date": "2026-12-30",
-    "sha256": "95cec622f686443226fbedca15b406987ea046f42e349d6bd092ee1b48f4ad7b"
-  },
-  {
-    "topic": "sports",
-    "title": "England ready to take action for decider and avoid repeat of Centurion struggles",
-    "url": "https://www.theguardian.com/sport/2026/dec/30/england-south-africa-cricket-series",
-    "published_date": "2026-12-30",
-    "sha256": "8e25efec52353ca4dd0e33ef9995d7513ee950b5a96dcc3bbdd507a841ba5b41"
-  },
-  {
+    "url": "https://indianexpress.com/article/entertainment/bollywood/adhure-hum-adhure-tum-trailer-imran-khan-bhumi-pednekar-gurfateh-pirzada-11011484/",
     "topic": "entertainment",
-    "title": "Joyce Carol Oates apologises to Seth Rogen\u2019s mother after calling actor \u2018thoroughly unattractive\u2019",
-    "url": "https://www.theguardian.com/film/2026/dec/30/joyce-carol-oates-apology-seth-rogen-mother-the-invite",
-    "published_date": "2026-12-30",
-    "sha256": "eef2fb7a46addc2594014bf6f4691290ec4a1b5137a5e6c891813ce54533e416"
+    "published_date": "2026-12-18",
+    "sha256": "848ad86fdc5628d8a469a9218909884b00f2e1bb296600637f682edb0c5ae9f4"
   },
   {
+    "url": "https://indianexpress.com/article/technology/artificial-intelligence/mistral-unveils-2-new-ai-models-mistral-5-nano-and-flash-developed-with-nvidia-11011463/",
+    "topic": "current_affairs",
+    "published_date": "2026-12-18",
+    "sha256": "ca4e11f683bc238dd6ed37405b5649cb6763f441e8ae9ba71d8bf8b2a21989b9"
+  },
+  {
+    "url": "https://indianexpress.com/article/entertainment/bollywood/jacqueline-fernandez-sukesh-chandrashekhar-netflix-love-scam-aur-dhokha-rs-7-crore-gifts-in-6-months-11011458/",
     "topic": "entertainment",
-    "title": "Midwest emo, jazz manouche and innards-wobbling metal: the best old music we discovered in 2026",
-    "url": "https://www.theguardian.com/music/2026/dec/30/the-best-old-music-we-discovered-in-2026",
-    "published_date": "2026-12-30",
-    "sha256": "e9a517f374e5d54d485d488ac36eb0d78998fbf375255600ebe86049a95c32e4"
+    "published_date": "2026-12-18",
+    "sha256": "67996e1c39613c07d69b3f8066edc0dc2bdfad1a598529b4b2e887b001f3d797"
   },
   {
+    "url": "https://indianexpress.com/article/political-pulse/pitch-your-budget-bjps-big-consultation-plan-for-youth-outreach-11011441/",
+    "topic": "current_affairs",
+    "published_date": "2026-12-18",
+    "sha256": "2f1e44c032343175f981dcecfdf0b7f937dc9ca02e79263baba57898b2e7654b"
+  },
+  {
+    "url": "https://indianexpress.com/article/sports/badminton/tinna-jeppe-ludvigsen-badminton-coach-sindhu-ayush-shetty-11011427/",
+    "topic": "sports",
+    "published_date": "2026-12-18",
+    "sha256": "c99cea55b9b57b543a142e5d5b26ee6e125abc792ee9aa491dc95400c26e6066"
+  },
+  {
+    "url": "https://indianexpress.com/article/world/bangladesh-prime-minister-sheikh-hasina-to-return-dhaka-two-years-in-exile-11018709/",
+    "topic": "current_affairs",
+    "published_date": "2026-12-23",
+    "sha256": "c9c8d3577c924a71665cf8aa0cd59272b267aa543b7e0f3361cde7d60e0a6e5c"
+  },
+  {
+    "url": "https://indianexpress.com/article/sports/cricket/rajasthan-royals-acquisition-aditya-mittal-led-consortium-ipl-sale-11018680/",
+    "topic": "sports",
+    "published_date": "2026-12-23",
+    "sha256": "c3da6cb570c4c2a0d5c659d2b688c865ab1627fc3b4dea36dff4fd2f49dab7ea"
+  },
+  {
+    "url": "https://indianexpress.com/article/business/govt-appoints-former-nokia-india-head-tarun-chhabra-as-bsnl-cmd-for-three-year-term-in-first-private-sector-hire-11018655/",
+    "topic": "current_affairs",
+    "published_date": "2026-12-23",
+    "sha256": "20554ce60274ad4375860a97a782c0d7b360d853443e65d0b93ac0a7b13f20e6"
+  },
+  {
+    "url": "https://indianexpress.com/article/world/sajeeb-wazed-accuses-tarique-rahman-govt-blocking-sheikh-hasina-return-11018645/",
+    "topic": "current_affairs",
+    "published_date": "2026-12-23",
+    "sha256": "f40a3f494b4dce8e5fe30b0b07ababbafd612883325cea8ca133ff7669ec1ff4"
+  },
+  {
+    "url": "https://indianexpress.com/article/sports/cricket/india-dropped-catches-66-t20is-fielding-standards-2026-11018633/",
+    "topic": "sports",
+    "published_date": "2026-12-23",
+    "sha256": "654595955a6193b36b1dc001db704d8d02241312afae7102d37f2aa121baf4ad"
+  },
+  {
+    "url": "https://indianexpress.com/article/sports/cricket/brydon-carse-reprimanded-avoids-ban-fine-derby-nightclub-incident-11018581/",
+    "topic": "sports",
+    "published_date": "2026-12-23",
+    "sha256": "2745bde322fba1f318905362372eb59143d77fa7183b48f5fecf53092bec6b8e"
+  },
+  {
+    "url": "https://indianexpress.com/article/entertainment/bollywood/samay-raina-yawns-koffee-with-karan-rapid-fire-never-seen-the-show-11018580/",
     "topic": "entertainment",
-    "title": "Russ Winstanley, pioneering northern soul DJ, dies aged 74",
-    "url": "https://www.theguardian.com/music/2026/dec/30/russ-winstanley-pioneering-northern-soul-dj-wigan-casino-dies",
-    "published_date": "2026-12-30",
-    "sha256": "a9482115687d5b36b508405e0fede761de3e69a465a71927f798c1b2962a4629"
+    "published_date": "2026-12-23",
+    "sha256": "a08cb80b2dd02bc7cb5f3c2fd4cd895f29a8beb3a6d080bf6dfefe6da24dd62a"
   },
   {
+    "url": "https://indianexpress.com/article/political-pulse/pm-narendra-modi-launches-nda-campaign-western-up-hapur-charan-singh-statue-kisan-rally-farmers-11018568/",
+    "topic": "current_affairs",
+    "published_date": "2026-12-23",
+    "sha256": "bed1f3c3214b6d0823f8267355175f248014aef4a6d0ba52d663a3028a9d7d5f"
+  },
+  {
+    "url": "https://indianexpress.com/article/sports/cricket/smriti-mandhana-captaincy-sharpened-batting-odi-hundreds-record-11018557/",
+    "topic": "sports",
+    "published_date": "2026-12-23",
+    "sha256": "ba595a339073d3a2a93cfc177da5de131c73103e71b3834273fde5765e7465fd"
+  },
+  {
+    "url": "https://indianexpress.com/article/sports/yandro-quintana-cuba-coach-sushil-kumar-olympics-gold-wrestling-11018541/",
+    "topic": "sports",
+    "published_date": "2026-12-23",
+    "sha256": "1c24698dbf0cbe1d9baff21fadc27f699549f127792067ebe22beac7b487998f"
+  },
+  {
+    "url": "https://indianexpress.com/article/world/nvidia-ai-chips-found-in-iranian-drones-smuggled-via-china-southeast-asia-jensen-huang-11018520/",
+    "topic": "current_affairs",
+    "published_date": "2026-12-23",
+    "sha256": "fbf222f45c39023702af9db719c1a54290812884f7abef47a505e2853a70cac3"
+  },
+  {
+    "url": "https://indianexpress.com/article/business/tata-sons-n-chandrasekaran-new-year-ai-revenue-volatility-manufacturing-jobs-11018512/",
+    "topic": "current_affairs",
+    "published_date": "2026-12-23",
+    "sha256": "ca4eeb8569bd58066d5c03842a2c2684a0f57705bd34262c7e1bd7e08b1ad21c"
+  },
+  {
+    "url": "https://indianexpress.com/article/entertainment/bollywood/rahul-dravid-held-his-kit-bag-virat-kohli-surrounded-by-entourage-anuja-chauhan-11018478/",
     "topic": "entertainment",
-    "title": "TV tonight: Hannah Fry reveals the knotty science behind The Traitors",
-    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/30/tv-tonight-hannah-fry-reveals-the-knotty-science-behind-the-traitors",
-    "published_date": "2026-12-30",
-    "sha256": "06e8c11137c9fffed7151078123ec1e77a06b523c5ae4021467fc400629a04fa"
+    "published_date": "2026-12-23",
+    "sha256": "1df6e6865165a8487b5f26916253e7e4f77d90e16851c7766d439b4c037bc4c4"
   },
   {
+    "url": "https://indianexpress.com/article/sports/cricket/naman-dhir-fined-15-percent-match-fee-india-sri-lanka-rajkot-11018473/",
+    "topic": "sports",
+    "published_date": "2026-12-23",
+    "sha256": "195abd69bccba402cd4c565f905558ec3568953c3415861e5e77ec2e57810b86"
+  },
+  {
+    "url": "https://indianexpress.com/article/entertainment/malayalam/mohanlal-professional-hazards-legal-route-protect-personality-rights-11018447/",
     "topic": "entertainment",
-    "title": "Share your memories of northern soul and all-nighters at the Wigan Casino",
-    "url": "https://www.theguardian.com/music/2026/dec/30/share-your-memories-of-northern-soul-and-all-nighters-at-the-wigan-casino",
-    "published_date": "2026-12-30",
-    "sha256": "34c128d53ddac0553d218c2875401aadd51973f89f2c778d6db010839f061e59"
+    "published_date": "2026-12-23",
+    "sha256": "598cec4c89e58ab588e70cdc76152696eecffef5b681544ea0849e48758b757a"
   },
   {
+    "url": "https://indianexpress.com/article/world/us-news/nvidia-h1b-filings-software-engineer-salaries-11018441/",
     "topic": "current_affairs",
-    "title": "Gucci battles PR disaster after boss says top customers \u2018milked like cows\u2019",
-    "url": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
-    "published_date": "2026-12-30",
-    "sha256": "03cb4aab0395641505aaf8e58402f048bd508585683248080e0b5ec61f0e5cf8"
+    "published_date": "2026-12-23",
+    "sha256": "65121dd1830cb1015623e67b66a9f9ca854c87aa89e667e48985fcb9df8777d7"
   },
   {
-    "topic": "current_affairs",
-    "title": "Trump as Christ and a robot kicking a child: seven dumb AI moments in 2026",
-    "url": "https://www.theguardian.com/technology/2026/dec/30/ai-wrap-2026",
-    "published_date": "2026-12-30",
-    "sha256": "b469e1b2cc7abea6efb02ef439dacff9d7080d24998c6c985c57fce97f130d97"
+    "url": "https://indianexpress.com/article/sports/chess/how-won-hans-niemann-nihal-sarin-wild-2-weeks-passport-theft-11018437/",
+    "topic": "sports",
+    "published_date": "2026-12-23",
+    "sha256": "5eeef111c67268cc871f48fa5cc9dc647b0dac5ad77c72f1fc53062397dff868"
   },
   {
-    "topic": "current_affairs",
-    "title": "\u2018The focus on the family is intentional\u2019: the Castros who could be key to how Cuba crisis plays out",
-    "url": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out",
-    "published_date": "2026-12-30",
-    "sha256": "4a17d2579c9a410f9d0677ad708c72e34aae54239c87ef7657fb61a7b65d58e1"
+    "url": "https://indianexpress.com/article/entertainment/bollywood/chinmayi-sripaada-anil-kapoor-refusing-to-speak-english-amid-tamil-guests-11018414/",
+    "topic": "entertainment",
+    "published_date": "2026-12-23",
+    "sha256": "0ebb7ddecb5d32b085e8732037e81afae65849948d9d1850994bd3045bd67759"
   },
   {
-    "topic": "current_affairs",
-    "title": "Aldi\u2019s takings in run-up to Christmas flatline despite record 65m transactions",
-    "url": "https://www.theguardian.com/business/2026/dec/30/aldi-christmas-earnings-flatline-record-transactions",
-    "published_date": "2026-12-30",
-    "sha256": "2b9c6d5017bea2307e7c8fbd69d0262983157b324aa9e193c43bfe265ede8d5d"
+    "url": "https://indianexpress.com/article/sports/ms-dhoni-backs-indian-esports-potential-global-stage-11018397/",
+    "topic": "sports",
+    "published_date": "2026-12-23",
+    "sha256": "946fa22a38a1cdca8d0f69fe9c8d7cd87e52d28a20d0278b4ba68663b53a5dc1"
   },
   {
-    "topic": "current_affairs",
-    "title": "Gigs, AI and the hellish job hunt in today\u2019s San Francisco",
-    "url": "https://www.theguardian.com/technology/2026/dec/30/job-hunt-ai-san-francisco",
-    "published_date": "2026-12-30",
-    "sha256": "917dca3615e420fc81bea68c635ba5f3c6f0d2755ee5c51cf91759e8fa47e1f3"
+    "url": "https://indianexpress.com/article/entertainment/apoorva-mukhija-aka-the-rebel-kid-pays-rs-5-lakh-rent-new-york-apartment-with-sunset-view-11018373/",
+    "topic": "entertainment",
+    "published_date": "2026-12-23",
+    "sha256": "ced9da7486d7092779f6903b7c18c0bc7250f096afb4e4b2d47c7b5d8f2a364e"
   },
   {
+    "url": "https://indianexpress.com/article/technology/tech-news-technology/apple-iphone-users-security-flaw-exploited-cyber-attack-what-to-know-11018321/",
     "topic": "current_affairs",
-    "title": "Ordinary Cubans are caught in the ideological crossfire",
-    "url": "https://www.theguardian.com/world/2026/dec/30/ordinary-cubans-are-caught-in-the-ideological-crossfire",
-    "published_date": "2026-12-30",
-    "sha256": "ea387180583c9c7ffe824be214e3a661f9091290620d0526d9cd4f9f5afdd233"
+    "published_date": "2026-12-23",
+    "sha256": "3d93e545349e7fc19fb20d1b8fd16e8db70d8bc6ef1078cb784b7b50c78b8f84"
   },
   {
-    "topic": "current_affairs",
-    "title": "Bet365 boss receives \u00a3276m in pay and dividends, taking lifetime earnings past \u00a33bn",
-    "url": "https://www.theguardian.com/business/2026/dec/30/bet365-boss-pay-dividends-earnings-denise-coates-gambling",
-    "published_date": "2026-12-30",
-    "sha256": "68fe7b65882499c7c2f193b99f3db6a960e17804455510fd7c275b90273bae86"
+    "url": "https://indianexpress.com/article/sports/cricket/minu-chithambaram-kerala-ca-first-woman-cricket-body-india-11018313/",
+    "topic": "sports",
+    "published_date": "2026-12-23",
+    "sha256": "ca3c771aeba1496713bdc3c78ec8b2e0a36f8e4e297c3ba643c68fc66bbdf05d"
   },
   {
+    "url": "https://indianexpress.com/article/sports/cricket/abhishek-sharma-chat-vaibhav-sooryavanshi-india-home-debut-11018309/",
+    "topic": "sports",
+    "published_date": "2026-12-23",
+    "sha256": "6f0ba454c112f8babfc22b6e824efe67c0336e118134809da1d43786a9421647"
+  },
+  {
+    "url": "https://indianexpress.com/article/world/sheikh-hasina-return-bangladesh-mea-travel-documents-140-awami-league-leaders-flights-dhaka-11018259/",
     "topic": "current_affairs",
-    "title": "AI will bring \u2018magical\u2019 medical advances in 2027 but humans run risk of losing control, says expert",
-    "url": "https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman",
+    "published_date": "2026-12-23",
+    "sha256": "2d2a47a4af6a511ff05166e7a10226fb3085ed6f239bd6625b18251083c13c23"
+  },
+  {
+    "url": "https://indianexpress.com/article/entertainment/opinion-entertainment/king-shah-rukh-khan-doesnt-just-release-films-he-creates-occasions-11018207/",
+    "topic": "entertainment",
+    "published_date": "2026-12-23",
+    "sha256": "c2e2503409d432c21971b011095df85283387017205db96138d59e0a0461f66d"
+  },
+  {
+    "url": "https://indianexpress.com/article/entertainment/telugu/rashmika-mandanna-suffered-a-tendon-snap-slip-disc-muscle-spasm-in-1-year-11018176/",
+    "topic": "entertainment",
+    "published_date": "2026-12-23",
+    "sha256": "00ebf0546feceff9ff1f102de5a9fefe92e6fdc2af14c865ea4d0192cb065a7e"
+  },
+  {
+    "url": "https://indianexpress.com/article/entertainment/bollywood/hema-malini-rescued-a-tied-up-amitabh-bachchan-jeetendra-our-films-flopped-she-was-a-success-11018159/",
+    "topic": "entertainment",
+    "published_date": "2026-12-23",
+    "sha256": "052014b4c3b6ccb7ff8bdc135e118de9cee029f89498430603213ec1e611fc4d"
+  },
+  {
+    "url": "https://indianexpress.com/article/entertainment/bollywood/salman-khans-monster-makers-dismiss-delay-rumours-title-announcement-on-stars-birthday-11018134/",
+    "topic": "entertainment",
+    "published_date": "2026-12-23",
+    "sha256": "c8781d02c9945719a442fb84a9ab2d471365a4badc182a3600e6dd421fddd795"
+  },
+  {
+    "url": "https://indianexpress.com/article/entertainment/television/lock-upp-2-release-date-new-promo-after-govinda-alliance-2-watch-11018114/",
+    "topic": "entertainment",
+    "published_date": "2026-12-23",
+    "sha256": "2caf9bebd041d9fc3f7dbde3889aadf96e6e0b76c7c6045b4e084ea6692d318d"
+  },
+  {
+    "url": "https://indianexpress.com/article/sports/badminton/dhruv-negi-retriever-smash-wins-badminton-nationals-title-11020151/",
+    "topic": "sports",
+    "published_date": "2026-12-24",
+    "sha256": "a8c0df11f30d278111c124f079daeafb7381e593f448d0ebd27e340cf96ec45c"
+  },
+  {
+    "url": "https://indianexpress.com/article/sports/cricket/ishan-kishan-82-singles-restraint-record-cuttack-india-sri-lanka-11020135/",
+    "topic": "sports",
+    "published_date": "2026-12-24",
+    "sha256": "6b92e77a161b62192947306f7c901b1d33631ce6a565c6f03b375bcdb40498a1"
+  },
+  {
+    "url": "https://indianexpress.com/article/business/rooftop-solar-battery-storage-grid-stability-11020124/",
+    "topic": "current_affairs",
+    "published_date": "2026-12-24",
+    "sha256": "d7c7815549ddaec185ef4ed8de6cd50eae561a023db68ccd4c33c7fa2dcc3b3f"
+  },
+  {
+    "url": "https://indianexpress.com/article/sports/cricket/ishan-kishan-bowlers-india-defeat-sri-lanka-seal-series-2nd-t20i-11020113/",
+    "topic": "sports",
+    "published_date": "2026-12-24",
+    "sha256": "e67001b04d7fab17f35fa3df32751f883c48454a722500f06b3843a99fb595ee"
+  },
+  {
+    "url": "https://indianexpress.com/article/sports/cricket/ishan-kishan-injury-back-spasms-india-sri-lanka-cuttack-11020102/",
+    "topic": "sports",
+    "published_date": "2026-12-24",
+    "sha256": "7cf64866f2c85c486e36854ac92887f2797bc873847fbd332d245647be6d362b"
+  },
+  {
+    "url": "https://indianexpress.com/article/world/sheikh-hasina-homecoming-playbook-1981-2007-bangladesh-return-11020096/",
+    "topic": "current_affairs",
+    "published_date": "2026-12-24",
+    "sha256": "17e03ebcc87988ecb43e8d7d1e685342c25d4d87827b293c782520649ed46fac"
+  },
+  {
+    "url": "https://indianexpress.com/article/business/bank-of-india-online-banking-services-suspended-11020093/",
+    "topic": "current_affairs",
+    "published_date": "2026-12-24",
+    "sha256": "1298ec6526d7a40590209c3534132532b6c8749081f14d4167d59ed0d5b60890"
+  },
+  {
+    "url": "https://indianexpress.com/article/world/american-express-ceo-steve-squeri-sued-by-bodyguard-racist-sexist-remarks-indians-lawsuit-11020082/",
+    "topic": "current_affairs",
+    "published_date": "2026-12-24",
+    "sha256": "75c9217f024f0f410d765959bf30907fdd46490568260e4ab959cf0c1882cd19"
+  },
+  {
+    "url": "https://indianexpress.com/article/entertainment/bollywood/kangana-ranaut-praises-beautiful-shraddha-kapoors-performance-in-eetha-11020076/",
+    "topic": "entertainment",
+    "published_date": "2026-12-24",
+    "sha256": "79b005f95587db77a94cc08e4f5e280345f06a79b437d729e3e9292e1bfadd65"
+  },
+  {
+    "url": "https://indianexpress.com/article/entertainment/television/qazi-touqeer-on-salman-khans-30-minute-call-and-bigg-boss-20-loss-11020071/",
+    "topic": "entertainment",
+    "published_date": "2026-12-24",
+    "sha256": "a6421f70d130a2acdc4473069d3ee6eef350f814459a83834de02b4399351d8c"
+  },
+  {
+    "url": "https://indianexpress.com/article/entertainment/tamil/asareeri-trailer-fahadh-faasil-is-at-mercy-of-a-mysterious-caller-in-c-prem-kumars-thriller-11020067/",
+    "topic": "entertainment",
+    "published_date": "2026-12-24",
+    "sha256": "7e7653702abfe1b0a9dac92a29df31f1f87ecae4d9f1644dd6bd1b2b2dd2bb13"
+  },
+  {
+    "url": "https://indianexpress.com/article/sports/cricket/how-ms-dhonis-viral-bole-jo-koyal-ad-almost-didnt-happen-11020059/",
+    "topic": "sports",
+    "published_date": "2026-12-24",
+    "sha256": "e9275f9c9ba892fb3f797d0eaeaf932c96cf30d35ca2fe3b61dd0ccb23741e0d"
+  },
+  {
+    "url": "https://indianexpress.com/article/sports/cricket/ajit-agarkar-reasons-suryakumar-yadav-drop-india-t20-world-cup-11020058/",
+    "topic": "sports",
+    "published_date": "2026-12-24",
+    "sha256": "0389d99cbe7ade1e303320f84f07242368ba27a8d2b5e53cdb79d8aac83a8889"
+  },
+  {
+    "url": "https://indianexpress.com/article/world/bangladesh-ict-prosecutor-urges-india-arrest-sheikh-hasina-extradition-dhaka-return-threat-11020030/",
+    "topic": "current_affairs",
+    "published_date": "2026-12-24",
+    "sha256": "1adad7b6b63b73094b09dfbe925bbc14fa47ef3836e99061020c7359c24bc61f"
+  },
+  {
+    "url": "https://indianexpress.com/article/business/small-net-fdi-inflow-42-million-october-rbi-11019994/",
+    "topic": "current_affairs",
+    "published_date": "2026-12-24",
+    "sha256": "0e124585d37780421ba5ea51a70a053f479052a4aa19bcdc3bd1362de36b5a7d"
+  },
+  {
+    "url": "https://indianexpress.com/article/sports/cricket/yashasvi-jaiswal-third-straight-vijay-hazare-ton-odi-omission-wrap-11019992/",
+    "topic": "sports",
+    "published_date": "2026-12-24",
+    "sha256": "cf74bbc71572b35e87d1260361ea0bb9f50e65e14ce89c35f315af39dd57ecea"
+  },
+  {
+    "url": "https://indianexpress.com/article/entertainment/bollywood/genelia-deshmukh-says-she-is-not-a-feminist-internet-calls-out-her-privilege-11019978/",
+    "topic": "entertainment",
+    "published_date": "2026-12-24",
+    "sha256": "42a2aafccb7a198412e52c9ec341cf745ebabe1b727b387ae0353200a9b7c468"
+  },
+  {
+    "url": "https://indianexpress.com/article/entertainment/bollywood/mc-stan-hints-at-giving-away-bigg-boss-trophy-amid-toilet-photo-row-11019951/",
+    "topic": "entertainment",
+    "published_date": "2026-12-24",
+    "sha256": "e3ff7aac9dc2638331e8e0536c6ad6f11095f19fdc924461b6060f27173d95c1"
+  },
+  {
+    "url": "https://indianexpress.com/article/entertainment/telugu/chiranjeevi-film-kaaka-raises-action-pitch-with-anurag-kashyap-as-anwar-malik-11019944/",
+    "topic": "entertainment",
+    "published_date": "2026-12-24",
+    "sha256": "5f069c4e64e6f9bd1e81d5bab1f0c5c4bf0fe43f35e10433ce102f8d3426b8ba"
+  },
+  {
+    "url": "https://indianexpress.com/article/sports/cricket/lahore-qalandars-sameen-rana-shaheen-afridi-psl-pay-disparity-11019903/",
+    "topic": "sports",
+    "published_date": "2026-12-24",
+    "sha256": "d1a6f03bcd9a858bb1c020d5327296b2b186fb11c3bf7a3910d9c16f3a726a7b"
+  },
+  {
+    "url": "https://indianexpress.com/article/world/indian-seafarers-missing-projectile-strikes-oil-tanker-mt-al-tarf-gulf-of-oman-shinas-11019898/",
+    "topic": "current_affairs",
+    "published_date": "2026-12-24",
+    "sha256": "94d2862d998627b614c26b3eeec771b4be2bef0d85408175586295207dd03223"
+  },
+  {
+    "url": "https://indianexpress.com/article/business/india-online-safety-consultation-opt-out-social-media-algorithms-vpn-clickbait-11019893/",
+    "topic": "current_affairs",
+    "published_date": "2026-12-24",
+    "sha256": "937583a5eb70f957ed2a4c94c9008a09891dcb416d4f9ac7362b80f05be7d350"
+  },
+  {
+    "url": "https://indianexpress.com/article/business/cabinet-approves-hyderabad-vijayawada-highway-six-laning-11019851/",
+    "topic": "current_affairs",
+    "published_date": "2026-12-24",
+    "sha256": "389f872c7e0f9f98c1f493ab0b10e84772ba1a906a742f7a38271a1f7559e4be"
+  },
+  {
+    "url": "https://indianexpress.com/article/entertainment/bollywood/naseeruddin-shah-dhurandhar-controversy-raees-director-rahul-dholakia-sayani-gupta-react-11019850/",
+    "topic": "entertainment",
+    "published_date": "2026-12-24",
+    "sha256": "eea59c0a8406312fa0eefde4bc1b1612dece2c627cf44e1f996424d7aaa450cf"
+  },
+  {
+    "url": "https://indianexpress.com/article/entertainment/bollywood/karan-johar-praises-king-calls-suhana-khan-a-worthy-successor-to-shah-rukh-khan-11019842/",
+    "topic": "entertainment",
+    "published_date": "2026-12-24",
+    "sha256": "ed2960a889f3dea8da77858fd6f5b5b7f5fce5d94f8b0f559dd093a2cbfa61cd"
+  },
+  {
+    "url": "https://indianexpress.com/article/entertainment/bollywood/shah-rukh-khans-arms-no-longer-open-we-see-the-fists-of-rage-shrayana-bhattacharya-11019798/",
+    "topic": "entertainment",
+    "published_date": "2026-12-24",
+    "sha256": "2bc8a95f41f849fff467c5d513ebd4adac693dfdca2d8080fee3959f76c8593d"
+  },
+  {
+    "url": "https://indianexpress.com/article/entertainment/bollywood/anubhav-sinha-expresso-why-indian-films-struggle-globally-filmmakers-dilemma-11019793/",
+    "topic": "entertainment",
+    "published_date": "2026-12-24",
+    "sha256": "ea4296fc105c3bf4dcb390a8ab813119e7996729c3abc66c668d370eea13ce1b"
+  },
+  {
+    "url": "https://indianexpress.com/article/sports/cricket/david-warner-pakistan-super-league-replace-rizwan-pindiz-11019695/",
+    "topic": "sports",
+    "published_date": "2026-12-24",
+    "sha256": "2419e575a947e71f33d586d6feffbebf5a4b9253b12ed6a037d45a1e9385507d"
+  },
+  {
+    "url": "https://indianexpress.com/article/business/cabinet-crore-rail-project-under-highways-style-private-funding-model-odisha-ham-11019689/",
+    "topic": "current_affairs",
+    "published_date": "2026-12-24",
+    "sha256": "590741236c48fb96ab02e53b7698817c37044ee5f61d216775ff8dd88e04a10c"
+  },
+  {
+    "url": "https://indianexpress.com/article/sports/neelam-sirohi-wrestling-nationals-mathura-up-haryana-support-11019666/",
+    "topic": "sports",
+    "published_date": "2026-12-24",
+    "sha256": "cc2fa0eebb73d9f925ba1922cce0b045b8471fe8e9457146ab310fd020fb279c"
+  },
+  {
+    "url": "https://indianexpress.com/article/sports/chess/javokhir-sindarov-gukesh-truly-classy-magnus-looked-down-people-11027427/",
+    "topic": "sports",
     "published_date": "2026-12-30",
-    "sha256": "e392c68a08fbc26bf79be6eaa649f6e82c1927b717309e54684ae563aaea7c65"
+    "sha256": "5a8bb964c6aa61ac77dbb19b9d2ddccf3f6c0c770c2f19679ac893cb095002bc"
+  },
+  {
+    "url": "https://indianexpress.com/article/sports/cricket/subramaniam-badrinath-india-2027-odi-world-cup-semi-final-prediction-virat-kohli-11027420/",
+    "topic": "sports",
+    "published_date": "2026-12-30",
+    "sha256": "5a30a21814b8b56dd65bd0bd926ce50431a29e7086e60804518d51a667254ba4"
+  },
+  {
+    "url": "https://indianexpress.com/article/business/tata-trusts-dispute-charity-commissioner-documents-noel-tata-nevilles-appointment-11027383/",
+    "topic": "current_affairs",
+    "published_date": "2026-12-30",
+    "sha256": "bb9ed510022bcac95f742bbdca913234e61683796cffd3536752cd1b1d97a45a"
+  },
+  {
+    "url": "https://indianexpress.com/article/world/donald-trump-us-military-operations-2026-war-map-iran-cuba-middle-east-11027379/",
+    "topic": "current_affairs",
+    "published_date": "2026-12-30",
+    "sha256": "045bbecb4f9ca3994df91190ac5cfdae6276b27c8878f48fd400de4591e2d420"
+  },
+  {
+    "url": "https://indianexpress.com/article/entertainment/web-series/koffee-with-karan-koffee-awards-winners-list-shah-rukh-khan-ravi-kishan-ibrahim-ali-khan-kareena-kapoor-11027359/",
+    "topic": "entertainment",
+    "published_date": "2026-12-30",
+    "sha256": "0c2bf540867fdc49ac4adc7f223feb8163f3b81c8daa43bfb1e3efc2f1bca5f7"
+  },
+  {
+    "url": "https://indianexpress.com/article/entertainment/bollywood/karan-johar-kangana-ranaut-nepotim-remark-koffee-with-karan-option-to-remove-it-11027351/",
+    "topic": "entertainment",
+    "published_date": "2026-12-30",
+    "sha256": "2c9b57167ead772cb3df4c10f7a2e06474f097a3ae727773efa70056edb98643"
+  },
+  {
+    "url": "https://indianexpress.com/article/business/cyber-threats-ai-driven-attacks-pose-fresh-risks-to-financial-stability-rbi-11027317/",
+    "topic": "current_affairs",
+    "published_date": "2026-12-30",
+    "sha256": "4957f253a00af9c8169f6491525f5cd942267be64b25c3ea3d31556254d2b0c0"
+  },
+  {
+    "url": "https://indianexpress.com/article/technology/artificial-intelligence/meta-alexandr-wang-apology-controversial-ai-remarks-11027303/",
+    "topic": "current_affairs",
+    "published_date": "2026-12-30",
+    "sha256": "fb096989a4bf978ea86300fadf6fe73538da46f20a6bad9ef6130a32b09fe989"
+  },
+  {
+    "url": "https://indianexpress.com/article/political-pulse/up-alliance-on-brink-samajwadi-party-offers-50-seats-congress-rejects-akhilesh-yadav-priyanka-gandhi-talks-11027242/",
+    "topic": "current_affairs",
+    "published_date": "2026-12-30",
+    "sha256": "adde30368094938cc9914291c1e5bf2f874d953485469f92297528bdade7a935"
+  },
+  {
+    "url": "https://indianexpress.com/article/world/bangladesh-nationwide-security-operation-army-deployed-sheikh-hasina-failed-return-violence-11027225/",
+    "topic": "current_affairs",
+    "published_date": "2026-12-30",
+    "sha256": "463fa7bb2d68a76467e0069bb0434e97111cd71fd11c05c7c142cc0e32f3fb5b"
+  },
+  {
+    "url": "https://indianexpress.com/article/entertainment/television/virat-kohli-spiritual-side-amitabh-bachchan-meeting-in-rishikesh-kbc-11027223/",
+    "topic": "entertainment",
+    "published_date": "2026-12-30",
+    "sha256": "391437f716620e685e4b155260abb90e77057371677cc576c330af4ab8091659"
+  },
+  {
+    "url": "https://indianexpress.com/article/sports/cricket/former-england-cricketer-spiking-sexual-assault-file-passed-to-cps-11027219/",
+    "topic": "sports",
+    "published_date": "2026-12-30",
+    "sha256": "897ab460921deacf281cc30028a2d39aec7574a8f7a8fa194dcdc12cc59c5d16"
+  },
+  {
+    "url": "https://indianexpress.com/article/world/omani-flydubai-co-pilot-trial-uae-ben-gurion-airport-plot-indian-captain-smit-machchhar-11027206/",
+    "topic": "current_affairs",
+    "published_date": "2026-12-30",
+    "sha256": "f72ed60a1677354708777cced4a96e92b072402dfd12d686200a1436cbee6869"
+  },
+  {
+    "url": "https://indianexpress.com/article/entertainment/bollywood/king-mediocre-run-shah-rukh-khan-aryan-brand-rs-72000-shoes-rs-41000-tshirt-24-hours-11027186/",
+    "topic": "entertainment",
+    "published_date": "2026-12-30",
+    "sha256": "640856a44a5181ef1a108b303bc22d1b83c36334d07792f41f2250bc5ae2cdb6"
+  },
+  {
+    "url": "https://indianexpress.com/article/entertainment/tamil/ajith-kumars-gladiator-trailer-shows-car-catching-fire-wife-shalini-on-race-day-nerves-11027132/",
+    "topic": "entertainment",
+    "published_date": "2026-12-30",
+    "sha256": "23bb33f5b921171040bc0e0384fbbfeca71ce217db53160fe222014b59e0f93c"
+  },
+  {
+    "url": "https://indianexpress.com/article/sports/cricket/dilip-vengsarkar-backs-yashasvi-jaiswal-2027-world-cup-vijay-hazare-trophy-11027124/",
+    "topic": "sports",
+    "published_date": "2026-12-30",
+    "sha256": "223f2b98e5315ae13814a8aed4eb041c4d498f49614f3725109d2741bab0873b"
+  },
+  {
+    "url": "https://indianexpress.com/article/technology/artificial-intelligence/anthropic-claude-data-retention-policy-update-report-11027123/",
+    "topic": "current_affairs",
+    "published_date": "2026-12-30",
+    "sha256": "830f053413cbb84c8837264614e96f469596fd8474b8db16ed60f9bc34f069d4"
+  },
+  {
+    "url": "https://indianexpress.com/article/world/pentagon-report-china-india-ties-yarlung-tsangpo-dam-pakistan-support-op-sindoor-11027113/",
+    "topic": "current_affairs",
+    "published_date": "2026-12-30",
+    "sha256": "8b8e56bfd2249ada6b73a14c132b2e9f6435700b9c26bb61c6a2026f29409a66"
+  },
+  {
+    "url": "https://indianexpress.com/article/entertainment/television/krishna-mukherjee-announces-separation-husband-chirag-batliwala-after-3-years-of-marriage-11027091/",
+    "topic": "entertainment",
+    "published_date": "2026-12-30",
+    "sha256": "d75aa0e18185145fd1cc3625c7ae2aa3ad76eadf89522ef101acb0c4d2b45e4e"
+  },
+  {
+    "url": "https://indianexpress.com/article/sports/football/santos-goalkeeper-diogenes-vinicius-missing-brazil-boat-accident-buzios-11027065/",
+    "topic": "sports",
+    "published_date": "2026-12-30",
+    "sha256": "5b987d74215e04088b4bad2fb5c2d86454b54b8556d62b0737cf8f2bbb6b95ca"
+  },
+  {
+    "url": "https://indianexpress.com/article/political-pulse/bjp-women-push-for-uttarakhand-polls-ritu-khanduri-campaign-panel-head-11027053/",
+    "topic": "current_affairs",
+    "published_date": "2026-12-30",
+    "sha256": "d5f3351b788c61b71fb6646e0c0711350b246f9a8699cc1bdfb5d3dad7ebc737"
+  },
+  {
+    "url": "https://indianexpress.com/article/sports/cricket/virat-kohli-100-centuries-hundreds-sachin-tendulkar-2027-world-cup-retirement-11027042/",
+    "topic": "sports",
+    "published_date": "2026-12-30",
+    "sha256": "e40af57f4187c0f94f519d8c26b43d7f01d2842b5bafb03e8d3eb4d3bd938248"
+  },
+  {
+    "url": "https://indianexpress.com/article/entertainment/tamil/dhanushs-brother-selvaraghavan-announces-divorce-from-second-wife-gitanjali-after-15-years-11027015/",
+    "topic": "entertainment",
+    "published_date": "2026-12-30",
+    "sha256": "ed7403c913de24a4b32e3b899daebabeb441abb2847bd6ade830fb307bc2578d"
+  },
+  {
+    "url": "https://indianexpress.com/article/entertainment/bollywood/archana-puran-singh-holiday-home-40-acre-heritage-property-view-of-mt-everest-11027002/",
+    "topic": "entertainment",
+    "published_date": "2026-12-30",
+    "sha256": "cfb6bbbb0621078dea73bb1bbeab4cc4f2cea2d3e87e2a9917e6f3d0b93c311d"
+  },
+  {
+    "url": "https://indianexpress.com/article/entertainment/telugu/aakasamlo-oka-taras-ruhani-sharma-was-called-aunty-not-pretty-no-work-insecure-11026960/",
+    "topic": "entertainment",
+    "published_date": "2026-12-30",
+    "sha256": "4673ca264c84f812212a0eafa1124706d9b78ad64edb73dfe48bf82edd71ae2b"
+  },
+  {
+    "url": "https://indianexpress.com/article/entertainment/bollywood/satluj-was-released-legally-banned-illegally-honey-trehan-brought-punjab-together-11026863/",
+    "topic": "entertainment",
+    "published_date": "2026-12-30",
+    "sha256": "3b7e7ee246dcc204e5ef51904f88a3c3f2566dcc10c957afa18da2e406d466bc"
   }
 ]

@@ -1,2 +1,6 @@
+# Optional. The offline experiment requires only Python 3.12.
 beautifulsoup4==4.12.3
 requests==2.32.3
+click==8.1.8
+spacy==3.8.7
+https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl

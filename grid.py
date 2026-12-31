@@ -4,6 +4,10 @@ import re
 from collections import Counter
 
 
+class LayoutError(ValueError):
+    """A mix cannot be laid out within the bounded search."""
+
+
 def path(start, axis, size):
     r, c = start
     return tuple((r + axis * i, c + (1 - axis) * i) for i in range(size))
@@ -11,8 +15,15 @@ def path(start, axis, size):
 
 def construct(pool, target):
     # Each pool entry is (quality, type, source, answer, clue).
-    budget = 5000
+    budget = 0
+    availability = Counter(item[1] for item in pool)
     visible = {item: set(re.findall("[A-Z]+", item[-1].upper())) for item in pool}
+
+    def style(item):
+        clue = item[-1]
+        if "___" in clue:
+            return "phrase"
+        return clue.split()[0]
 
     def search(board, axes, placed, need, used, answers, topics):
         nonlocal budget
@@ -31,6 +42,10 @@ def construct(pool, target):
                 word in visible[prev] for prev, _, _ in placed
             ):
                 continue
+            if any(word.rstrip("S") == a.rstrip("S") for a in answers):
+                continue
+            repeated = sum(style(prev) == style(item) for prev, _, _ in placed)
+
             starts = set()
             if not board:
                 starts.add((0, 0, 0))
@@ -62,12 +77,16 @@ def construct(pool, target):
                 else:
                     score = (
                         quality
-                        + 4 * crosses
+                        + 5 * crosses
+                        - (0.4 if style(item) == "phrase" else 2.4) * repeated
                         - 2 * topics[source.topic]
-                        + need[kind] * 0.3
+                        + 14 * need[kind] / availability[kind]
                     )
                     options.append((score, item, cells, a))
-        for _, item, cells, a in sorted(options, reverse=True):
+        ordered = sorted(options, reverse=True)
+        if not placed:
+            ordered = ordered[anchor : anchor + 1]
+        for _, item, cells, a in ordered:
             if budget < 0:
                 break
             _, kind, source, word, _ = item
@@ -83,9 +102,32 @@ def construct(pool, target):
             if result:
                 return result
 
-    result = search({}, {}, [], Counter(target), set(), set(), Counter())
+    def merit(layout):
+        counts = Counter(p for _, cells, _ in layout for p in cells)
+        # Reward multiple crossing letters per word and even topic coverage.
+        checks = [sum(counts[p] > 1 for p in cells) for _, cells, _ in layout]
+        styles = Counter(style(item) for item, _, _ in layout)
+        topics = Counter(item[2].topic for item, _, _ in layout)
+        return (
+            sum(item[0] for item, _, _ in layout)
+            + sum(min(n, 3) for n in checks)
+            - checks.count(1)
+            - 2 * max(0, max(topics.values()) - 3)
+            - 3 * max(0, styles["The"] - 1)
+            + len(styles)
+        )
+
+    layouts = []
+    for anchor in range(min(14, len(pool))):
+        budget = 75
+        found = search({}, {}, [], Counter(target), set(), set(), Counter())
+        if found:
+            layouts.append(found)
+        if len(layouts) == 6:
+            break
+    result = max(layouts, key=merit, default=None)
     if not result:
-        raise ValueError(f"No connected layout within search budget for {target}")
+        raise LayoutError(f"No connected layout within search budget for {target}")
     rows, cols = zip(*(p for _, cells, _ in result for p in cells))
     dy = (8 - max(rows) - min(rows)) // 2
     dx = (8 - max(cols) - min(cols)) // 2
