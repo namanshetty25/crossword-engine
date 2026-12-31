@@ -57,7 +57,7 @@ class Creator:
     def generate(self, news, pid, fixed=None):
         # Only construction constraints can trigger a fallback. Never retry after play.
         pool = list(candidates(news))
-        for mix in ([fixed] if fixed else self.plans()):
+        for mix in [fixed] if fixed else self.plans():
             if any(
                 len({a for _, t, a, _, _ in pool if t == k}) < n
                 for k, n in zip(KINDS, mix)

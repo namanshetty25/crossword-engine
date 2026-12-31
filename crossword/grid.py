@@ -13,7 +13,7 @@ def path(start, axis, size):
     return tuple((r + axis * i, c + (1 - axis) * i) for i in range(size))
 
 
-def construct(pool, target):
+def construct(pool, target, *, attempts=14, keep=6):
     # Each pool entry is (quality, type, source, answer, clue).
     budget = 0
     availability = Counter(item[1] for item in pool)
@@ -42,7 +42,11 @@ def construct(pool, target):
                 word in visible[prev] for prev, _, _ in placed
             ):
                 continue
-            if any(word.rstrip("S") == a.rstrip("S") for a in answers):
+            if any(
+                word.rstrip("S") == a.rstrip("S")
+                or (min(len(a), len(word)) >= 4 and (word in a or a in word))
+                for a in answers
+            ):
                 continue
             repeated = sum(style(prev) == style(item) for prev, _, _ in placed)
 
@@ -118,12 +122,12 @@ def construct(pool, target):
         )
 
     layouts = []
-    for anchor in range(min(14, len(pool))):
+    for anchor in range(min(attempts, len(pool))):
         budget = 75
         found = search({}, {}, [], Counter(target), set(), set(), Counter())
         if found:
             layouts.append(found)
-        if len(layouts) == 6:
+        if len(layouts) == keep:
             break
     result = max(layouts, key=merit, default=None)
     if not result:
