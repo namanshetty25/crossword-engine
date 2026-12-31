@@ -19,7 +19,6 @@ ARMS = (
     "no_graph",
     "learned",
     "no_letters",
-    "lexical",
 )
 
 
@@ -28,7 +27,7 @@ def replicate(seed):
     days = sorted(Path("data/audit").glob("*.json.gz")) + main[5:]
     if len(main) != 8 or len({p.name for p in main[:5] + days}) != 5 + len(days):
         raise ValueError("Dates must be disjoint")
-    trial = Trial(seed, Path("data/semantic"))
+    trial = Trial(seed)
     for day in main[:5]:
         trial.train(day)
     state = trial.models["learned"].state()

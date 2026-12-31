@@ -149,8 +149,7 @@ def reader(articles, persona):
 class Memory:
     """A fresh sparse BM25 index over the permitted passages for one play."""
 
-    def __init__(self, contexts, vectors=None):
-        from .semantic import key, passage
+    def __init__(self, contexts):
 
         self.lines = []
         self.index = defaultdict(list)
@@ -169,15 +168,10 @@ class Memory:
                         w in t.split("~") for t in line if "~" in t
                     ):
                         self.lexicon[len(w)].add(w.upper())
-            self.lines.append(
-                (line, bag, vectors.get(key(passage(line))) if vectors else None)
-            )
-        self.avg = sum(len(b) for _, b, _ in self.lines) / max(1, len(self.lines))
+            self.lines.append((line, bag))
+        self.avg = sum(len(b) for _, b in self.lines) / max(1, len(self.lines))
 
-    def rank(self, slot, qvec=None):
-        from .semantic import similarity
-
-        initial = re.fullmatch(r"The ([A-Z]) in ([A-Z]+)", slot.clue)
+    def rank(self, slot):
         query = sorted({w.lower() for w in terms(slot.clue)})
         weights = {
             w: log(
@@ -189,38 +183,25 @@ class Memory:
         }
         total = sum(weights.values()) or 1
         candidates = {i for w in query for i in self.index[w]}
-        # Semantic retrieval may find evidence with no exact term overlap.
-        if qvec is not None and not initial:
-            candidates.update(
-                i
-                for i, (_, _, v) in enumerate(self.lines)
-                if similarity(qvec, v) > 0.51
-            )
         votes = defaultdict(list)
         for i in sorted(candidates):
-            line, bag, vec = self.lines[i]
+            line, bag = self.lines[i]
             common = [w for w in query if w in bag]
             coverage = sum(weights[w] for w in common) / total
             # TF=1 because the offline reader stores sets, not raw token counts.
             norm = 2.2 / (1 + 1.2 * (0.25 + 0.75 * len(bag) / self.avg))
-            semantic = max(0, similarity(qvec, vec))
-            support = 0.56 * coverage + 0.20 * min(1, coverage * norm) + 0.24 * semantic
-            if not initial and support < 0.16:
+            support = 0.56 * coverage + 0.20 * min(1, coverage * norm)
+            if support < 0.16:
                 continue
             pairs = [item.split("~") for item in line if "~" in item]
             for w in line:
                 if len(w) != len(slot.cells) or not w.isalpha() or w.lower() in weights:
                     continue
-                if initial:
-                    if not w.startswith(initial[1]):
-                        continue
-                    score = 0.46 + 0.05 * norm + 0.12 * semantic
-                else:
-                    linked = any(
-                        w in pair and any(t.lower() in weights for t in pair)
-                        for pair in pairs
-                    )
-                    score = support * (1 if w[0].isupper() else 0.64) + 0.17 * linked
+                linked = any(
+                    w in pair and any(t.lower() in weights for t in pair)
+                    for pair in pairs
+                )
+                score = support * (1 if w[0].isupper() else 0.64) + 0.17 * linked
                 votes[w.upper()].append(score)
         return sorted(
             ((max(v) + min(0.08, 0.025 * (len(v) - 1)), w) for w, v in votes.items()),
@@ -228,15 +209,10 @@ class Memory:
         )
 
 
-def play(slots, contexts, limit, submit, *, vectors=None, trace=None, crossings=True):
+def play(slots, contexts, limit, submit, *, trace=None, crossings=True):
     """Return exactly the assignment's play schema. Diagnostics go to a separate list."""
-    from .semantic import key, question
-
-    memory = Memory(contexts, vectors)
-    ranks = {
-        s.id: memory.rank(s, vectors.get(key(question(s.clue))) if vectors else None)
-        for s in slots
-    }
+    memory = Memory(contexts)
+    ranks = {s.id: memory.rank(s) for s in slots}
     known = {}
 
     def propose(slot):

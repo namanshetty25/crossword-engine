@@ -10,7 +10,6 @@ from crossword.editor import catalogue
 from crossword.learning import Policy
 from crossword.planner import menu
 from crossword.player import LIMITS, Slot, index_text, play, reader, reading
-from crossword.semantic import signatures
 from engine import evaluate, evidence, load, prediction, scores
 
 
@@ -113,7 +112,6 @@ class ExperimentTests(unittest.TestCase):
             self.assertEqual(len({a.rstrip("S") for a in answers}), 8)
             types = {}
             options = catalogue(news)
-            vectors = signatures(Path("data/semantic", day.name))
             candidates = menu(news, 0)
             selected = creator.select(candidates)
             self.assertEqual(selected.words, puzzle["words"])
@@ -133,14 +131,14 @@ class ExperimentTests(unittest.TestCase):
                 types[w["id"]] = "headline" if opt["headline"] else w["topic"]
             expected = puzzle["plays"]
             trace = {}
-            evaluate(puzzle, news, vectors, trace=trace)
+            evaluate(puzzle, news, trace=trace)
             self.assertEqual(record["attempts"], trace)
             self.assertEqual(expected, puzzle["plays"])
             if i < 5:
                 self.assertEqual(log[i]["forecasts"], prediction(creator, selected))
                 self.assertEqual(log[i]["solved"], scores(puzzle))
                 self.assertEqual(log[i]["types"], types)
-                creator.update(selected, trace)
+                creator.update(selected, expected)
                 self.assertEqual(log[i]["after"], creator.state())
             else:
                 self.assertEqual(comparison[i - 5]["learned"], scores(puzzle))

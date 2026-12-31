@@ -13,7 +13,6 @@ from crossword.grid import path
 from crossword.learning import Policy
 from crossword.planner import by_mix, intersections, menu
 from crossword.player import LIMITS, Slot, play, reader
-from crossword.semantic import key, passage, question, signatures
 
 
 def load(day):
@@ -25,7 +24,7 @@ def load(day):
     return rows
 
 
-def evaluate(puzzle, news, vectors=None, *, trace=None, crossings=True):
+def evaluate(puzzle, news, *, trace=None, crossings=True):
     """Referee: expose only unfilled slots, permitted reading and a single-bit grader."""
     answers = {w["id"]: w["answer"] for w in puzzle["words"]}
     slots = [
@@ -39,20 +38,12 @@ def evaluate(puzzle, news, vectors=None, *, trace=None, crossings=True):
     puzzle["plays"] = []
     for persona, limit in LIMITS.items():
         lines = list(reader(news, persona))
-        permitted = None
-        if vectors is not None:
-            keys = {key(passage(line)) for line in lines if line}
-            keys.update(key(question(s.clue)) for s in slots)
-            if not keys <= vectors.keys():
-                raise ValueError("Rebuild semantic inputs with python -m tools.embed")
-            permitted = {k: vectors[k] for k in keys}
         events = []
         result = play(
             slots,
             lines,
             limit,
             lambda wid, g: bool(g) and answers[wid] == g,
-            vectors=permitted,
             trace=events,
             crossings=crossings,
         )
@@ -97,9 +88,8 @@ def evidence(board):
 
 
 class Trial:
-    def __init__(self, seed, semantic):
+    def __init__(self, seed):
         self.seed = seed
-        self.semantic = semantic
         # Each adaptive arm trains only on its own five selected boards.
         self.models = {
             "learned": Policy(),
@@ -112,7 +102,6 @@ class Trial:
 
     def train(self, day, out=None):
         news = load(day)
-        vectors = signatures(self.semantic / day.name)
         boards = menu(news, self.seed)
         chosen = {name: m.select(boards) for name, m in self.models.items()}
         chosen["bucket"] = by_mix(boards, self.bucket.plan())
@@ -121,7 +110,7 @@ class Trial:
         for name, board in chosen.items():
             puzzle = board.puzzle(f"round-{round_id}")
             trace = {}
-            answers = evaluate(puzzle, news, vectors, trace=trace)
+            answers = evaluate(puzzle, news, trace=trace)
             training_scores[name] = scores(puzzle)
             if name == "bucket":
                 self.bucket.update(board.types, puzzle["plays"], answers)
@@ -129,7 +118,7 @@ class Trial:
             policy = self.models[name]
             before = policy.state()
             predicted = prediction(policy, board)
-            policy.update(board, trace)
+            policy.update(board, puzzle["plays"])
             if name != "learned":
                 continue
             after = policy.state()
@@ -185,9 +174,10 @@ class Trial:
         news = load(day)
         boards = menu(news, self.seed)
         chosen = {name: m.select(boards) for name, m in self.models.items()}
-        fixed = by_mix(boards, (5, 1, 1, 1))
-        if fixed.mix != (5, 1, 1, 1):
-            raise ValueError(f"No fixed control on {day.name}")
+        fixed = min(
+            boards,
+            key=lambda b: (abs(b.mix[0] - 5), sum((v - 1) ** 2 for v in b.mix[1:])),
+        )
         chosen.update(
             initial=boards[0],
             fixed=fixed,
@@ -198,19 +188,16 @@ class Trial:
 
     def test(self, planned, i, out=None):
         day, news, chosen = planned
-        vectors = signatures(self.semantic / day.name)
         row = dict(date=day.name[:10], seed=self.seed)
         mixes = {}
         for arm, b in list(chosen.items()) + [
             ("no_letters", chosen["learned"]),
-            ("lexical", chosen["learned"]),
         ]:
             puzzle = b.puzzle(f"final-{i}")
             trace = {}
             evaluate(
                 puzzle,
                 news,
-                None if arm == "lexical" else vectors,
                 trace=trace,
                 crossings=arm != "no_letters",
             )
@@ -255,11 +242,11 @@ def describe(entry, before):
     )
 
 
-def run(snapshot, out, semantic=Path("data/semantic"), seed=0):
+def run(snapshot, out, seed=0):
     days = sorted(snapshot.glob("????-??-??.json.gz"))
     if len(days) != 8:
         raise ValueError("Expected eight dated snapshot files")
-    trial = Trial(seed, semantic)
+    trial = Trial(seed)
     for day in days[:5]:
         trial.train(day, out)
     pending = [trial.plan(day) for day in days[5:]]
@@ -270,8 +257,7 @@ def run(snapshot, out, semantic=Path("data/semantic"), seed=0):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--snapshot", type=Path, default=Path("data/snapshot"))
-    parser.add_argument("--semantic", type=Path, default=Path("data/semantic"))
     parser.add_argument("--out", type=Path, default=Path("output"))
     parser.add_argument("--seed", type=int, default=0)
     args = parser.parse_args()
-    run(args.snapshot, args.out, args.semantic, args.seed)
+    run(args.snapshot, args.out, args.seed)

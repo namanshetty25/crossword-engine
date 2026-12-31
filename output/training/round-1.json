@@ -2,52 +2,24 @@
   "puzzle_id": "round-1",
   "news_date": "2026-12-14",
   "grid": [
-    "######T##",
-    "##SUPER##",
-    "##I###U##",
-    "BANK##M##",
-    "##G#P#PAT",
-    "JOHAR####",
-    "####I####",
-    "####M####",
-    "MUSHEER##"
+    "GODREJ###",
+    "R######V#",
+    "I####RBI#",
+    "F#A##A#D#",
+    "F#MUSHEER",
+    "I#O##U#O#",
+    "TODD#L###",
+    "H#E######",
+    "##I######"
   ],
   "words": [
     {
-      "id": "1D",
-      "direction": "down",
-      "row": 1,
-      "col": 7,
-      "answer": "TRUMP",
-      "clue": "US President Donald ___",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Dario Amodei’s ‘60 Minutes’ interview: What he said about dangerous AI, China race",
-        "url": "https://indianexpress.com/article/technology/artificial-intelligence/dario-amodei-60-minutes-interview-dangerous-ai-china-highlights-11005232/",
-        "published_date": "2026-12-14"
-      }
-    },
-    {
-      "id": "2A",
+      "id": "1A",
       "direction": "across",
-      "row": 2,
-      "col": 3,
-      "answer": "SUPER",
-      "clue": "The S in PSL",
-      "topic": "sports",
-      "source": {
-        "title": "Why Sunil Gavaskar thinks IPL won’t flounder without foreign players",
-        "url": "https://indianexpress.com/article/sports/cricket/sunil-gavaskar-ipl-foreign-players-marco-jansen-mitch-marsh-11005470/",
-        "published_date": "2026-12-14"
-      }
-    },
-    {
-      "id": "2D",
-      "direction": "down",
-      "row": 2,
-      "col": 3,
-      "answer": "SINGH",
-      "clue": "Bollywood actor Ranveer ___",
+      "row": 1,
+      "col": 1,
+      "answer": "GODREJ",
+      "clue": "The apartment is situated in ___ Trilogy",
       "topic": "entertainment",
       "source": {
         "title": "A 308% return in 10 years: Shreya Ghoshal sells two Goregaon East apartments",
@@ -56,26 +28,26 @@
       }
     },
     {
-      "id": "3A",
-      "direction": "across",
-      "row": 4,
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
       "col": 1,
-      "answer": "BANK",
-      "clue": "The B in RBI",
-      "topic": "current_affairs",
+      "answer": "GRIFFITH",
+      "clue": "Florence ___ Joyner’s life, grandmother’s message shaped Sha’Carri Richardson",
+      "topic": "sports",
       "source": {
-        "title": "Retail inflation stays over 6% in November, food prices rise 9%",
-        "url": "https://indianexpress.com/article/business/household-inflation-rises-to-6-17-percent-november-11005230/",
+        "title": "Florence Griffith Joyner’s life, grandmother’s message shaped Sha’Carri Richardson",
+        "url": "https://indianexpress.com/article/sports/shacarri-richardson-interview-makeup-sprinting-olympics-11005406/",
         "published_date": "2026-12-14"
       }
     },
     {
-      "id": "4D",
+      "id": "2D",
       "direction": "down",
-      "row": 5,
-      "col": 5,
-      "answer": "PRIME",
-      "clue": "Amazon ___ Video has completed 10 years in India",
+      "row": 2,
+      "col": 8,
+      "answer": "VIDEO",
+      "clue": "Amazon Prime ___ has completed 10 years in India",
       "topic": "entertainment",
       "source": {
         "title": "Alia Bhatt, Hrithik Roshan, Suriya and Nani give ‘Baar Baar Din Ye Aaye’ a fresh spin, watch",
@@ -84,44 +56,72 @@
       }
     },
     {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 6,
+      "answer": "RBI",
+      "clue": "The six-member MPC is headed by ___ Governor Sanjay Malhotra",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Retail inflation stays over 6% in November, food prices rise 9%",
+        "url": "https://indianexpress.com/article/business/household-inflation-rises-to-6-17-percent-november-11005230/",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "RAHUL",
+      "clue": "DC captain KL ___ must not sacrifice batting strike rate in quest for stability",
+      "topic": "sports",
+      "source": {
+        "title": "DC captain KL Rahul must not sacrifice batting strike rate in quest for stability",
+        "url": "https://indianexpress.com/article/sports/cricket/kl-rahul-dc-captain-not-sacrifice-strike-rate-quest-stability-ipl-11005275/",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "AMODEI",
+      "clue": "Dario ___’s ‘60 Minutes’ interview",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Dario Amodei’s ‘60 Minutes’ interview: What he said about dangerous AI, China race",
+        "url": "https://indianexpress.com/article/technology/artificial-intelligence/dario-amodei-60-minutes-interview-dangerous-ai-china-highlights-11005232/",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
       "id": "5A",
       "direction": "across",
       "row": 5,
-      "col": 7,
-      "answer": "PAT",
-      "clue": "Playing for SRH in IPL 2027 is the plan ‘at the moment’ for ___ Cummins",
+      "col": 3,
+      "answer": "MUSHEER",
+      "clue": "___ Khan made 79 off 55 balls and Angkrish Raghuvanshi 68 off 73",
       "topic": "sports",
       "source": {
-        "title": "Playing for SRH in IPL 2027 is the plan ‘at the moment’ for Pat Cummins",
-        "url": "https://indianexpress.com/article/sports/cricket/pat-cummins-srh-ipl-2027-auction-australia-11005265/",
+        "title": "Sooryavanshi’s ton in vain as Bihar fall four runs short in Vijay Hazare Trophy",
+        "url": "https://indianexpress.com/article/sports/cricket/vaibhav-sooryavanshi-bihar-vijay-hazare-trophy-wrap-11005553/",
         "published_date": "2026-12-14"
       }
     },
     {
       "id": "6A",
       "direction": "across",
-      "row": 6,
+      "row": 7,
       "col": 1,
-      "answer": "JOHAR",
-      "clue": "Surname of Karan, who slams those questioning Bollywood’s silence on CJP protests",
-      "topic": "entertainment",
+      "answer": "TODD",
+      "clue": "New York dealmaker ___ Meister wanted to have lunch",
+      "topic": "current_affairs",
       "source": {
-        "title": "‘Everyone has their reasons’: Karan Johar slams those questioning Bollywood’s silence on CJP protests",
-        "url": "https://indianexpress.com/article/entertainment/bollywood/karan-johar-slams-those-questioning-bollywoods-silence-on-cjp-protests-11005313/",
-        "published_date": "2026-12-14"
-      }
-    },
-    {
-      "id": "7A",
-      "direction": "across",
-      "row": 9,
-      "col": 1,
-      "answer": "MUSHEER",
-      "clue": "First name of Khan, who made 79 off 55 balls and Angkrish Raghuvanshi 68 off 73",
-      "topic": "sports",
-      "source": {
-        "title": "Sooryavanshi’s ton in vain as Bihar fall four runs short in Vijay Hazare Trophy",
-        "url": "https://indianexpress.com/article/sports/cricket/vaibhav-sooryavanshi-bihar-vijay-hazare-trophy-wrap-11005553/",
+        "title": "‘Jeffreyland’: Inside Epstein’s web of powerful men and exploited women",
+        "url": "https://indianexpress.com/article/world/jeffreyland-inside-epstein-web-of-powerful-men-and-exploited-women-11005337/",
         "published_date": "2026-12-14"
       }
     }
@@ -131,23 +131,23 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "7A",
-          "guess": "MUSHEER"
-        },
-        {
-          "word": "6A",
-          "guess": "JOHAR"
+          "word": "1D",
+          "guess": "GRIFFITH"
         },
         {
           "word": "5A",
-          "guess": "PAT"
+          "guess": "MUSHEER"
         },
         {
-          "word": "2A",
-          "guess": "SUPER"
+          "word": "4D",
+          "guess": "AMODEI"
         },
         {
-          "word": "1D",
+          "word": "3D",
+          "guess": "RAHUL"
+        },
+        {
+          "word": "1A",
           "guess": ""
         },
         {
@@ -166,79 +166,79 @@
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "6A",
-          "guess": "JOHAR"
-        },
-        {
-          "word": "4D",
-          "guess": "PRIME"
-        },
-        {
           "word": "2D",
-          "guess": "SINGH"
+          "guess": "VIDEO"
         },
         {
-          "word": "5A",
-          "guess": "PAT"
+          "word": "1A",
+          "guess": "GODREJ"
         },
         {
           "word": "1D",
-          "guess": ""
+          "guess": "GRIFFITH"
         },
         {
-          "word": "2A",
-          "guess": ""
+          "word": "4D",
+          "guess": "AMODEI"
+        },
+        {
+          "word": "3D",
+          "guess": "RAHUL"
         },
         {
           "word": "3A",
           "guess": ""
         },
         {
-          "word": "7A",
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
           "guess": ""
         }
       ],
-      "gave_up": true,
-      "words_solved": 4
+      "gave_up": false,
+      "words_solved": 5
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "6A",
-          "guess": "JOHAR"
+          "word": "4D",
+          "guess": "AMODEI"
         },
         {
-          "word": "5A",
-          "guess": "PAT"
+          "word": "6A",
+          "guess": "TODD"
         },
         {
           "word": "1D",
-          "guess": "TRUMP"
+          "guess": "GRIFFITH"
         },
         {
           "word": "3A",
-          "guess": "BANK"
+          "guess": "RBI"
         },
         {
-          "word": "2D",
-          "guess": "SINGH"
+          "word": "3D",
+          "guess": "RAHUL"
         },
         {
-          "word": "2A",
-          "guess": "SUPER"
-        },
-        {
-          "word": "4D",
+          "word": "1A",
           "guess": ""
         },
         {
-          "word": "7A",
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
           "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 6
+      "words_solved": 5
     }
   ]
 }

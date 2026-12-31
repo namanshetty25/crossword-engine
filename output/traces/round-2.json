@@ -1,162 +1,162 @@
 {
   "evidence": {
-    "1D": {
+    "1A": {
       "style": "direct",
-      "rule": "role",
-      "span": "French President Emmanuel Macron",
-      "category": "current_affairs",
+      "rule": "phrase",
+      "span": "The mystery surrounding Mohammed Siraj’s continued sidelining deepened.",
+      "category": "sports",
       "crosses": [
-        "2A",
-        "5A",
-        "7A"
+        "2D"
       ]
     },
-    "2A": {
+    "2D": {
       "style": "question",
+      "rule": "first",
+      "span": "David Warner reignites issue with CA",
+      "category": "headline",
+      "crosses": [
+        "1A",
+        "5A"
+      ]
+    },
+    "3D": {
+      "style": "indirect",
       "rule": "surname",
       "span": "Alia Bhatt recalls ADHD diagnosis after Raha’s birth",
       "category": "headline",
       "crosses": [
-        "1D",
-        "3D"
-      ]
-    },
-    "3D": {
-      "style": "direct",
-      "rule": "phrase",
-      "span": "How Tetris and other vintage video games could derail AI agent-led cyber attacks",
-      "category": "headline",
-      "crosses": [
-        "2A",
-        "8A"
+        "6A"
       ]
     },
     "4D": {
-      "style": "direct",
-      "rule": "phrase",
-      "span": "Confusion rides as far as Nitish Kumar Reddy's role is concerned.",
-      "category": "sports",
-      "crosses": [
-        "5A",
-        "7A"
-      ]
-    },
-    "5A": {
-      "style": "compact",
-      "rule": "initial",
-      "span": "Pakistan Super League (PSL)",
-      "category": "sports",
-      "crosses": [
-        "4D",
-        "1D"
-      ]
-    },
-    "6D": {
-      "style": "direct",
-      "rule": "phrase",
-      "span": "Produced by Maddock Films, the film released in theatres on December 4.",
-      "category": "entertainment",
-      "crosses": [
-        "8A"
-      ]
-    },
-    "7A": {
-      "style": "question",
-      "rule": "first",
+      "style": "indirect",
+      "rule": "surname",
       "span": "Karan Johar calls Shah Rukh Khan’s film ‘beyond blockbuster’",
       "category": "headline",
       "crosses": [
-        "4D",
-        "1D"
+        "5A",
+        "6A"
       ]
     },
-    "8A": {
+    "5A": {
       "style": "direct",
       "rule": "phrase",
-      "span": "Gen Z-focused IPL set to start on March 27",
+      "span": "Fortune’s Loomis used to edit Buffett’s annual letters for years.",
+      "category": "current_affairs",
+      "crosses": [
+        "4D",
+        "2D",
+        "5D"
+      ]
+    },
+    "5D": {
+      "style": "direct",
+      "rule": "phrase",
+      "span": "Ex-CSK coach says Pakistan Super League’s signings have ‘rocked the foundations’",
+      "category": "headline",
+      "crosses": [
+        "5A",
+        "6A",
+        "7A"
+      ]
+    },
+    "6A": {
+      "style": "direct",
+      "rule": "phrase",
+      "span": "From Ranveer Singh, Tiger Shroff to Ekta Kapoor",
       "category": "headline",
       "crosses": [
         "3D",
-        "6D"
+        "5D",
+        "4D"
+      ]
+    },
+    "7A": {
+      "style": "compact",
+      "rule": "phrase",
+      "span": "Flight tracking websites said the Endeavor Air jet was bound for Buffalo, New York.",
+      "category": "current_affairs",
+      "crosses": [
+        "5D"
       ]
     }
   },
   "attempts": {
     "sports_fan": [
       {
-        "word": "5A",
-        "guess": "SUPER",
-        "mask": ".....",
-        "confidence": 1.1296,
-        "unassisted": "SUPER",
-        "candidates": 25,
+        "word": "5D",
+        "guess": "LEAGUE",
+        "mask": "......",
+        "confidence": 1.0696,
+        "unassisted": "LEAGUE",
+        "candidates": 11,
         "prior_misses": 0,
         "outcome": "hit"
       },
       {
-        "word": "4D",
-        "guess": "KUMAR",
-        "mask": ".U...",
-        "confidence": 1.1925,
-        "unassisted": "KUMAR",
+        "word": "6A",
+        "guess": "TIGER",
+        "mask": "..G..",
+        "confidence": 1.0557,
+        "unassisted": "TIGER",
         "candidates": 1,
         "prior_misses": 0,
         "outcome": "hit"
       },
       {
-        "word": "7A",
-        "guess": "KARAN",
-        "mask": ".A...",
-        "confidence": 1.1631,
-        "unassisted": "KARAN",
-        "candidates": 1,
+        "word": "2D",
+        "guess": "DAVID",
+        "mask": ".....",
+        "confidence": 1.015,
+        "unassisted": "DAVID",
+        "candidates": 22,
         "prior_misses": 0,
         "outcome": "hit"
       },
       {
-        "word": "2A",
-        "guess": "BHATT",
-        "mask": ".....",
-        "confidence": 1.1167,
-        "unassisted": "BHATT",
-        "candidates": 4,
+        "word": "1A",
+        "guess": "MOHAMMED",
+        "mask": ".......D",
+        "confidence": 1.07,
+        "unassisted": "MOHAMMED",
+        "candidates": 1,
         "prior_misses": 0,
         "outcome": "hit"
       },
       {
         "word": "3D",
-        "guess": "TETRIS",
-        "mask": "T.....",
-        "confidence": 1.01,
-        "unassisted": "TETRIS",
+        "guess": "BHATT",
+        "mask": "....T",
+        "confidence": 0.8929,
+        "unassisted": "BHATT",
         "candidates": 1,
         "prior_misses": 0,
         "outcome": "hit"
       },
       {
-        "word": "8A",
-        "guess": "IPL",
-        "mask": "I..",
-        "confidence": 1.0263,
-        "unassisted": "IPL",
-        "candidates": 1,
-        "prior_misses": 0,
-        "outcome": "hit"
-      },
-      {
-        "word": "1D",
-        "guess": "WARREN",
-        "mask": ".A.R.N",
-        "confidence": 0.4,
+        "word": "4D",
+        "guess": "JOHAR",
+        "mask": "....R",
+        "confidence": 0.8668,
         "unassisted": "",
         "candidates": 1,
         "prior_misses": 0,
-        "outcome": "wrong"
+        "outcome": "hit"
       },
       {
-        "word": "6D",
+        "word": "5A",
         "guess": "",
-        "mask": "..L..",
+        "mask": "L.O.I.",
+        "confidence": 0,
+        "unassisted": "",
+        "candidates": 0,
+        "prior_misses": 0,
+        "outcome": "blank"
+      },
+      {
+        "word": "7A",
+        "guess": "",
+        "mask": "...E....",
         "confidence": 0,
         "unassisted": "",
         "candidates": 0,
@@ -166,151 +166,59 @@
     ],
     "entertainment_fan": [
       {
-        "word": "2A",
-        "guess": "BHATT",
+        "word": "6A",
+        "guess": "TIGER",
         "mask": ".....",
-        "confidence": 1.1452,
-        "unassisted": "BHATT",
-        "candidates": 21,
+        "confidence": 1.0013,
+        "unassisted": "TIGER",
+        "candidates": 41,
         "prior_misses": 0,
         "outcome": "hit"
       },
       {
-        "word": "7A",
-        "guess": "KARAN",
-        "mask": ".....",
-        "confidence": 1.1379,
-        "unassisted": "KARAN",
-        "candidates": 59,
+        "word": "5D",
+        "guess": "LEAGUE",
+        "mask": "...G..",
+        "confidence": 1.07,
+        "unassisted": "LEAGUE",
+        "candidates": 1,
         "prior_misses": 0,
         "outcome": "hit"
       },
       {
-        "word": "6D",
-        "guess": "FILMS",
+        "word": "2D",
+        "guess": "DAVID",
         "mask": ".....",
-        "confidence": 1.1088,
-        "unassisted": "FILMS",
-        "candidates": 8,
-        "prior_misses": 0,
-        "outcome": "hit"
-      },
-      {
-        "word": "5A",
-        "guess": "SUPER",
-        "mask": ".....",
-        "confidence": 1.0706,
-        "unassisted": "SUPER",
-        "candidates": 2,
+        "confidence": 0.99,
+        "unassisted": "DAVID",
+        "candidates": 1,
         "prior_misses": 0,
         "outcome": "hit"
       },
       {
         "word": "3D",
-        "guess": "TETRIS",
-        "mask": "T.....",
-        "confidence": 1.01,
-        "unassisted": "TETRIS",
-        "candidates": 1,
+        "guess": "BHATT",
+        "mask": "....T",
+        "confidence": 0.975,
+        "unassisted": "BHATT",
+        "candidates": 2,
         "prior_misses": 0,
         "outcome": "hit"
-      },
-      {
-        "word": "8A",
-        "guess": "IPL",
-        "mask": "I.L",
-        "confidence": 1.0562,
-        "unassisted": "IPL",
-        "candidates": 1,
-        "prior_misses": 0,
-        "outcome": "hit"
-      },
-      {
-        "word": "1D",
-        "guess": "WARREN",
-        "mask": ".A.R.N",
-        "confidence": 0.4,
-        "unassisted": "",
-        "candidates": 1,
-        "prior_misses": 0,
-        "outcome": "wrong"
       },
       {
         "word": "4D",
-        "guess": "",
-        "mask": ".U.A.",
-        "confidence": 0,
+        "guess": "JOHAR",
+        "mask": "....R",
+        "confidence": 0.9546,
         "unassisted": "",
-        "candidates": 0,
-        "prior_misses": 1,
-        "outcome": "blank"
-      }
-    ],
-    "current_affairs_fan": [
-      {
-        "word": "2A",
-        "guess": "BHATT",
-        "mask": ".....",
-        "confidence": 1.1238,
-        "unassisted": "BHATT",
         "candidates": 4,
         "prior_misses": 0,
         "outcome": "hit"
       },
       {
-        "word": "1D",
-        "guess": "MACRON",
-        "mask": ".A....",
-        "confidence": 1.1738,
-        "unassisted": "MACRON",
-        "candidates": 5,
-        "prior_misses": 0,
-        "outcome": "hit"
-      },
-      {
-        "word": "7A",
-        "guess": "KARAN",
-        "mask": "....N",
-        "confidence": 1.1802,
-        "unassisted": "KARAN",
-        "candidates": 1,
-        "prior_misses": 0,
-        "outcome": "hit"
-      },
-      {
-        "word": "5A",
-        "guess": "SUPER",
-        "mask": "....R",
-        "confidence": 1.1538,
-        "unassisted": "SUPER",
-        "candidates": 1,
-        "prior_misses": 0,
-        "outcome": "hit"
-      },
-      {
-        "word": "3D",
-        "guess": "TETRIS",
-        "mask": "T.....",
-        "confidence": 1.06,
-        "unassisted": "TETRIS",
-        "candidates": 2,
-        "prior_misses": 0,
-        "outcome": "hit"
-      },
-      {
-        "word": "8A",
-        "guess": "IPL",
-        "mask": "I..",
-        "confidence": 0.9762,
-        "unassisted": "IPL",
-        "candidates": 1,
-        "prior_misses": 0,
-        "outcome": "hit"
-      },
-      {
-        "word": "4D",
+        "word": "1A",
         "guess": "",
-        "mask": ".U.A.",
+        "mask": ".......D",
         "confidence": 0,
         "unassisted": "",
         "candidates": 0,
@@ -318,13 +226,105 @@
         "outcome": "blank"
       },
       {
-        "word": "6D",
+        "word": "5A",
         "guess": "",
-        "mask": "..L..",
+        "mask": "L.O.I.",
         "confidence": 0,
         "unassisted": "",
         "candidates": 0,
         "prior_misses": 1,
+        "outcome": "blank"
+      },
+      {
+        "word": "7A",
+        "guess": "",
+        "mask": "...E....",
+        "confidence": 0,
+        "unassisted": "",
+        "candidates": 0,
+        "prior_misses": 2,
+        "outcome": "blank"
+      }
+    ],
+    "current_affairs_fan": [
+      {
+        "word": "7A",
+        "guess": "ENDEAVOR",
+        "mask": "........",
+        "confidence": 1.04,
+        "unassisted": "ENDEAVOR",
+        "candidates": 6,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "5D",
+        "guess": "LEAGUE",
+        "mask": ".....E",
+        "confidence": 1.07,
+        "unassisted": "LEAGUE",
+        "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "6A",
+        "guess": "TIGER",
+        "mask": "..G..",
+        "confidence": 1.07,
+        "unassisted": "TIGER",
+        "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "2D",
+        "guess": "DAVID",
+        "mask": ".....",
+        "confidence": 0.99,
+        "unassisted": "DAVID",
+        "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "5A",
+        "guess": "LOOMIS",
+        "mask": "L...I.",
+        "confidence": 0.98,
+        "unassisted": "LOOMIS",
+        "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "4D",
+        "guess": "JOHAR",
+        "mask": ".O..R",
+        "confidence": 0.9639,
+        "unassisted": "",
+        "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "3D",
+        "guess": "BHATT",
+        "mask": "....T",
+        "confidence": 0.9,
+        "unassisted": "BHATT",
+        "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "1A",
+        "guess": "",
+        "mask": ".......D",
+        "confidence": 0,
+        "unassisted": "",
+        "candidates": 0,
+        "prior_misses": 0,
         "outcome": "blank"
       }
     ]

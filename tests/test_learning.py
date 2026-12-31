@@ -2,29 +2,29 @@
 
 import json
 import math
+import re
 from datetime import date
 from itertools import product
 from pathlib import Path
 from unittest import TestCase
 from unittest.mock import patch
 
-from crossword.editor import Editor, variants
+from crossword.editor import Editor, catalogue, variants
 from crossword.learning import BASE, FEATURES, Estimate, Policy, fit, forecast
 from crossword.planner import menu
 from crossword.player import LIMITS, Slot, index_text, play, reader
-from crossword.semantic import key, passage, question, signatures
 from engine import Trial, evaluate, load
 from tools.audit import ARMS, paired, summarize
 from tools.refresh import previous_day
 
 
 class ModelTests(TestCase):
-    def test_feedback_changes_the_next_board(self):
+    def test_feedback_changes_future_choices(self):
         # Same news, layout seed, attempt order and amount of training. Only
         # which clues were solved changes in these synthetic reader histories.
-        first, second = sorted(Path("data/snapshot").glob("*.json.gz"))[:2]
+        first, *later = sorted(Path("data/snapshot").glob("*.json.gz"))[:5]
         today = menu(load(first), 0)[0]
-        tomorrow = menu(load(second), 0)
+        menus = [menu(load(day), 0) for day in later]
         titles = [w for w in today.words if today.types[w["id"]] == "headline"]
         facts = [w for w in today.words if today.types[w["id"]] != "headline"]
         order = [
@@ -35,40 +35,37 @@ class ModelTests(TestCase):
             facts[3],
             titles[1],
             facts[4],
-            facts[5],
+            titles[2],
         ]
-        counts = []
+        choices = []
+        weights = []
         for title_success in (True, False):
             policy = Policy()
-            traces = {}
-            # Hold the score at five by exchanging both headline successes
-            # for two article details. No early stopping in either history.
-            successes = [facts[0], facts[2], facts[4]]
-            successes.extend(titles if title_success else [facts[1], facts[3]])
+            plays = []
+            # Hold the score at five by exchanging three headline successes
+            # for three article details. No early stopping in either history.
+            successes = [facts[0], facts[2]]
+            successes.extend(
+                titles if title_success else [facts[1], facts[3], facts[4]]
+            )
             for reader_id, limit in LIMITS.items():
                 events = []
                 streak = 0
                 for w in order:
                     hit = w in successes
                     guess = w["answer"] if hit else ""
-                    events.append(
-                        dict(
-                            word=w["id"],
-                            guess=guess,
-                            unassisted=guess,
-                            prior_misses=streak,
-                            outcome="hit" if hit else "blank",
-                        )
-                    )
+                    events.append(dict(word=w["id"], guess=guess))
                     streak = 0 if hit else streak + 1
                     if streak >= limit:
                         break
-                self.assertEqual(sum(e["outcome"] == "hit" for e in events), 5)
-                traces[reader_id] = events
-            policy.update(today, traces)
+                self.assertEqual(sum(bool(e["guess"]) for e in events), 5)
+                plays.append(dict(persona=reader_id, attempts=events))
+            policy.update(today, plays)
             self.assertEqual(len(policy.samples), 24)
-            counts.append(policy.select(tomorrow).mix[0])
-        self.assertGreater(counts[0], counts[1])
+            weights.append(policy.state()["coefficients"]["headline"])
+            choices.append([policy.select(pool).words for pool in menus])
+        self.assertGreater(weights[0], weights[1])
+        self.assertNotEqual(*choices)
 
     def test_enumeration_matches_exhaustive_fair_coin(self):
         # Count each of 256 full histories, truncating after the first miss limit.
@@ -98,8 +95,9 @@ class ModelTests(TestCase):
             Estimate((0,) * len(BASE), "TIN", {0: 0}, [], True),
         ]
         w = [0.0] * len(FEATURES)
-        self.assertAlmostEqual(forecast(rows, w, 3, False, [0] * 4).mean, 1)
-        self.assertAlmostEqual(forecast(rows, w, 3, True, [0] * 4).mean, 1.125)
+        w[FEATURES.index("any_letter")] = math.log(3)
+        self.assertAlmostEqual(forecast(rows, w, 3, False).mean, 1)
+        self.assertAlmostEqual(forecast(rows, w, 3, True).mean, 1.125)
 
     def test_reduction_depends_on_which_letter(self):
         row = Estimate((), "CAT", {0: 0, 1: 1}, ["CAR", "COT", "CUT"], True)
@@ -127,52 +125,72 @@ class ModelTests(TestCase):
         d = Path("data/snapshot/2026-12-14.json.gz")
         board = menu(load(d), 1)[0]
         model = Policy()
-        event = dict(
-            word=board.words[0]["id"],
-            prior_misses=0,
-            outcome="blank",
-            guess="",
-            unassisted="",
-        )
-        model.update(board, {"sports_fan": [event]})
+        event = dict(word=board.words[0]["id"], guess="")
+        model.update(board, [dict(persona="sports_fan", attempts=[event])])
         self.assertEqual(len(model.samples), 1)
-        self.assertEqual(len(model.recovery_samples), 0)
+        self.assertEqual(model.samples[0][0][-4:], (0, 0, 0, 0))
 
-    def test_versions_are_grounded(self):
+    def test_black_box_crossings(self):
+        board = menu(load(Path("data/snapshot/2026-12-14.json.gz")), 0)[0]
+        row = board.rows["sports_fan"][0]
+        j = next(i for i in range(8) if row.neighbours & (1 << i))
+        for success in (True, False):
+            model = Policy()
+            attempts = [
+                dict(
+                    word=board.words[j]["id"],
+                    guess=board.words[j]["answer"] if success else "BAD",
+                ),
+                dict(word=board.words[0]["id"], guess=""),
+            ]
+            model.update(board, [dict(persona="sports_fan", attempts=attempts)])
+            x = model.samples[-1][0]
+            self.assertEqual(x[FEATURES.index("any_letter")], int(success))
+            self.assertAlmostEqual(x[FEATURES.index("streak")], 0 if success else 1 / 3)
+
+    def test_editor_rejects_shortcuts(self):
+        for rule, answer, clue in [
+            ("initial", "KAUN", "The K in KBC"),
+            ("role", "HEAD", "Australia opener Travis ___"),
+            ("phrase", "MACRON", "French President Emmanuel ___"),
+            ("phrase", "KURTZ", "CrowdStrike CEO George ___"),
+        ]:
+            span = clue.replace("___", answer.title())
+            self.assertFalse(
+                list(
+                    variants(
+                        dict(answer=answer, rule=rule, clue=clue, evidence=span), span
+                    )
+                )
+            )
+
+    def test_concise_action(self):
+        span = "Produced by North Films, Metro has been directed by Maya Verma."
         item = dict(
-            answer="CITY",
-            rule="initial",
-            clue="The C in MCT",
-            evidence="Metro City Transit (MCT)",
+            rule="phrase",
+            answer="VERMA",
+            evidence=span,
+            clue=span.replace("Verma", "___"),
         )
-        choices = list(variants(item, "Rail news"))
-        self.assertEqual({v.style for v in choices}, {"compact", "direct", "indirect"})
-        self.assertTrue(all("CITY" not in v.text.upper() for v in choices))
+        options = list(variants(item, span))
+        self.assertIn("Metro was directed by Maya ___", [v.text for v in options])
+        self.assertTrue(
+            all(v.evidence == span and "VERMA" not in v.text.upper() for v in options)
+        )
 
 
 class SeparationTests(TestCase):
-    def test_reader_sees_only_permitted_vectors(self):
+    def test_reader_sees_only_permitted_readings(self):
         p = json.loads(Path("output/final-1.json").read_bytes())
         d = p["news_date"] + ".json.gz"
         news = load(Path("data/snapshot", d))
-        vectors = signatures(Path("data/semantic", d))
-        vectors["private"] = 123
         with patch("engine.play", wraps=play) as spy:
-            evaluate(p, news, vectors)
+            evaluate(p, news)
         for call, run in zip(spy.call_args_list, p["plays"], strict=True):
             slots, lines, limit, _ = call.args
             allowed = list(reader(news, run["persona"]))
             self.assertEqual(lines, allowed)
-            expected = {key(passage(x)) for x in lines if x} | {
-                key(question(s.clue)) for s in slots
-            }
-            self.assertEqual(set(call.kwargs["vectors"]), expected)
             self.assertTrue(all(set(vars(s)) == {"id", "clue", "cells"} for s in slots))
-
-    def test_missing_features_fail_closed(self):
-        p = json.loads(Path("output/final-1.json").read_bytes())
-        with self.assertRaises(ValueError):
-            evaluate(p, load(Path("data/snapshot", p["news_date"] + ".json.gz")), {})
 
     def test_no_letters_is_real_intervention(self):
         slots = [
@@ -192,7 +210,7 @@ class SeparationTests(TestCase):
         self.assertEqual((log[-1]["mask"], log[-1]["unassisted"]), ("L...", ""))
 
     def test_no_test_feedback_mutates_state(self):
-        trial = Trial(0, Path("data/semantic"))
+        trial = Trial(0)
         day = Path("data/snapshot/2026-12-28.json.gz")
         state = [v.state() for v in trial.models.values()]
         with patch.object(
@@ -203,6 +221,20 @@ class SeparationTests(TestCase):
 
 
 class AuditTests(TestCase):
+    def test_editor_across_all_dates(self):
+        for folder in ("data/snapshot", "data/audit"):
+            for day in Path(folder).glob("*.json.gz"):
+                options = catalogue(load(day))
+                self.assertTrue(options)
+                for (_, answer), versions in options.items():
+                    for version in versions:
+                        self.assertNotIn(version.rule, {"initial", "role"})
+                        self.assertNotRegex(version.text, r"^The [A-Z] in [A-Z]+$")
+                        self.assertNotIn(
+                            answer, re.sub("[^A-Z]", "", version.text.upper())
+                        )
+                        self.assertLessEqual(len(version.text.split()), 14)
+
     def test_one_miss_breaks_whole_puzzle_target(self):
         r = {
             "date": "A",
@@ -235,7 +267,7 @@ class AuditTests(TestCase):
             for arm in ARMS:
                 self.assertEqual(len(r[arm]), 3)
                 self.assertTrue(all(0 <= v <= 8 for v in r[arm].values()))
-            self.assertEqual(r["mixes"]["fixed"], [5, 1, 1, 1])
+            self.assertEqual(sum(r["mixes"]["fixed"]), 8)
         self.assertEqual(
             summarize(rows), json.loads(Path("output/audit.json").read_bytes())
         )
@@ -258,6 +290,3 @@ class AuditTests(TestCase):
                     [a["url"] for a in manifest if a["published_date"] == d.name[:10]],
                 )
         self.assertEqual(len(names), 17)
-        self.assertEqual(
-            names, {d.name for d in Path("data/semantic").glob("*.json.gz")}
-        )

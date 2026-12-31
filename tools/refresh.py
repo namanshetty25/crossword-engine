@@ -34,7 +34,6 @@ def refresh(submit_on, target, articles=None):
         raise FileExistsError(f"{target} exists. Choose an unused --out directory.")
     # Only the date refresh needs the optional dependencies.
     from tools.collect import collect, fingerprint
-    from tools.embed import Encoder, compile_day
     from tools.prepare import prepare
     from tools.report import build as report
 
@@ -51,12 +50,8 @@ def refresh(submit_on, target, articles=None):
             raise ValueError(f"Expected at least eight articles from {day}.")
         inputs = Path(temp) / "snapshot"
         prepare(raw, inputs)
-        vectors = Path(temp) / "semantic"
-        vectors.mkdir()
-        compile_day(Encoder(Path("cache/model")), inputs / f"{day}.json.gz", vectors)
         for f in kept:
             copyfile(f, inputs / f.name)
-            copyfile(Path("data/semantic") / f.name, vectors / f.name)
         dates = {d.name[:10] for d in kept}
         manifest = [
             a
@@ -66,7 +61,7 @@ def refresh(submit_on, target, articles=None):
         manifest.extend(fingerprint(a) for a in entries)
         save(Path(temp), "sources", manifest)
         results = Path(temp) / "output"
-        run(inputs, results, vectors)
+        run(inputs, results)
         preview(results, Path(temp) / "Play.html")
         report(Path(temp) / "Crossword-Report.pdf", results)
         # Keep both raw articles and temporary NLP caches out of the exported edition.

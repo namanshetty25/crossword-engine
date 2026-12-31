@@ -184,7 +184,7 @@ function selectCell(i,toggle){
 const traces=__TRACES__, comparisons=__COMPARISON__;
 const displayDate=(p,full)=>new Date(p.news_date+'T00:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:full?'long':'short',year:full?'numeric':undefined,timeZone:'UTC'});
 const training=__TRAINING__;
-const signals={specialist:'reading the full article',readable:'access to the fact',direct:'a direct clue',indirect:'an indirect clue',headline:'a headline answer',other_title:'a mention in another headline',affinity:'overlap with the headline',length:'word length',competition:'competing words',specificity:'clue detail',degree:'number of crossings',prominence:'frequency in the news',streak:'consecutive misses',intercept:'the starting estimate'};
+const signals={any_letter:'a confirmed crossing',fraction:'the fraction of letters revealed',elimination:'eliminated spellings',multiple:'multiple crossings',specialist:'reading the full article',readable:'access to the fact',direct:'a direct clue',indirect:'an indirect clue',headline:'a headline answer',other_title:'a mention in another headline',affinity:'overlap with the headline',length:'word length',competition:'competing words',specificity:'clue detail',degree:'number of crossings',prominence:'frequency in the news',streak:'consecutive misses',intercept:'the starting estimate'};
 function showRound(i){
  const r=training[i],next=training[i+1],alt=r.same_day_replan;
  Array.from($('rounds').children,(b,k)=>b.setAttribute('aria-pressed',String(k===i)));

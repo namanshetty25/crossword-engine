@@ -1,146 +1,146 @@
 {
   "dates": 12,
   "seeds": 10,
-  "target_brier": 0.06539,
-  "recoveries": 84,
+  "target_brier": 0.10634,
+  "recoveries": 131,
   "policies": {
     "initial": {
-      "in_range": 38,
+      "in_range": 113,
       "total": 360,
-      "rate": 0.10556,
-      "mean_gap": 0.91667,
+      "rate": 0.31389,
+      "mean_gap": 0.73889,
       "learned_minus_arm_and_95pct_interval": [
-        0.83333,
-        0.76667,
-        0.89722
+        0.50833,
+        0.33889,
+        0.68889
       ],
-      "all_three_in_range": 0,
+      "all_three_in_range": 11,
       "puzzles": 120,
       "all_three_difference_and_95pct_interval": [
-        0.83333,
-        0.725,
-        0.91667
+        0.53333,
+        0.33333,
+        0.725
       ]
     },
     "random": {
-      "in_range": 205,
+      "in_range": 164,
       "total": 360,
-      "rate": 0.56944,
-      "mean_gap": 0.56111,
+      "rate": 0.45556,
+      "mean_gap": 0.77778,
       "learned_minus_arm_and_95pct_interval": [
-        0.36944,
-        0.30278,
-        0.45
+        0.36667,
+        0.26944,
+        0.48056
       ],
-      "all_three_in_range": 46,
+      "all_three_in_range": 32,
       "puzzles": 120,
       "all_three_difference_and_95pct_interval": [
-        0.45,
-        0.35,
+        0.35833,
+        0.18333,
         0.55
       ]
     },
     "fixed": {
-      "in_range": 325,
+      "in_range": 264,
       "total": 360,
-      "rate": 0.90278,
-      "mean_gap": 0.1,
+      "rate": 0.73333,
+      "mean_gap": 0.30278,
       "learned_minus_arm_and_95pct_interval": [
-        0.03611,
-        -0.01667,
-        0.07778
+        0.08889,
+        0.02222,
+        0.16389
       ],
-      "all_three_in_range": 90,
+      "all_three_in_range": 61,
       "puzzles": 120,
       "all_three_difference_and_95pct_interval": [
-        0.08333,
-        -0.03333,
-        0.18333
+        0.11667,
+        -0.00833,
+        0.25
       ]
     },
     "bucket": {
-      "in_range": 332,
+      "in_range": 295,
       "total": 360,
-      "rate": 0.92222,
-      "mean_gap": 0.07778,
+      "rate": 0.81944,
+      "mean_gap": 0.20556,
       "learned_minus_arm_and_95pct_interval": [
-        0.01667,
-        -0.02222,
-        0.06111
+        0.00278,
+        -0.04722,
+        0.05556
       ],
-      "all_three_in_range": 95,
-      "puzzles": 120,
-      "all_three_difference_and_95pct_interval": [
-        0.04167,
-        -0.06667,
-        0.16667
-      ]
-    },
-    "features_only": {
-      "in_range": 336,
-      "total": 360,
-      "rate": 0.93333,
-      "mean_gap": 0.06667,
-      "learned_minus_arm_and_95pct_interval": [
-        0.00556,
-        -0.02778,
-        0.03333
-      ],
-      "all_three_in_range": 97,
+      "all_three_in_range": 72,
       "puzzles": 120,
       "all_three_difference_and_95pct_interval": [
         0.025,
         -0.05833,
-        0.1
+        0.125
+      ]
+    },
+    "features_only": {
+      "in_range": 290,
+      "total": 360,
+      "rate": 0.80556,
+      "mean_gap": 0.21944,
+      "learned_minus_arm_and_95pct_interval": [
+        0.01667,
+        0.0,
+        0.03889
+      ],
+      "all_three_in_range": 73,
+      "puzzles": 120,
+      "all_three_difference_and_95pct_interval": [
+        0.01667,
+        -0.01667,
+        0.05
       ]
     },
     "no_editor": {
-      "in_range": 334,
+      "in_range": 296,
       "total": 360,
-      "rate": 0.92778,
-      "mean_gap": 0.075,
+      "rate": 0.82222,
+      "mean_gap": 0.20278,
       "learned_minus_arm_and_95pct_interval": [
-        0.01111,
-        -0.00278,
-        0.025
+        0.0,
+        -0.01667,
+        0.01111
       ],
-      "all_three_in_range": 97,
+      "all_three_in_range": 75,
       "puzzles": 120,
       "all_three_difference_and_95pct_interval": [
-        0.025,
-        -0.00833,
-        0.05833
+        0.0,
+        -0.025,
+        0.025
       ]
     },
     "no_graph": {
-      "in_range": 336,
+      "in_range": 294,
       "total": 360,
-      "rate": 0.93333,
-      "mean_gap": 0.06667,
+      "rate": 0.81667,
+      "mean_gap": 0.20833,
       "learned_minus_arm_and_95pct_interval": [
         0.00556,
-        -0.025,
-        0.03056
+        -0.01111,
+        0.025
       ],
-      "all_three_in_range": 97,
+      "all_three_in_range": 75,
       "puzzles": 120,
       "all_three_difference_and_95pct_interval": [
-        0.025,
-        -0.05,
-        0.09167
+        0.0,
+        -0.04167,
+        0.04167
       ]
     },
     "learned": {
-      "in_range": 338,
+      "in_range": 296,
       "total": 360,
-      "rate": 0.93889,
-      "mean_gap": 0.06389,
+      "rate": 0.82222,
+      "mean_gap": 0.20278,
       "learned_minus_arm_and_95pct_interval": [
         0,
         0.0,
         0.0
       ],
-      "all_three_in_range": 100,
+      "all_three_in_range": 75,
       "puzzles": 120,
       "all_three_difference_and_95pct_interval": [
         0,
@@ -149,39 +149,21 @@
       ]
     },
     "no_letters": {
-      "in_range": 323,
+      "in_range": 302,
       "total": 360,
-      "rate": 0.89722,
-      "mean_gap": 0.10556,
+      "rate": 0.83889,
+      "mean_gap": 0.175,
       "learned_minus_arm_and_95pct_interval": [
-        0.04167,
-        -0.00556,
-        0.08611
+        -0.01667,
+        -0.12778,
+        0.07778
       ],
-      "all_three_in_range": 99,
+      "all_three_in_range": 81,
       "puzzles": 120,
       "all_three_difference_and_95pct_interval": [
-        0.00833,
-        -0.08333,
-        0.10833
-      ]
-    },
-    "lexical": {
-      "in_range": 339,
-      "total": 360,
-      "rate": 0.94167,
-      "mean_gap": 0.06111,
-      "learned_minus_arm_and_95pct_interval": [
-        -0.00278,
-        -0.01111,
-        0.00556
-      ],
-      "all_three_in_range": 101,
-      "puzzles": 120,
-      "all_three_difference_and_95pct_interval": [
-        -0.00833,
-        -0.025,
-        0.0
+        -0.05,
+        -0.225,
+        0.08333
       ]
     }
   }

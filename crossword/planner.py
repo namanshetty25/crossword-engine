@@ -106,7 +106,6 @@ def decorate(layout, table, stats):
             len(styles) * 0.4
             - 0.3 * max(0, styles["direct"] - 5)
             - sum(abs(len(v.text.split()) - 8) for v in versions) / 40
-            - 0.5 * max(0, sum(v.rule == "initial" for v in versions) - 1)
         )
         yield Board(grid, changed, types, versions, rows, quality, bridge)
 
@@ -116,11 +115,28 @@ def menu(news, seed):
     table = catalogue(news)
     stats = Evidence(news)
     pool = [
-        (q + rng.uniform(-0.9, 0.9), t, a, w, c)
+        (
+            q + rng.uniform(-0.9, 0.9) - 0.09 * max(0, len(v.text.split()) - 9),
+            t,
+            a,
+            w,
+            v.text,
+        )
         for q, t, a, w, c in candidates(news)
-        if (a.url, w) in table and any(v.text == c for v in table[a.url, w])
+        if (a.url, w) in table
+        for v in [
+            min(
+                table[a.url, w],
+                key=lambda v: (
+                    len(v.text.split()) > 11,
+                    v.style != "compact",
+                    v.text != c,
+                    len(v.text),
+                ),
+            )
+        ]
     ]
-    available = Counter(t for _, t, *_ in pool)
+    available = {k: len({a.url for _, t, a, _, _ in pool if t == k}) for k in KINDS}
     # Rotate the specialist with an extra detail to avoid a built-in audience preference.
     plans = [(2, 2, 2, 2), (5, 1, 1, 1), (4, 2, 1, 1), (4, 1, 2, 1), (4, 1, 1, 2)]
     for n in (3, 6, 7, 1):
@@ -128,18 +144,37 @@ def menu(news, seed):
         for k in rng.sample(range(3), (8 - n) % 3):
             extra[k] += 1
         plans.append((n, *extra))
+    # Fill missing headline counts with the most balanced feasible allocation.
+    # Score feasibility before play. A shortage never relaxes the editorial rules.
+    fallbacks = sorted(
+        (
+            (n, a, b, 8 - n - a - b)
+            for n in (2, 3, 4, 5, 6, 7, 8)
+            for a in range(9 - n)
+            for b in range(9 - n - a)
+        ),
+        key=lambda m: sum(x * x for x in m[1:]),
+    )
     boards = []
-    for mix in plans:
+    tried = set()
+    filled = set()
+    for mix in plans + fallbacks:
+        if mix in tried or (mix not in plans and mix[0] in filled):
+            continue
+        tried.add(mix)
         if any(available[k] < n for k, n in zip(KINDS, mix)):
             continue
         try:
             layout = construct(pool, dict(zip(KINDS, mix)), attempts=4, keep=2)
         except LayoutError:
             continue
-        boards.extend(decorate(layout, table, stats))
+        choices = list(decorate(layout, table, stats))
+        if choices:
+            filled.add(mix[0])
+            boards.extend(choices)
     if not boards:
         raise LayoutError("No layout available on " + news[0]["published_date"])
-    return boards
+    return sorted(boards, key=lambda b: sum((v - 2) ** 2 for v in b.mix))
 
 
 def by_mix(boards, mix):

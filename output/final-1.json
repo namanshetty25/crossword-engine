@@ -2,15 +2,15 @@
   "puzzle_id": "final-1",
   "news_date": "2026-12-28",
   "grid": [
-    "####K####",
-    "##HEAD###",
-    "##E#U##N#",
-    "##GANDHI#",
-    "##S####A#",
-    "CHESS####",
-    "##T#I####",
-    "JOHAR####",
-    "#########"
+    "####F###M",
+    "HUNGARY#E",
+    "E###C###L",
+    "G###E#U#B",
+    "SEN#B#T#O",
+    "E#I#O#T#U",
+    "T#A#O#A#R",
+    "H###KARAN",
+    "########E"
   ],
   "words": [
     {
@@ -18,36 +18,50 @@
       "direction": "down",
       "row": 1,
       "col": 5,
-      "answer": "KAUN",
-      "clue": "The K in KBC",
+      "answer": "FACEBOOK",
+      "clue": "Taking to ___, Naseeruddin Shah shared a long note about the Kabini incident",
       "topic": "entertainment",
       "source": {
-        "title": "KBC 18 completes 100 episodes, Amitabh Bachchan puzzled by celebrations: ‘Why the cake?",
-        "url": "https://indianexpress.com/article/entertainment/television/kaun-banega-crorepati-18-completes-100-episodes-amitabh-bachchan-puzzled-by-celebrations-11024438/",
-        "published_date": "2026-12-28"
-      }
-    },
-    {
-      "id": "2A",
-      "direction": "across",
-      "row": 2,
-      "col": 3,
-      "answer": "HEAD",
-      "clue": "Australia opener Travis ___",
-      "topic": "sports",
-      "source": {
-        "title": "PSL and IPL can co-exist, says Multan Sultans owner",
-        "url": "https://indianexpress.com/article/sports/cricket/psl-ipl-co-exist-multan-sultans-owner-gohar-shah-11024540/",
+        "title": "Naseeruddin Shah backs Virat Kohli after Kabini incident, 8 years after calling him ‘worst behaved’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/naseeruddin-shah-backs-virat-kohli-after-kabini-incident-8-years-after-calling-him-worst-behaved-11024009/",
         "published_date": "2026-12-28"
       }
     },
     {
       "id": "2D",
       "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "MELBOURNE",
+      "clue": "IPL franchise among six in fray to buy ___ Renegades for $200 million",
+      "topic": "sports",
+      "source": {
+        "title": "IPL franchise among six in fray to buy Melbourne Renegades for $200 million",
+        "url": "https://indianexpress.com/article/sports/cricket/ipl-franchise-in-fray-buy-melbourne-renegades-bbl-11024500/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
       "row": 2,
-      "col": 3,
+      "col": 1,
+      "answer": "HUNGARY",
+      "clue": "India took silver after a 2–2 draw against ___",
+      "topic": "sports",
+      "source": {
+        "title": "Kazakhstan’s capital Astana announced as 2030 Chess Olympiad host",
+        "url": "https://indianexpress.com/article/sports/chess/2030-chess-olympiad-host-announced-kazakhstan-astana-11024315/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
       "answer": "HEGSETH",
-      "clue": "Who said US F-35 fighter jets conducted the strikes, led by the military's Southern Command?",
+      "clue": "___ said US F-35 fighter jets conducted the strikes",
       "topic": "current_affairs",
       "source": {
         "title": "‘We’re not finished’: Trump warns Cuba against striking back",
@@ -56,10 +70,38 @@
       }
     },
     {
-      "id": "3D",
+      "id": "4D",
       "direction": "down",
-      "row": 3,
-      "col": 8,
+      "row": 4,
+      "col": 7,
+      "answer": "UTTAR",
+      "clue": "Dalits and Muslims make up around 21% and 17% of ___ Pradesh’s population",
+      "topic": "current_affairs",
+      "source": {
+        "title": "BSP bets big on Dalits, Muslims for UP polls, fields around half of 101 candidates from two communities",
+        "url": "https://indianexpress.com/article/political-pulse/up-assembly-elections-2027-bsp-mayawati-announces-first-101-nominees-bets-on-dalit-muslim-outreach-11024399/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "SEN",
+      "clue": "Palash ___’s UCLA-educated son is a ‘struggling actor’ in Hollywood",
+      "topic": "entertainment",
+      "source": {
+        "title": "Palash Sen’s UCLA-educated son is a ‘struggling actor’ in Hollywood; what Shah Rukh Khan told him",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/palash-sens-ucla-educated-son-is-a-struggling-actor-in-hollywood-what-shah-rukh-khan-told-him-11024364/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 3,
       "answer": "NIA",
       "clue": "Jayasurya, Ritika Singh go off-book as ___ officers in new actioner",
       "topic": "entertainment",
@@ -70,54 +112,12 @@
       }
     },
     {
-      "id": "4A",
-      "direction": "across",
-      "row": 4,
-      "col": 3,
-      "answer": "GANDHI",
-      "clue": "Sparks fly in Lok Sabha over Rahul ___’s ‘Adivasi vs Vanvasi’ barbs, Rijiju hits back",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Sparks fly in Lok Sabha over Rahul Gandhi’s ‘Adivasi vs Vanvasi’ barbs, Rijiju hits back",
-        "url": "https://indianexpress.com/article/political-pulse/rahul-gandhi-adivasi-vs-vanvasi-remark-sparks-lok-sabha-uproar-and-opposition-walkout-tribal-rights-debate-11024599/",
-        "published_date": "2026-12-28"
-      }
-    },
-    {
-      "id": "5A",
-      "direction": "across",
-      "row": 6,
-      "col": 1,
-      "answer": "CHESS",
-      "clue": "Kazakhstan’s capital Astana announced as 2030 ___ Olympiad host",
-      "topic": "sports",
-      "source": {
-        "title": "Kazakhstan’s capital Astana announced as 2030 Chess Olympiad host",
-        "url": "https://indianexpress.com/article/sports/chess/2030-chess-olympiad-host-announced-kazakhstan-astana-11024315/",
-        "published_date": "2026-12-28"
-      }
-    },
-    {
-      "id": "6D",
-      "direction": "down",
-      "row": 6,
-      "col": 5,
-      "answer": "SIR",
-      "clue": "The S in SDTT",
-      "topic": "current_affairs",
-      "source": {
-        "title": "End power struggle by January 15 or face action: Ultimatum to Tata Trusts",
-        "url": "https://indianexpress.com/article/business/maharashtra-charity-commissioner-ultimatum-tata-trusts-srtt-sdtt-january-15-settlement-11024582/",
-        "published_date": "2026-12-28"
-      }
-    },
-    {
       "id": "7A",
       "direction": "across",
       "row": 8,
-      "col": 1,
-      "answer": "JOHAR",
-      "clue": "Karan ___ reacts to Rannvijay’s choice",
+      "col": 5,
+      "answer": "KARAN",
+      "clue": "___ Johar reacts to Rannvijay’s choice",
       "topic": "entertainment",
       "source": {
         "title": "‘Best Koffee episode was with Kangana Ranaut’: Karan Johar reacts to Rannvijay’s choice",
@@ -131,35 +131,35 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "5A",
-          "guess": "CHESS"
-        },
-        {
-          "word": "4A",
-          "guess": "GANDHI"
+          "word": "2D",
+          "guess": "MELBOURNE"
         },
         {
           "word": "7A",
-          "guess": "JOHAR"
+          "guess": "KARAN"
         },
         {
-          "word": "2A",
-          "guess": "HEAD"
+          "word": "5A",
+          "guess": "SEN"
         },
         {
-          "word": "3D",
+          "word": "6D",
           "guess": "NIA"
+        },
+        {
+          "word": "3A",
+          "guess": "HUNGARY"
         },
         {
           "word": "1D",
           "guess": ""
         },
         {
-          "word": "2D",
+          "word": "3D",
           "guess": ""
         },
         {
-          "word": "6D",
+          "word": "4D",
           "guess": ""
         }
       ],
@@ -171,34 +171,34 @@
       "attempts": [
         {
           "word": "7A",
-          "guess": "JOHAR"
+          "guess": "KARAN"
         },
         {
-          "word": "4A",
-          "guess": "GANDHI"
+          "word": "2D",
+          "guess": "MELBOURNE"
         },
         {
           "word": "5A",
-          "guess": "CHESS"
+          "guess": "SEN"
         },
         {
-          "word": "3D",
+          "word": "6D",
           "guess": "NIA"
         },
         {
           "word": "1D",
-          "guess": "KAUN"
+          "guess": "FACEBOOK"
         },
         {
-          "word": "2D",
-          "guess": "VIGNESH"
-        },
-        {
-          "word": "2A",
+          "word": "3A",
           "guess": ""
         },
         {
-          "word": "6D",
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
           "guess": ""
         }
       ],
@@ -209,35 +209,35 @@
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "4A",
-          "guess": "GANDHI"
-        },
-        {
-          "word": "5A",
-          "guess": "CHESS"
-        },
-        {
           "word": "2D",
-          "guess": "HEGSETH"
+          "guess": "MELBOURNE"
         },
         {
           "word": "7A",
-          "guess": "JOHAR"
+          "guess": "KARAN"
+        },
+        {
+          "word": "4D",
+          "guess": "UTTAR"
+        },
+        {
+          "word": "5A",
+          "guess": "SEN"
         },
         {
           "word": "3D",
-          "guess": "NIA"
+          "guess": "HEGSETH"
         },
         {
           "word": "6D",
-          "guess": "SIR"
+          "guess": "NIA"
         },
         {
           "word": "1D",
           "guess": ""
         },
         {
-          "word": "2A",
+          "word": "3A",
           "guess": ""
         }
       ],

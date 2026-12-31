@@ -23,8 +23,10 @@ BASE = (
     "affinity",
     "degree",
 )
-FEATURES = BASE + ("streak",)
-RECOVERY = ("any_letter", "fraction", "elimination", "multiple")
+CROSSING = ("any_letter", "fraction", "elimination", "multiple")
+
+
+FEATURES = BASE + ("streak",) + CROSSING
 
 
 def sigmoid(x):
@@ -137,14 +139,15 @@ class Estimate:
             )
             reduction = math.log((1 + len(rivals)) / (1 + count))
             self.bonus[mask] = (
-                1,
+                int(bool(active)),
                 len(active) / len(target),
                 min(1, reduction / 5),
                 int(len(active) > 1),
             )
 
-    def features(self, streak):
-        return self.base + (min(1, streak / 3),)
+    def features(self, streak, visible=0, graph=True):
+        base = self.base if graph else self.base[:-1] + (0,)
+        return base + (min(1, streak / 3),) + self.bonus[visible if graph else 0]
 
 
 @dataclass(frozen=True)
@@ -155,25 +158,20 @@ class Forecast:
     lost: float
 
 
-def forecast(rows, weights, limit, graph=True, recovery=None):
+def forecast(rows, weights, limit, graph=True):
     """Enumerate hit/miss paths. Pick the next estimated easiest remaining word.
     A state's probability depends on verified neighbours, order and consecutive misses.
     """
     n = len(rows)
     scores = []
     for r in rows:
-        base = dot(r.base, weights)
-        if not graph:
-            base -= r.base[-1] * weights[len(BASE) - 1]
-        # P(hit) = P(cold hit) + P(cold miss) * P(recovery | letters).
-        options = {}
-        for k, v in r.bonus.items():
-            rescue = sigmoid(dot(recovery, v)) if graph and k and recovery else 0
-            vals = []
-            for misses in range(limit):
-                cold = sigmoid(base + weights[-1] * min(1, misses / 3))
-                vals.append(cold + (1 - cold) * rescue)
-            options[k] = vals
+        options = {
+            mask: [
+                sigmoid(dot(r.features(misses, mask, graph), weights))
+                for misses in range(limit)
+            ]
+            for mask in r.bonus
+        }
         scores.append(options)
     target = mean = stop = lost = 0.0
     # Unmerged histories keep different unattempted words separate. At most 255
@@ -203,15 +201,12 @@ class Policy:
         self.graph = graph
         self.weights = [0.0] * len(FEATURES)
         self.samples = []
-        self.recovery_samples = []
-        self.recovery_prior = [-2.0, 0.0, 0.0, 0.0]
-        self.recovery = self.recovery_prior[:]
-        self.rescues = Counter()
+        self.with_letters = Counter()
         self.surprises = Counter()
 
     def predict(self, board):
         return {
-            p: forecast(board.rows[p], self.weights, limit, self.graph, self.recovery)
+            p: forecast(board.rows[p], self.weights, limit, self.graph)
             for p, limit in LIMITS.items()
         }
 
@@ -237,47 +232,40 @@ class Policy:
             return boards[0]  # balanced exploration before feedback
         return max(boards, key=self.score)
 
-    def update(self, board, traces):
-        """The only learning interface. No clicks or estimates from unplayed grids."""
+    def update(self, board, plays):
+        """Reconstruct every training signal from the grid and submitted guesses."""
         index = {w["id"]: i for i, w in enumerate(board.words)}
-        for p, attempts in traces.items():
-            solved = 0
-            for a in attempts:
+        for play in plays:
+            p = play["persona"]
+            solved = streak = 0
+            for a in play["attempts"]:
                 j = index[a["word"]]
                 row = board.rows[p][j]
-                x = row.features(a["prior_misses"])
-                if not self.graph:
-                    x = x[:-2] + (0, x[-1])
-                hit = a["outcome"] == "hit"
-                # Correct crossings cannot exclude a correct provisional leader.
-                # Observe the change at the actual submit, never query a second guess.
-                cold_hit = hit and a["unassisted"] == a["guess"]
-                self.samples.append((x, int(cold_hit if self.graph else hit)))
                 visible = solved & row.neighbours
-                if self.graph and visible and not cold_hit:
-                    self.recovery_samples.append((row.bonus[visible], int(hit)))
+                guess = a["guess"]
+                hit = guess == board.words[j]["answer"]
+                self.samples.append(
+                    (row.features(streak, visible, self.graph), int(hit))
+                )
+                if visible:
+                    self.with_letters[p] += 1
                 if self.editor:
-                    self.editor.observe(
-                        board.versions[j].style, a["outcome"], row.available
-                    )
+                    outcome = "hit" if hit else "wrong" if guess else "blank"
+                    self.editor.observe(board.versions[j].style, outcome, row.available)
                 if hit:
                     solved |= 1 << j
-                    if a["unassisted"] != a["guess"]:
-                        self.rescues[p] += 1
-                elif row.available:
-                    self.surprises[p] += 1
+                    streak = 0
+                else:
+                    streak += 1
+                    if row.available:
+                        self.surprises[p] += 1
         self.weights = fit(self.samples)
-        self.recovery = fit(self.recovery_samples, ridge=1, prior=self.recovery_prior)
 
     def state(self):
         return dict(
             observations=len(self.samples),
             coefficients={k: round(w, 5) for k, w in zip(FEATURES, self.weights)},
             editorial_risk=self.editor.report() if self.editor else {},
-            recovery_coefficients=dict(
-                zip(RECOVERY, map(lambda x: round(x, 5), self.recovery))
-            ),
-            recovery_opportunities=len(self.recovery_samples),
-            rescued=dict(self.rescues),
+            attempts_with_letters=dict(self.with_letters),
             missed_despite_access=dict(self.surprises),
         )

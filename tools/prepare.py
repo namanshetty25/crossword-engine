@@ -210,62 +210,6 @@ def questions(doc, headline):
         yield w, text[: tok.idx] + "___" + text[tok.idx + len(w) :], "phrase", quality
 
 
-def roles(text):
-    # Appositive and descriptor phrases, such as "India captain Rohit Sharma".
-    job = r"(?:captain|skipper|opener|coach|batter|spinner|bowler|goalkeeper|star|actor|actress|singer|director|filmmaker|producer|founder|chairman|chief|CEO|president|President|Prime Minister|Chief Minister|minister|leader|MP)"
-    pattern = rf"\b((?:[A-Z][a-zA-Z]+ ){{1,2}}{job}) ([A-Z][a-z]+) ([A-Z][a-z]+)\b"
-    for m in re.finditer(pattern, text):
-        role, first, last = m.groups()
-        if role.split()[0] in (
-            "Housing",
-            "The",
-            "And",
-            "Earlier",
-            "As",
-            "After",
-            "On",
-            "For",
-            "At",
-            "In",
-            "By",
-            "With",
-            "When",
-            "From",
-            "Former",
-            "While",
-            "Meanwhile",
-            "His",
-            "This",
-            "But",
-            "Not",
-            "Her",
-            "That",
-            "It",
-            "Of",
-            "An",
-        ):
-            continue
-        if not valid(first) or not valid(last):
-            continue
-        if text[m.end() :].startswith("-"):
-            continue
-        if (
-            text[m.end() :].startswith(" ")
-            and text[m.end() + 1 : m.end() + 2].isupper()
-        ):
-            continue
-        prefix = re.search(
-            r"\b(?:former|ex|then|acting|interim|outgoing|incoming) $",
-            text[: m.start()],
-            re.I,
-        )
-        suffix = re.match(r" (?:da|de|dos|van|von|del|di) [A-Z][a-z]+", text[m.end() :])
-        start = prefix.start() if prefix else m.start()
-        end = m.end() + (suffix.end() if suffix else 0)
-        clue = text[start : m.start(3)] + "___" + text[m.end() : end]
-        yield last, clue[0].upper() + clue[1:], text[start:end]
-
-
 def suspicious(word, counts):
     """Drop isolated transpositions of common spellings, without guessing a correction."""
     w = word.lower()
@@ -305,51 +249,6 @@ def extract(article, docs):
             key = headline, word.upper()
             if key not in options or score > options[key]["quality"]:
                 options[key] = item
-    for headline, text in ((True, article["title"]), (False, article["body"])):
-        for word, clue, span in roles(text):
-            if word.lower() in "".join(words(clue)) or (
-                not headline and word.lower() in article["title"].lower()
-            ):
-                continue
-            options.setdefault(
-                (headline, word.upper()),
-                dict(
-                    answer=word.upper(),
-                    clue=clue,
-                    headline=headline,
-                    rule="role",
-                    quality=round(4.6 - 0.25 * abs(len(word) - 5), 2),
-                    evidence=span,
-                ),
-            )
-    # A news acronym can yield a short clue independent of headline syntax.
-    for m in re.finditer(
-        r"\b((?:[A-Z][A-Za-z-]+ (?:of |for |and |in )?){3,6})\(([A-Z]{3,6})\)",
-        article["body"],
-    ):
-        key = m[2]
-        parts = [w for w in m[1].split() if w[0].isupper()][-len(key) :]
-        if "".join(w[0] for w in parts) != key:
-            continue
-        for word in parts:
-            if (
-                word in ("India", "Indian")
-                or not valid(word)
-                or key.count(word[0]) > 1
-                or word.lower() in article["title"].lower()
-            ):
-                continue
-            clue = f"The {word[0]} in {key}"
-            if word.lower() in "".join(words(clue)):
-                continue
-            options[False, word.upper()] = dict(
-                answer=word.upper(),
-                clue=clue,
-                headline=False,
-                rule="initial",
-                quality=round(4.8 - 0.2 * abs(len(word) - 5), 2),
-                evidence=m[0],
-            )
     counts = Counter(words(article["title"] + " " + article["body"]))
     best = sorted(
         (o for o in options.values() if not suspicious(o["answer"], counts)),

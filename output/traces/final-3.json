@@ -1,152 +1,222 @@
 {
   "evidence": {
-    "1A": {
-      "style": "direct",
-      "rule": "phrase",
-      "span": "BJP’s big women push for Uttarakhand polls, appoints Ritu Khanduri as campaign panel head",
-      "category": "headline",
-      "crosses": [
-        "2D"
-      ]
-    },
-    "2D": {
-      "style": "direct",
-      "rule": "phrase",
-      "span": "Omani flydubai co-pilot to stand trial over Israel plane plot",
-      "category": "headline",
-      "crosses": [
-        "1A",
-        "5A"
-      ]
-    },
-    "3D": {
-      "style": "indirect",
-      "rule": "initial",
-      "span": "Central Board of Film Certification (CBFC)",
-      "category": "entertainment",
-      "crosses": [
-        "5A"
-      ]
-    },
-    "4D": {
-      "style": "direct",
-      "rule": "phrase",
-      "span": "Koffee With Karan’s Koffee Awards",
-      "category": "headline",
-      "crosses": [
-        "5A",
-        "7A"
-      ]
-    },
-    "5A": {
+    "1D": {
       "style": "question",
       "rule": "surname",
       "span": "Krishna Mukherjee announces separation after 3 years of marriage",
       "category": "headline",
       "crosses": [
-        "3D",
-        "4D",
+        "3A",
+        "6A"
+      ]
+    },
+    "2D": {
+      "style": "compact",
+      "rule": "phrase",
+      "span": "Yashasvi Jaiswal has been lighting up the ongoing Vijay Hazare Trophy.",
+      "category": "sports",
+      "crosses": [
+        "3A",
+        "4A"
+      ]
+    },
+    "3A": {
+      "style": "direct",
+      "rule": "phrase",
+      "span": "Former Union Minister Ramesh Pokhriyal Nishank headed the manifesto committee.",
+      "category": "current_affairs",
+      "crosses": [
+        "1D",
+        "2D"
+      ]
+    },
+    "4A": {
+      "style": "compact",
+      "rule": "phrase",
+      "span": "On the work front, Amitabh Bachchan will next be seen in Kalki 2, alongside Prabhas.",
+      "category": "entertainment",
+      "crosses": [
         "2D",
+        "5D"
+      ]
+    },
+    "5D": {
+      "style": "direct",
+      "rule": "phrase",
+      "span": "Badrinath on India’s chances at 2027 World Cup",
+      "category": "headline",
+      "crosses": [
+        "4A",
+        "7A"
+      ]
+    },
+    "6A": {
+      "style": "direct",
+      "rule": "phrase",
+      "span": "Aakasamlo Oka Tara’s Ruhani Sharma was called ‘aunty, not pretty’",
+      "category": "headline",
+      "crosses": [
+        "1D",
         "6D"
       ]
     },
     "6D": {
       "style": "direct",
-      "rule": "role",
-      "span": "CrowdStrike CEO George Kurtz",
-      "category": "current_affairs",
+      "rule": "phrase",
+      "span": "Charity Commissioner seeks documents from Noel Tata on Neville’s appointment",
+      "category": "headline",
       "crosses": [
-        "5A",
-        "7A",
-        "8A"
+        "6A"
       ]
     },
     "7A": {
-      "style": "indirect",
-      "rule": "initial",
-      "span": "Crown Prosecution Service (CPS)",
-      "category": "sports",
-      "crosses": [
-        "6D",
-        "4D"
-      ]
-    },
-    "8A": {
       "style": "direct",
       "rule": "phrase",
-      "span": "Yashasvi Jaiswal has been lighting up the ongoing Vijay Hazare Trophy.",
-      "category": "sports",
+      "span": "Priyanka Gandhi Vadra represented the Congress.",
+      "category": "current_affairs",
       "crosses": [
-        "6D"
+        "5D"
       ]
     }
   },
   "attempts": {
     "sports_fan": [
       {
-        "word": "8A",
-        "guess": "HAZARE",
-        "mask": "......",
-        "confidence": 1.1325,
-        "unassisted": "HAZARE",
-        "candidates": 8,
+        "word": "1D",
+        "guess": "MUKHERJEE",
+        "mask": ".........",
+        "confidence": 0.99,
+        "unassisted": "MUKHERJEE",
+        "candidates": 1,
         "prior_misses": 0,
         "outcome": "hit"
       },
       {
-        "word": "5A",
+        "word": "6A",
+        "guess": "TARA",
+        "mask": "..R.",
+        "confidence": 1.0629,
+        "unassisted": "TARA",
+        "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "6D",
+        "guess": "TATA",
+        "mask": "T...",
+        "confidence": 1.0629,
+        "unassisted": "TATA",
+        "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "2D",
+        "guess": "VIJAY",
+        "mask": ".....",
+        "confidence": 0.99,
+        "unassisted": "VIJAY",
+        "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "5D",
+        "guess": "INDIA",
+        "mask": ".....",
+        "confidence": 0.8607,
+        "unassisted": "INDIA",
+        "candidates": 21,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "3A",
+        "guess": "",
+        "mask": "..K..I...",
+        "confidence": 0,
+        "unassisted": "",
+        "candidates": 0,
+        "prior_misses": 0,
+        "outcome": "blank"
+      },
+      {
+        "word": "4A",
+        "guess": "",
+        "mask": ".A..I",
+        "confidence": 0,
+        "unassisted": "",
+        "candidates": 0,
+        "prior_misses": 1,
+        "outcome": "blank"
+      },
+      {
+        "word": "7A",
+        "guess": "",
+        "mask": "....A",
+        "confidence": 0,
+        "unassisted": "",
+        "candidates": 0,
+        "prior_misses": 2,
+        "outcome": "blank"
+      }
+    ],
+    "entertainment_fan": [
+      {
+        "word": "6A",
+        "guess": "TARA",
+        "mask": "....",
+        "confidence": 1.07,
+        "unassisted": "TARA",
+        "candidates": 11,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "1D",
         "guess": "MUKHERJEE",
-        "mask": ".........",
-        "confidence": 1.1113,
+        "mask": ".....R...",
+        "confidence": 1.095,
         "unassisted": "MUKHERJEE",
         "candidates": 2,
         "prior_misses": 0,
         "outcome": "hit"
       },
       {
-        "word": "1A",
-        "guess": "KHANDURI",
-        "mask": "........",
-        "confidence": 1.0926,
-        "unassisted": "KHANDURI",
+        "word": "6D",
+        "guess": "TATA",
+        "mask": "T...",
+        "confidence": 1.07,
+        "unassisted": "TATA",
         "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "5D",
+        "guess": "INDIA",
+        "mask": ".....",
+        "confidence": 0.8178,
+        "unassisted": "INDIA",
+        "candidates": 6,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "4A",
+        "guess": "KALKI",
+        "mask": "....I",
+        "confidence": 0.882,
+        "unassisted": "KALKI",
+        "candidates": 3,
         "prior_misses": 0,
         "outcome": "hit"
       },
       {
         "word": "2D",
-        "guess": "ISRAEL",
-        "mask": "I...E.",
-        "confidence": 1.0825,
-        "unassisted": "",
-        "candidates": 1,
-        "prior_misses": 0,
-        "outcome": "hit"
-      },
-      {
-        "word": "4D",
-        "guess": "KARAN",
-        "mask": "..R..",
-        "confidence": 0.9767,
-        "unassisted": "KARAN",
-        "candidates": 1,
-        "prior_misses": 0,
-        "outcome": "hit"
-      },
-      {
-        "word": "7A",
-        "guess": "CROWN",
-        "mask": "....N",
-        "confidence": 0.6514,
-        "unassisted": "CROWN",
-        "candidates": 1,
-        "prior_misses": 0,
-        "outcome": "hit"
-      },
-      {
-        "word": "3D",
         "guess": "",
-        "mask": "...M",
+        "mask": "...A.",
         "confidence": 0,
         "unassisted": "",
         "candidates": 0,
@@ -154,81 +224,9 @@
         "outcome": "blank"
       },
       {
-        "word": "6D",
+        "word": "3A",
         "guess": "",
-        "mask": "K.R.Z",
-        "confidence": 0,
-        "unassisted": "",
-        "candidates": 0,
-        "prior_misses": 1,
-        "outcome": "blank"
-      }
-    ],
-    "entertainment_fan": [
-      {
-        "word": "5A",
-        "guess": "MUKHERJEE",
-        "mask": ".........",
-        "confidence": 1.1913,
-        "unassisted": "MUKHERJEE",
-        "candidates": 17,
-        "prior_misses": 0,
-        "outcome": "hit"
-      },
-      {
-        "word": "1A",
-        "guess": "KHANDURI",
-        "mask": "........",
-        "confidence": 1.1144,
-        "unassisted": "KHANDURI",
-        "candidates": 1,
-        "prior_misses": 0,
-        "outcome": "hit"
-      },
-      {
-        "word": "2D",
-        "guess": "ISRAEL",
-        "mask": "I...E.",
-        "confidence": 1.0975,
-        "unassisted": "",
-        "candidates": 1,
-        "prior_misses": 0,
-        "outcome": "hit"
-      },
-      {
-        "word": "4D",
-        "guess": "KARAN",
-        "mask": "..R..",
-        "confidence": 1.0384,
-        "unassisted": "KARAN",
-        "candidates": 5,
-        "prior_misses": 0,
-        "outcome": "hit"
-      },
-      {
-        "word": "3D",
-        "guess": "FILM",
-        "mask": "...M",
-        "confidence": 0.6413,
-        "unassisted": "FILM",
-        "candidates": 1,
-        "prior_misses": 0,
-        "outcome": "hit"
-      },
-      {
-        "word": "8A",
-        "guess": "GOLDEN",
-        "mask": "......",
-        "confidence": 0.468,
-        "unassisted": "GOLDEN",
-        "candidates": 7,
-        "prior_misses": 0,
-        "outcome": "wrong"
-      },
-      {
-        "word": "6D",
-        "guess": "",
-        "mask": "K....",
+        "mask": "..K......",
         "confidence": 0,
         "unassisted": "",
         "candidates": 0,
@@ -238,7 +236,7 @@
       {
         "word": "7A",
         "guess": "",
-        "mask": "....N",
+        "mask": "....A",
         "confidence": 0,
         "unassisted": "",
         "candidates": 0,
@@ -248,83 +246,83 @@
     ],
     "current_affairs_fan": [
       {
-        "word": "1A",
-        "guess": "KHANDURI",
-        "mask": "........",
-        "confidence": 1.19,
-        "unassisted": "KHANDURI",
-        "candidates": 8,
-        "prior_misses": 0,
-        "outcome": "hit"
-      },
-      {
-        "word": "5A",
-        "guess": "MUKHERJEE",
-        "mask": ".........",
-        "confidence": 1.1113,
-        "unassisted": "MUKHERJEE",
-        "candidates": 2,
-        "prior_misses": 0,
-        "outcome": "hit"
-      },
-      {
         "word": "6D",
-        "guess": "KURTZ",
-        "mask": "K....",
-        "confidence": 1.145,
-        "unassisted": "KURTZ",
+        "guess": "TATA",
+        "mask": "....",
+        "confidence": 1.0638,
+        "unassisted": "TATA",
+        "candidates": 6,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "6A",
+        "guess": "TARA",
+        "mask": "T...",
+        "confidence": 1.07,
+        "unassisted": "TARA",
         "candidates": 1,
         "prior_misses": 0,
         "outcome": "hit"
       },
       {
-        "word": "2D",
-        "guess": "ISRAEL",
-        "mask": "I...E.",
-        "confidence": 1.1225,
-        "unassisted": "",
+        "word": "1D",
+        "guess": "MUKHERJEE",
+        "mask": ".....R...",
+        "confidence": 1.07,
+        "unassisted": "MUKHERJEE",
         "candidates": 1,
         "prior_misses": 0,
         "outcome": "hit"
       },
       {
-        "word": "4D",
-        "guess": "KARAN",
-        "mask": "..R..",
-        "confidence": 0.9838,
-        "unassisted": "KARAN",
+        "word": "3A",
+        "guess": "POKHRIYAL",
+        "mask": "..K......",
+        "confidence": 1.07,
+        "unassisted": "POKHRIYAL",
         "candidates": 1,
         "prior_misses": 0,
         "outcome": "hit"
       },
       {
         "word": "7A",
-        "guess": "ARYAN",
-        "mask": ".R..N",
-        "confidence": 0.4,
+        "guess": "VADRA",
+        "mask": ".....",
+        "confidence": 0.982,
+        "unassisted": "VADRA",
+        "candidates": 10,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "5D",
+        "guess": "INDIA",
+        "mask": "....A",
+        "confidence": 0.925,
+        "unassisted": "INDIA",
+        "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "4A",
+        "guess": "KOHLI",
+        "mask": "....I",
+        "confidence": 0.5003,
         "unassisted": "",
         "candidates": 1,
         "prior_misses": 0,
         "outcome": "wrong"
       },
       {
-        "word": "3D",
+        "word": "2D",
         "guess": "",
-        "mask": "...M",
+        "mask": ".I...",
         "confidence": 0,
         "unassisted": "",
         "candidates": 0,
         "prior_misses": 1,
-        "outcome": "blank"
-      },
-      {
-        "word": "8A",
-        "guess": "",
-        "mask": "..Z...",
-        "confidence": 0,
-        "unassisted": "",
-        "candidates": 0,
-        "prior_misses": 2,
         "outcome": "blank"
       }
     ]

@@ -28,7 +28,7 @@ def build(path, results=Path("output")):
     label(39, 803, "THE DAILY CROSSING    /    DUBDUB", 9, True, teal)
     label(436, 803, "NAMAN V SHETTY", 9, True, teal)
     rule(792)
-    label(38, 752, "What can two letters change?", 30, True, ink, "Times")
+    label(38, 752, "What can one letter change?", 30, True, ink, "Times")
     label(
         40,
         730,
@@ -39,14 +39,14 @@ def build(path, results=Path("output")):
     )
     c.setFillColor("#e2f1eb")
     c.roundRect(39, 639, 517, 73, 7, fill=1, stroke=0)
-    label(53, 689, "30 DEC    /    STUDY    /    2 DOWN", 8, True, teal)
-    label(53, 661, "I _ _ _ E _", 17, True)
+    label(53, 689, "28 DEC    /    STUDY    /    3 DOWN", 8, True, teal)
+    label(53, 661, "_ _ _ S _ _ _", 17, True)
     for y, t in zip(
         [689, 673, 657],
         [
-            "No reader had a first guess for ISRAEL. Once 1 Across and",
-            "5 Across supplied I and E, each solved it. Without shared letters,",
-            "their scores fell from 6/5/5 to 5/4/4 on the same grid.",
+            "The current affairs reader had no guess for 3 Down until",
+            "5 Across supplied an S. That narrowed the field to HEGSETH.",
+            "Without shared letters the reader scored five instead of six.",
         ],
     ):
         label(206, y, t, 10.5)
@@ -63,11 +63,11 @@ def build(path, results=Path("output")):
 
     section(
         "What the creator learned",
-        f"I used {log[-1]['after']['observations']} attempts from five puzzles to fit two regularized logistic models. The first predicts a correct guess before crossings. Its strongest positive signal was whether the answer appeared in the reader's permitted news. The second estimates whether confirmed letters can rescue a miss, using the fraction revealed and the number of rival spellings eliminated. Just 3 of 39 opportunities turned into rescues. Regularization keeps this small sample from driving extreme predictions. Skipped clues get no label.",
+        f"I fit one regularized logistic model to {log[-1]['after']['observations']} attempts over five days. The only player feedback is the sequence of submitted guesses. I check each guess against the grid, reconstruct the miss streak and count which letters earlier correct guesses supplied. I also measure how many competing spellings those letters eliminate. Unplayed entries receive no label. The strongest positive weight was whether the fact appeared in news available to that reader.",
     )
     section(
         "How play changed the next puzzle",
-        "The first puzzle used two headline clues. The readers solved 4, 4 and 6 words. After learning from those attempts, the creator would replace six clues if offered the same choices again. It used four headline clues on day two, when all three readers solved six. An editor also tracks wrong guesses and blanks on accessible facts, so it can favor clearer wording without treating every unfamiliar fact as a writing problem.",
+        "The first puzzle used three headline clues. The readers solved 4, 5 and 5. Given the same choices after training on those guesses, the creator would replace five clues. On day two it chose five headline clues and the scores rose to 6, 5 and 7. Seven is too easy. By the last two training days all readers were in range. An editor tracks wrong guesses and avoidable blanks by style. It rejects acronym expansions and bare job titles and trims secondary clauses.",
     )
     section(
         "Why plan a whole game?",
@@ -94,11 +94,11 @@ def build(path, results=Path("output")):
     rule(y)
     for name, k in [
         ("Initial mix", "initial"),
-        ("Fixed five-headline rule", "fixed"),
+        ("Five headlines when feasible", "fixed"),
         ("Learned category counts", "bucket"),
-        ("Two models and editor", "learned"),
+        ("Learned model and editor", "learned"),
         ("Same puzzles, no shared letters", "no_letters"),
-        ("Same puzzles, no semantic ranking", "lexical"),
+        ("Without editorial feedback", "no_editor"),
     ]:
         r = report["policies"][k]
         y -= 14
@@ -121,11 +121,11 @@ def build(path, results=Path("output")):
     ]
     section(
         "What I would keep and what I would test next",
-        f"The final puzzles reached the target in {hits('learned')}/9 plays. The fixed rule reached it in {hits('fixed')}/9. Across the December study the gain was {100 * delta:.1f} percentage points per reader. The paired 95% bootstrap interval by date was {100 * low:+.1f} to {100 * high:+.1f} points, so the lead is uncertain. Removing MiniLM added one in-range play. I'd keep the simpler reader as a baseline and ask human solvers which clues they found fair.",
+        f"The final puzzles reached the target in {hits('learned')}/9 plays. The fixed rule reached it in {hits('fixed')}/9. Across the December study the gain was {100 * delta:.1f} percentage points per reader. The paired 95% bootstrap interval by date was {100 * low:+.1f} to {100 * high:+.1f} points, with only one extra in-range play over learned category counts. I dropped MiniLM after an earlier comparison favored lexical retrieval by one play. I would next ask human solvers which clues felt fair.",
     )
     section(
         "Limits",
-        "The reader searches an index of headlines and its own section's articles. It has perfect recall of indexed terms, no outside knowledge and one attempt per entry. The seeds reuse news days. All 12 dates were excluded from learning, but five had been used in earlier development. The small sample limits claims about readers and unseen topics.",
+        "The reader searches an index of headlines and its own section's articles. It has perfect recall of indexed terms, no outside knowledge and one attempt per entry. The seeds reuse news days. All 12 dates were excluded from fitting. I reviewed examples during development, so this is an exploratory benchmark. The small sample limits claims about readers and unseen topics.",
     )
     if y < 27:
         raise ValueError(f"Report needs more space ({y})")

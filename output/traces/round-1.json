@@ -1,80 +1,82 @@
 {
   "evidence": {
-    "1D": {
-      "style": "direct",
-      "rule": "role",
-      "span": "US President Donald Trump",
-      "category": "current_affairs",
-      "crosses": [
-        "2A",
-        "5A"
-      ]
-    },
-    "2A": {
-      "style": "indirect",
-      "rule": "initial",
-      "span": "Pakistan Super League (PSL)",
-      "category": "sports",
-      "crosses": [
-        "1D",
-        "2D"
-      ]
-    },
-    "2D": {
-      "style": "direct",
-      "rule": "role",
-      "span": "Bollywood actor Ranveer Singh",
+    "1A": {
+      "style": "compact",
+      "rule": "phrase",
+      "span": "The apartment is situated in Godrej Trilogy, Worli, as per the IGR property registration documents.",
       "category": "entertainment",
       "crosses": [
-        "2A",
-        "3A",
+        "1D"
+      ]
+    },
+    "1D": {
+      "style": "direct",
+      "rule": "phrase",
+      "span": "Florence Griffith Joyner’s life, grandmother’s message shaped Sha’Carri Richardson",
+      "category": "headline",
+      "crosses": [
+        "1A",
         "6A"
       ]
     },
-    "3A": {
-      "style": "indirect",
-      "rule": "initial",
-      "span": "Reserve Bank of India (RBI)",
-      "category": "current_affairs",
-      "crosses": [
-        "2D"
-      ]
-    },
-    "4D": {
+    "2D": {
       "style": "direct",
       "rule": "phrase",
       "span": "Amazon Prime Video has completed 10 years in India.",
       "category": "entertainment",
       "crosses": [
-        "6A",
-        "7A"
+        "3A",
+        "5A"
+      ]
+    },
+    "3A": {
+      "style": "direct",
+      "rule": "phrase",
+      "span": "The six-member MPC is headed by RBI Governor Sanjay Malhotra.",
+      "category": "current_affairs",
+      "crosses": [
+        "2D",
+        "3D"
+      ]
+    },
+    "3D": {
+      "style": "direct",
+      "rule": "phrase",
+      "span": "DC captain KL Rahul must not sacrifice batting strike rate in quest for stability",
+      "category": "headline",
+      "crosses": [
+        "3A",
+        "5A"
+      ]
+    },
+    "4D": {
+      "style": "direct",
+      "rule": "phrase",
+      "span": "Dario Amodei’s ‘60 Minutes’ interview",
+      "category": "headline",
+      "crosses": [
+        "5A",
+        "6A"
       ]
     },
     "5A": {
       "style": "direct",
-      "rule": "phrase",
-      "span": "Playing for SRH in IPL 2027 is the plan ‘at the moment’ for Pat Cummins",
-      "category": "headline",
-      "crosses": [
-        "1D"
-      ]
-    },
-    "6A": {
-      "style": "question",
-      "rule": "surname",
-      "span": "Karan Johar slams those questioning Bollywood’s silence on CJP protests",
-      "category": "headline",
-      "crosses": [
-        "2D",
-        "4D"
-      ]
-    },
-    "7A": {
-      "style": "question",
       "rule": "first",
       "span": "Musheer Khan made 79 off 55 balls and Angkrish Raghuvanshi 68 off 73.",
       "category": "sports",
       "crosses": [
+        "4D",
+        "3D",
+        "2D"
+      ]
+    },
+    "6A": {
+      "style": "direct",
+      "rule": "phrase",
+      "span": "New York dealmaker Todd Meister wanted to have lunch.",
+      "category": "current_affairs",
+      "crosses": [
+        "1D",
         "4D"
       ]
     }
@@ -82,49 +84,49 @@
   "attempts": {
     "sports_fan": [
       {
-        "word": "7A",
-        "guess": "MUSHEER",
-        "mask": ".......",
-        "confidence": 1.1412,
-        "unassisted": "MUSHEER",
-        "candidates": 15,
-        "prior_misses": 0,
-        "outcome": "hit"
-      },
-      {
-        "word": "6A",
-        "guess": "JOHAR",
-        "mask": ".....",
-        "confidence": 1.1325,
-        "unassisted": "JOHAR",
-        "candidates": 1,
+        "word": "1D",
+        "guess": "GRIFFITH",
+        "mask": "........",
+        "confidence": 1.015,
+        "unassisted": "GRIFFITH",
+        "candidates": 7,
         "prior_misses": 0,
         "outcome": "hit"
       },
       {
         "word": "5A",
-        "guess": "PAT",
-        "mask": "...",
-        "confidence": 1.1275,
-        "unassisted": "PAT",
-        "candidates": 5,
+        "guess": "MUSHEER",
+        "mask": ".......",
+        "confidence": 1.015,
+        "unassisted": "MUSHEER",
+        "candidates": 9,
         "prior_misses": 0,
         "outcome": "hit"
       },
       {
-        "word": "2A",
-        "guess": "SUPER",
-        "mask": ".....",
-        "confidence": 0.5949,
-        "unassisted": "SUPER",
-        "candidates": 2,
+        "word": "4D",
+        "guess": "AMODEI",
+        "mask": ".M....",
+        "confidence": 1.07,
+        "unassisted": "AMODEI",
+        "candidates": 1,
         "prior_misses": 0,
         "outcome": "hit"
       },
       {
-        "word": "1D",
+        "word": "3D",
+        "guess": "RAHUL",
+        "mask": "..H..",
+        "confidence": 0.925,
+        "unassisted": "RAHUL",
+        "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "1A",
         "guess": "",
-        "mask": ".R..P",
+        "mask": "G.....",
         "confidence": 0,
         "unassisted": "",
         "candidates": 0,
@@ -134,7 +136,7 @@
       {
         "word": "2D",
         "guess": "",
-        "mask": "S...H",
+        "mask": "...E.",
         "confidence": 0,
         "unassisted": "",
         "candidates": 0,
@@ -144,7 +146,7 @@
       {
         "word": "3A",
         "guess": "",
-        "mask": "....",
+        "mask": "R..",
         "confidence": 0,
         "unassisted": "",
         "candidates": 0,
@@ -154,49 +156,59 @@
     ],
     "entertainment_fan": [
       {
-        "word": "6A",
-        "guess": "JOHAR",
-        "mask": ".....",
-        "confidence": 1.1825,
-        "unassisted": "JOHAR",
-        "candidates": 20,
-        "prior_misses": 0,
-        "outcome": "hit"
-      },
-      {
-        "word": "4D",
-        "guess": "PRIME",
-        "mask": ".R...",
-        "confidence": 1.25,
-        "unassisted": "PRIME",
-        "candidates": 2,
-        "prior_misses": 0,
-        "outcome": "hit"
-      },
-      {
         "word": "2D",
-        "guess": "SINGH",
-        "mask": "....H",
-        "confidence": 1.205,
-        "unassisted": "SINGH",
-        "candidates": 3,
+        "guess": "VIDEO",
+        "mask": ".....",
+        "confidence": 1.07,
+        "unassisted": "VIDEO",
+        "candidates": 14,
         "prior_misses": 0,
         "outcome": "hit"
       },
       {
-        "word": "5A",
-        "guess": "PAT",
-        "mask": "...",
-        "confidence": 1.1025,
-        "unassisted": "PAT",
-        "candidates": 2,
+        "word": "1A",
+        "guess": "GODREJ",
+        "mask": "......",
+        "confidence": 0.99,
+        "unassisted": "GODREJ",
+        "candidates": 8,
         "prior_misses": 0,
         "outcome": "hit"
       },
       {
         "word": "1D",
+        "guess": "GRIFFITH",
+        "mask": "G.......",
+        "confidence": 1.07,
+        "unassisted": "GRIFFITH",
+        "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "4D",
+        "guess": "AMODEI",
+        "mask": "......",
+        "confidence": 0.99,
+        "unassisted": "AMODEI",
+        "candidates": 5,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "3D",
+        "guess": "RAHUL",
+        "mask": ".....",
+        "confidence": 0.82,
+        "unassisted": "RAHUL",
+        "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "3A",
         "guess": "",
-        "mask": "....P",
+        "mask": "R.I",
         "confidence": 0,
         "unassisted": "",
         "candidates": 0,
@@ -204,9 +216,9 @@
         "outcome": "blank"
       },
       {
-        "word": "2A",
+        "word": "5A",
         "guess": "",
-        "mask": "S....",
+        "mask": "M..H.E.",
         "confidence": 0,
         "unassisted": "",
         "candidates": 0,
@@ -214,91 +226,71 @@
         "outcome": "blank"
       },
       {
-        "word": "3A",
+        "word": "6A",
         "guess": "",
-        "mask": "..N.",
+        "mask": "T.D.",
         "confidence": 0,
         "unassisted": "",
         "candidates": 0,
         "prior_misses": 2,
         "outcome": "blank"
-      },
-      {
-        "word": "7A",
-        "guess": "",
-        "mask": "....E..",
-        "confidence": 0,
-        "unassisted": "",
-        "candidates": 0,
-        "prior_misses": 3,
-        "outcome": "blank"
       }
     ],
     "current_affairs_fan": [
       {
-        "word": "6A",
-        "guess": "JOHAR",
-        "mask": ".....",
-        "confidence": 1.1325,
-        "unassisted": "JOHAR",
-        "candidates": 1,
+        "word": "4D",
+        "guess": "AMODEI",
+        "mask": "......",
+        "confidence": 1.07,
+        "unassisted": "AMODEI",
+        "candidates": 12,
         "prior_misses": 0,
         "outcome": "hit"
       },
       {
-        "word": "5A",
-        "guess": "PAT",
-        "mask": "...",
-        "confidence": 1.1025,
-        "unassisted": "PAT",
-        "candidates": 1,
+        "word": "6A",
+        "guess": "TODD",
+        "mask": "..D.",
+        "confidence": 1.07,
+        "unassisted": "TODD",
+        "candidates": 3,
         "prior_misses": 0,
         "outcome": "hit"
       },
       {
         "word": "1D",
-        "guess": "TRUMP",
-        "mask": "....P",
-        "confidence": 1.1126,
-        "unassisted": "TRUMP",
+        "guess": "GRIFFITH",
+        "mask": "......T.",
+        "confidence": 1.07,
+        "unassisted": "GRIFFITH",
         "candidates": 1,
         "prior_misses": 0,
         "outcome": "hit"
       },
       {
         "word": "3A",
-        "guess": "BANK",
-        "mask": "....",
-        "confidence": 0.6039,
-        "unassisted": "BANK",
+        "guess": "RBI",
+        "mask": "...",
+        "confidence": 0.99,
+        "unassisted": "RBI",
         "candidates": 1,
         "prior_misses": 0,
         "outcome": "hit"
       },
       {
-        "word": "2D",
-        "guess": "SINGH",
-        "mask": "..N.H",
-        "confidence": 0.4,
-        "unassisted": "",
+        "word": "3D",
+        "guess": "RAHUL",
+        "mask": "R....",
+        "confidence": 0.9,
+        "unassisted": "RAHUL",
         "candidates": 1,
         "prior_misses": 0,
         "outcome": "hit"
       },
       {
-        "word": "2A",
-        "guess": "SUPER",
-        "mask": "S...R",
-        "confidence": 0.4,
-        "unassisted": "",
-        "candidates": 1,
-        "prior_misses": 0,
-        "outcome": "hit"
-      },
-      {
-        "word": "4D",
+        "word": "1A",
         "guess": "",
-        "mask": ".R...",
+        "mask": "G.....",
         "confidence": 0,
         "unassisted": "",
         "candidates": 0,
@@ -306,13 +298,23 @@
         "outcome": "blank"
       },
       {
-        "word": "7A",
+        "word": "2D",
         "guess": "",
-        "mask": ".......",
+        "mask": ".I...",
         "confidence": 0,
         "unassisted": "",
         "candidates": 1,
         "prior_misses": 1,
+        "outcome": "blank"
+      },
+      {
+        "word": "5A",
+        "guess": "",
+        "mask": "M..H...",
+        "confidence": 0,
+        "unassisted": "",
+        "candidates": 0,
+        "prior_misses": 2,
         "outcome": "blank"
       }
     ]

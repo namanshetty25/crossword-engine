@@ -9,34 +9,163 @@
     },
     "prediction": {
       "sports_fan": {
-        "target": 0.85961,
-        "mean": 5.28665,
-        "stop": 0.64039,
-        "lost": 0.04783
+        "target": 0.92863,
+        "mean": 5.23052,
+        "stop": 0.73793,
+        "lost": 0.02815
       },
       "entertainment_fan": {
-        "target": 0.88794,
-        "mean": 5.26685,
-        "stop": 0.0259,
-        "lost": 0.00123
+        "target": 0.94375,
+        "mean": 5.113,
+        "stop": 0.02678,
+        "lost": 0.00073
       },
       "current_affairs_fan": {
-        "target": 0.82113,
-        "mean": 5.98382,
-        "stop": 3e-05,
+        "target": 0.92526,
+        "mean": 6.00143,
+        "stop": 0.0,
+        "lost": 0.0
+      }
+    },
+    "rescues": 1,
+    "outcomes": {
+      "hit": 16,
+      "blank": 8
+    },
+    "no_editor": {
+      "sports_fan": 5,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 6
+    },
+    "no_graph": {
+      "sports_fan": 6,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 6
+    },
+    "features_only": {
+      "sports_fan": 6,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 6
+    },
+    "initial": {
+      "sports_fan": 4,
+      "entertainment_fan": 4,
+      "current_affairs_fan": 6
+    },
+    "fixed": {
+      "sports_fan": 6,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 6
+    },
+    "bucket": {
+      "sports_fan": 5,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 6
+    },
+    "random": {
+      "sports_fan": 8,
+      "entertainment_fan": 8,
+      "current_affairs_fan": 8
+    },
+    "no_letters": {
+      "sports_fan": 5,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 5
+    },
+    "mixes": {
+      "learned": [
+        4,
+        1,
+        1,
+        2
+      ],
+      "no_editor": [
+        4,
+        1,
+        1,
+        2
+      ],
+      "no_graph": [
+        5,
+        1,
+        1,
+        1
+      ],
+      "features_only": [
+        5,
+        1,
+        1,
+        1
+      ],
+      "initial": [
+        3,
+        1,
+        1,
+        3
+      ],
+      "fixed": [
+        5,
+        1,
+        1,
+        1
+      ],
+      "bucket": [
+        4,
+        1,
+        1,
+        2
+      ],
+      "random": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "no_letters": [
+        4,
+        1,
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "date": "2026-12-29",
+    "seed": 0,
+    "learned": {
+      "sports_fan": 6,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 5
+    },
+    "prediction": {
+      "sports_fan": {
+        "target": 0.89672,
+        "mean": 6.04472,
+        "stop": 0.01657,
+        "lost": 0.00042
+      },
+      "entertainment_fan": {
+        "target": 0.93932,
+        "mean": 5.21293,
+        "stop": 0.02004,
+        "lost": 0.00023
+      },
+      "current_affairs_fan": {
+        "target": 0.92706,
+        "mean": 5.26303,
+        "stop": 0.0,
         "lost": 0.0
       }
     },
     "rescues": 0,
     "outcomes": {
       "hit": 16,
-      "blank": 7,
-      "wrong": 1
+      "blank": 8
     },
     "no_editor": {
-      "sports_fan": 5,
+      "sports_fan": 6,
       "entertainment_fan": 5,
-      "current_affairs_fan": 6
+      "current_affairs_fan": 5
     },
     "no_graph": {
       "sports_fan": 6,
@@ -64,32 +193,27 @@
       "current_affairs_fan": 5
     },
     "random": {
-      "sports_fan": 5,
-      "entertainment_fan": 4,
-      "current_affairs_fan": 5
+      "sports_fan": 6,
+      "entertainment_fan": 7,
+      "current_affairs_fan": 7
     },
     "no_letters": {
-      "sports_fan": 5,
+      "sports_fan": 6,
       "entertainment_fan": 5,
-      "current_affairs_fan": 6
-    },
-    "lexical": {
-      "sports_fan": 5,
-      "entertainment_fan": 5,
-      "current_affairs_fan": 6
+      "current_affairs_fan": 5
     },
     "mixes": {
       "learned": [
         4,
+        2,
         1,
-        1,
-        2
+        1
       ],
       "no_editor": [
         4,
+        2,
         1,
-        1,
-        2
+        1
       ],
       "no_graph": [
         4,
@@ -122,27 +246,21 @@
         1
       ],
       "random": [
-        3,
-        2,
+        6,
+        0,
         1,
-        2
+        1
       ],
       "no_letters": [
         4,
+        2,
         1,
-        1,
-        2
-      ],
-      "lexical": [
-        4,
-        1,
-        1,
-        2
+        1
       ]
     }
   },
   {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "seed": 0,
     "learned": {
       "sports_fan": 5,
@@ -151,28 +269,29 @@
     },
     "prediction": {
       "sports_fan": {
-        "target": 0.86401,
-        "mean": 5.26765,
-        "stop": 0.67357,
-        "lost": 0.06021
+        "target": 0.92578,
+        "mean": 5.19308,
+        "stop": 0.76791,
+        "lost": 0.02989
       },
       "entertainment_fan": {
-        "target": 0.89093,
-        "mean": 5.31829,
-        "stop": 0.02871,
-        "lost": 0.00096
+        "target": 0.93959,
+        "mean": 5.19824,
+        "stop": 0.02166,
+        "lost": 0.00029
       },
       "current_affairs_fan": {
-        "target": 0.86658,
-        "mean": 5.98421,
-        "stop": 1e-05,
+        "target": 0.85245,
+        "mean": 6.08857,
+        "stop": 0.0,
         "lost": 0.0
       }
     },
     "rescues": 0,
     "outcomes": {
       "hit": 16,
-      "blank": 8
+      "blank": 7,
+      "wrong": 1
     },
     "no_editor": {
       "sports_fan": 5,
@@ -180,19 +299,19 @@
       "current_affairs_fan": 6
     },
     "no_graph": {
-      "sports_fan": 6,
-      "entertainment_fan": 6,
+      "sports_fan": 4,
+      "entertainment_fan": 4,
       "current_affairs_fan": 6
     },
     "features_only": {
-      "sports_fan": 6,
-      "entertainment_fan": 6,
+      "sports_fan": 4,
+      "entertainment_fan": 4,
       "current_affairs_fan": 6
     },
     "initial": {
-      "sports_fan": 4,
-      "entertainment_fan": 4,
-      "current_affairs_fan": 4
+      "sports_fan": 3,
+      "entertainment_fan": 3,
+      "current_affairs_fan": 5
     },
     "fixed": {
       "sports_fan": 6,
@@ -205,16 +324,11 @@
       "current_affairs_fan": 5
     },
     "random": {
-      "sports_fan": 7,
+      "sports_fan": 8,
       "entertainment_fan": 8,
-      "current_affairs_fan": 7
+      "current_affairs_fan": 8
     },
     "no_letters": {
-      "sports_fan": 5,
-      "entertainment_fan": 5,
-      "current_affairs_fan": 6
-    },
-    "lexical": {
       "sports_fan": 5,
       "entertainment_fan": 5,
       "current_affairs_fan": 6
@@ -233,16 +347,16 @@
         2
       ],
       "no_graph": [
-        5,
+        3,
         1,
-        1,
-        1
+        2,
+        2
       ],
       "features_only": [
-        5,
+        3,
         1,
-        1,
-        1
+        2,
+        2
       ],
       "initial": [
         2,
@@ -273,154 +387,6 @@
         1,
         1,
         2
-      ],
-      "lexical": [
-        4,
-        1,
-        1,
-        2
-      ]
-    }
-  },
-  {
-    "date": "2026-12-30",
-    "seed": 0,
-    "learned": {
-      "sports_fan": 6,
-      "entertainment_fan": 5,
-      "current_affairs_fan": 5
-    },
-    "prediction": {
-      "sports_fan": {
-        "target": 0.81833,
-        "mean": 5.91135,
-        "stop": 0.10465,
-        "lost": 0.00996
-      },
-      "entertainment_fan": {
-        "target": 0.87191,
-        "mean": 5.06028,
-        "stop": 0.05986,
-        "lost": 0.0026
-      },
-      "current_affairs_fan": {
-        "target": 0.8419,
-        "mean": 5.10879,
-        "stop": 0.00032,
-        "lost": 0.0
-      }
-    },
-    "rescues": 3,
-    "outcomes": {
-      "hit": 16,
-      "blank": 6,
-      "wrong": 2
-    },
-    "no_editor": {
-      "sports_fan": 6,
-      "entertainment_fan": 5,
-      "current_affairs_fan": 5
-    },
-    "no_graph": {
-      "sports_fan": 6,
-      "entertainment_fan": 5,
-      "current_affairs_fan": 5
-    },
-    "features_only": {
-      "sports_fan": 6,
-      "entertainment_fan": 5,
-      "current_affairs_fan": 5
-    },
-    "initial": {
-      "sports_fan": 5,
-      "entertainment_fan": 4,
-      "current_affairs_fan": 5
-    },
-    "fixed": {
-      "sports_fan": 6,
-      "entertainment_fan": 6,
-      "current_affairs_fan": 6
-    },
-    "bucket": {
-      "sports_fan": 6,
-      "entertainment_fan": 5,
-      "current_affairs_fan": 5
-    },
-    "random": {
-      "sports_fan": 4,
-      "entertainment_fan": 3,
-      "current_affairs_fan": 3
-    },
-    "no_letters": {
-      "sports_fan": 5,
-      "entertainment_fan": 4,
-      "current_affairs_fan": 4
-    },
-    "lexical": {
-      "sports_fan": 6,
-      "entertainment_fan": 5,
-      "current_affairs_fan": 5
-    },
-    "mixes": {
-      "learned": [
-        4,
-        2,
-        1,
-        1
-      ],
-      "no_editor": [
-        4,
-        2,
-        1,
-        1
-      ],
-      "no_graph": [
-        4,
-        2,
-        1,
-        1
-      ],
-      "features_only": [
-        4,
-        2,
-        1,
-        1
-      ],
-      "initial": [
-        2,
-        2,
-        2,
-        2
-      ],
-      "fixed": [
-        5,
-        1,
-        1,
-        1
-      ],
-      "bucket": [
-        4,
-        2,
-        1,
-        1
-      ],
-      "random": [
-        1,
-        3,
-        2,
-        2
-      ],
-      "no_letters": [
-        4,
-        2,
-        1,
-        1
-      ],
-      "lexical": [
-        4,
-        2,
-        1,
-        1
       ]
     }
   }

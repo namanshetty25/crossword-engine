@@ -2,28 +2,42 @@
   "puzzle_id": "final-2",
   "news_date": "2026-12-29",
   "grid": [
-    "##M#Y####",
-    "#RATAN###",
-    "##C#S#B##",
-    "A#RAHMAN#",
-    "S#O###N##",
-    "HANS##K##",
-    "I###BOARD",
-    "S########",
-    "H########"
+    "##TATA###",
+    "##O##S###",
+    "##W##H#B#",
+    "MUNICIPAL",
+    "#T###S#R#",
+    "#E#R#H#O#",
+    "#K#U###D#",
+    "#A#K###A#",
+    "#RAHMAN##"
   ],
   "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "TATA",
+      "clue": "___ Steel Chess India earns place in FIDE Circuit 2026–27",
+      "topic": "sports",
+      "source": {
+        "title": "Tata Steel Chess India earns place in FIDE Circuit 2026–27",
+        "url": "https://indianexpress.com/article/sports/chess/tata-steel-chess-india-fide-circuit-2026-27-viswanathan-anand-11026086/",
+        "published_date": "2026-12-29"
+      }
+    },
     {
       "id": "1D",
       "direction": "down",
       "row": 1,
       "col": 3,
-      "answer": "MACRON",
-      "clue": "French President Emmanuel ___",
-      "topic": "current_affairs",
+      "answer": "TOWN",
+      "clue": "The third and final test in Cape ___ starts on Sunday",
+      "topic": "sports",
       "source": {
-        "title": "Who is backing Trump’s Cuba strikes, and who is calling out US?",
-        "url": "https://indianexpress.com/article/world/us-strikes-cuba-world-reaction-countries-back-trump-oppose-attack-11025706/",
+        "title": "Updated WTC Points Table after South Africa beat England in 2nd Test: What it means for India",
+        "url": "https://indianexpress.com/article/sports/cricket/updated-wtc-points-table-england-south-africa-india-scenario-11025912/",
         "published_date": "2026-12-29"
       }
     },
@@ -31,49 +45,7 @@
       "id": "2D",
       "direction": "down",
       "row": 1,
-      "col": 5,
-      "answer": "YASH",
-      "clue": "How ___ Rathod cracked white-ball code",
-      "topic": "sports",
-      "source": {
-        "title": "Staying stable, tweak in stance: How Yash Rathod cracked white-ball code",
-        "url": "https://indianexpress.com/article/sports/cricket/yash-rathod-cracks-white-ball-code-stable-tweak-stance-vidarbha-11026027/",
-        "published_date": "2026-12-29"
-      }
-    },
-    {
-      "id": "3A",
-      "direction": "across",
-      "row": 2,
-      "col": 2,
-      "answer": "RATAN",
-      "clue": "Sir ___ Tata Trust",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Tata Trusts row: Charity Commissioner relaxes curbs on SRTT, allows meeting to appoint 3 new trustees",
-        "url": "https://indianexpress.com/article/business/tata-trusts-governance-dispute-noel-tata-11026005/",
-        "published_date": "2026-12-29"
-      }
-    },
-    {
-      "id": "4D",
-      "direction": "down",
-      "row": 3,
-      "col": 7,
-      "answer": "BANKA",
-      "clue": "WADA president Witold ___",
-      "topic": "sports",
-      "source": {
-        "title": "Parliament passes anti-doping Bill; provides for up to 10 yrs jail term",
-        "url": "https://indianexpress.com/article/sports/lok-sabha-anti-doping-amendment-bill-criminalise-supply-prohibited-substances-11025442/",
-        "published_date": "2026-12-29"
-      }
-    },
-    {
-      "id": "5D",
-      "direction": "down",
-      "row": 4,
-      "col": 1,
+      "col": 6,
       "answer": "ASHISH",
       "clue": "Indian Idol Legends Return winners Sayli Kamble Patil and ___ Kulkarni",
       "topic": "entertainment",
@@ -84,44 +56,72 @@
       }
     },
     {
-      "id": "6A",
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 8,
+      "answer": "BARODA",
+      "clue": "Against ___, Rathod got the chance to express himself",
+      "topic": "sports",
+      "source": {
+        "title": "Staying stable, tweak in stance: How Yash Rathod cracked white-ball code",
+        "url": "https://indianexpress.com/article/sports/cricket/yash-rathod-cracks-white-ball-code-stable-tweak-stance-vidarbha-11026027/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4A",
       "direction": "across",
       "row": 4,
-      "col": 3,
-      "answer": "RAHMAN",
-      "clue": "Surname of Tarique, who slams Sheikh Hasina return bid",
+      "col": 1,
+      "answer": "MUNICIPAL",
+      "clue": "In the four ___ Corporations, the two parties won two mayoral posts each",
       "topic": "current_affairs",
       "source": {
-        "title": "Tarique Rahman slams Sheikh Hasina return bid; India flags ‘gun-wielding miscreants’ at Bangladesh border",
-        "url": "https://indianexpress.com/article/world/bangladesh-pm-tarique-rahman-india-sheikh-hasina-border-bid-dinesh-trivedi-summoned-11026014/",
+        "title": "In Chhattisgarh civic polls, a mixed bag: BJP sweeps Bastar, Congress holds out in towns",
+        "url": "https://indianexpress.com/article/political-pulse/chhattisgarh-civic-poll-results-2026-bjp-congress-bastar-nagar-panchayat-11025799/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 2,
+      "answer": "UTEKAR",
+      "clue": "Eetha was helmed by Laxman ___",
+      "topic": "entertainment",
+      "source": {
+        "title": "Padmini Kolhapure, Nora Fathehi praise Shraddha Kapoor’s Eetha: ‘You have outdone yourself’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/padmini-kolhapure-and-nora-fathehi-praise-shraddha-kapoor-film-eetha-11025731/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 4,
+      "answer": "RUKH",
+      "clue": "Complaint filed against Shah ___ Khan",
+      "topic": "entertainment",
+      "source": {
+        "title": "Complaint filed against Shah Rukh Khan, producers over portrayal of burqa-clad woman in King",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/complaint-filed-against-shah-rukh-khan-over-portrayal-of-burqa-clad-woman-in-king-11025948/",
         "published_date": "2026-12-29"
       }
     },
     {
       "id": "7A",
       "direction": "across",
-      "row": 6,
-      "col": 1,
-      "answer": "HANS",
-      "clue": "First name of Niemann, who accuses Magnus Carlsen of ‘swearing quite loudly’ in blitz draw",
-      "topic": "sports",
+      "row": 9,
+      "col": 2,
+      "answer": "RAHMAN",
+      "clue": "Who slams Sheikh Hasina return bid? (surname)",
+      "topic": "current_affairs",
       "source": {
-        "title": "Hans Niemann accuses Magnus Carlsen of ‘swearing quite loudly’ in blitz draw",
-        "url": "https://indianexpress.com/article/sports/chess/hans-niemann-accuses-magnus-carlsen-of-swearing-quite-loudly-in-blitz-draw-11026105/",
-        "published_date": "2026-12-29"
-      }
-    },
-    {
-      "id": "8A",
-      "direction": "across",
-      "row": 7,
-      "col": 5,
-      "answer": "BOARD",
-      "clue": "Central ___ of Film Certification",
-      "topic": "entertainment",
-      "source": {
-        "title": "SRK, Suhana, Baadshah throwback: What’s in King’s new promo released after Durga Puja scene row",
-        "url": "https://indianexpress.com/article/entertainment/bollywood/king-shah-rukh-khan-drops-new-promo-featuring-suhana-after-durga-puja-scene-row-11025878/",
+        "title": "Tarique Rahman slams Sheikh Hasina return bid; India flags ‘gun-wielding miscreants’ at Bangladesh border",
+        "url": "https://indianexpress.com/article/world/bangladesh-pm-tarique-rahman-india-sheikh-hasina-border-bid-dinesh-trivedi-summoned-11026014/",
         "published_date": "2026-12-29"
       }
     }
@@ -131,74 +131,74 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "7A",
-          "guess": "HANS"
-        },
-        {
-          "word": "5D",
-          "guess": "ASHISH"
-        },
-        {
-          "word": "2D",
-          "guess": "YASH"
-        },
-        {
-          "word": "6A",
-          "guess": "RAHMAN"
-        },
-        {
-          "word": "4D",
-          "guess": "BANKA"
+          "word": "1A",
+          "guess": "TATA"
         },
         {
           "word": "1D",
+          "guess": "TOWN"
+        },
+        {
+          "word": "2D",
+          "guess": "ASHISH"
+        },
+        {
+          "word": "3D",
+          "guess": "BARODA"
+        },
+        {
+          "word": "6D",
+          "guess": "RUKH"
+        },
+        {
+          "word": "7A",
+          "guess": "RAHMAN"
+        },
+        {
+          "word": "4A",
           "guess": ""
         },
         {
-          "word": "3A",
-          "guess": ""
-        },
-        {
-          "word": "8A",
+          "word": "5D",
           "guess": ""
         }
       ],
-      "gave_up": true,
-      "words_solved": 5
+      "gave_up": false,
+      "words_solved": 6
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
           "word": "5D",
-          "guess": "ASHISH"
+          "guess": "UTEKAR"
         },
         {
-          "word": "7A",
-          "guess": "HANS"
+          "word": "6D",
+          "guess": "RUKH"
         },
         {
           "word": "2D",
-          "guess": "YASH"
+          "guess": "ASHISH"
         },
         {
-          "word": "6A",
+          "word": "1A",
+          "guess": "TATA"
+        },
+        {
+          "word": "7A",
           "guess": "RAHMAN"
-        },
-        {
-          "word": "8A",
-          "guess": "BOARD"
         },
         {
           "word": "1D",
           "guess": ""
         },
         {
-          "word": "3A",
+          "word": "3D",
           "guess": ""
         },
         {
-          "word": "4D",
+          "word": "4A",
           "guess": ""
         }
       ],
@@ -209,40 +209,40 @@
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "7A",
-          "guess": "HANS"
-        },
-        {
-          "word": "5D",
-          "guess": "ASHISH"
-        },
-        {
-          "word": "1D",
-          "guess": "MACRON"
-        },
-        {
-          "word": "6A",
-          "guess": "RAHMAN"
+          "word": "1A",
+          "guess": "TATA"
         },
         {
           "word": "2D",
-          "guess": "YASH"
+          "guess": "ASHISH"
         },
         {
-          "word": "3A",
-          "guess": "RATAN"
+          "word": "4A",
+          "guess": "MUNICIPAL"
         },
         {
-          "word": "4D",
+          "word": "6D",
+          "guess": "RUKH"
+        },
+        {
+          "word": "7A",
+          "guess": "RAHMAN"
+        },
+        {
+          "word": "1D",
           "guess": ""
         },
         {
-          "word": "8A",
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
           "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 6
+      "words_solved": 5
     }
   ]
 }

@@ -2,24 +2,38 @@
   "puzzle_id": "round-5",
   "news_date": "2026-12-18",
   "grid": [
-    "N#B#F####",
-    "ACADEMY#A",
-    "N#H#R###K",
-    "O#U#N###K",
-    "##T#A#SRI",
-    "#HUANG##N",
-    "##L#D###E",
-    "PIETERSEN",
-    "####Z###I"
+    "##JACK###",
+    "####O#B##",
+    "##THAKUR#",
+    "S###L#M##",
+    "H###I#R##",
+    "A#NETPAC#",
+    "R###I#H##",
+    "MARCO####",
+    "A###NAHID"
   ],
   "words": [
     {
-      "id": "1D",
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "JACK",
+      "clue": "Dwayne Johnson, Kevin Hart and ___ Black return for epic conclusion",
+      "topic": "entertainment",
+      "source": {
+        "title": "Jumanji Open World trailer: Dwayne Johnson, Kevin Hart and Jack Black return for epic conclusion",
+        "url": "https://indianexpress.com/article/entertainment/hollywood/jumanji-open-world-trailer-dwayne-johnson-kevin-hart-jack-black-karen-gillan-11011594/",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "2D",
       "direction": "down",
       "row": 1,
-      "col": 1,
-      "answer": "NANO",
-      "clue": "Mistral unveils 2 new AI models, Mistral 5 ___ and Flash, developed with Nvidia",
+      "col": 5,
+      "answer": "COALITION",
+      "clue": "The NemoChonks are jointly pretrained with @NVIDIAAI as part of the Nemotron ___",
       "topic": "current_affairs",
       "source": {
         "title": "Mistral unveils 2 new AI models, Mistral 5 Nano and Flash, developed with Nvidia",
@@ -28,68 +42,12 @@
       }
     },
     {
-      "id": "2D",
-      "direction": "down",
-      "row": 1,
-      "col": 3,
-      "answer": "BAHUTULE",
-      "clue": "Bowling coach Sairaj ___",
-      "topic": "sports",
-      "source": {
-        "title": "Mohammed Siraj is definitely in thick of things: Bowling coach Sairaj Bahutule",
-        "url": "https://indianexpress.com/article/sports/cricket/sairaj-bahutule-mohammed-siraj-odi-world-cup-chances-india-11011683/",
-        "published_date": "2026-12-18"
-      }
-    },
-    {
       "id": "3D",
       "direction": "down",
-      "row": 1,
-      "col": 5,
-      "answer": "FERNANDEZ",
-      "clue": "Surname of Jacqueline, who got gifts worth Rs 7 cr in 6 months from Sukesh Chandrashekhar",
-      "topic": "entertainment",
-      "source": {
-        "title": "Jacqueline Fernandez got gifts worth Rs 7 cr in 6 months from Sukesh Chandrashekhar",
-        "url": "https://indianexpress.com/article/entertainment/bollywood/jacqueline-fernandez-sukesh-chandrashekhar-netflix-love-scam-aur-dhokha-rs-7-crore-gifts-in-6-months-11011458/",
-        "published_date": "2026-12-18"
-      }
-    },
-    {
-      "id": "4A",
-      "direction": "across",
       "row": 2,
-      "col": 1,
-      "answer": "ACADEMY",
-      "clue": "The A in KSCA",
-      "topic": "entertainment",
-      "source": {
-        "title": "IFFK 2026: Keralam CM promises permanent venue for fest; Gugu’s World, Chevittorma and Selvi win big",
-        "url": "https://indianexpress.com/article/entertainment/malayalam/iffk-2026-cm-promises-permanent-venue-for-fest-gugus-world-chevittorma-and-selvi-win-big-11011879/",
-        "published_date": "2026-12-18"
-      }
-    },
-    {
-      "id": "5D",
-      "direction": "down",
-      "row": 2,
-      "col": 9,
-      "answer": "AKKINENI",
-      "clue": "Telugu star Nagarjuna ___",
-      "topic": "entertainment",
-      "source": {
-        "title": "Nagarjuna was ‘deeply hurt’ after son Naga Chaitanya’s divorce from Samantha: ‘She was like a daughter’",
-        "url": "https://indianexpress.com/article/entertainment/telugu/nagarjuna-was-deeply-hurt-after-son-naga-chaitanya-divorce-from-samantha-ruth-prabu-11011898/",
-        "published_date": "2026-12-18"
-      }
-    },
-    {
-      "id": "6A",
-      "direction": "across",
-      "row": 5,
       "col": 7,
-      "answer": "SRI",
-      "clue": "India vs ___ Lanka, Live on Star Sports Network and JioHotstar, 2 pm",
+      "answer": "BUMRAH",
+      "clue": "Who cannot keep rescuing India’s bowling attack?",
       "topic": "sports",
       "source": {
         "title": "India’s spin web unravels as Jadeja, Kuldeep struggle to find their bite",
@@ -98,30 +56,72 @@
       }
     },
     {
-      "id": "7A",
+      "id": "4A",
       "direction": "across",
-      "row": 6,
-      "col": 2,
-      "answer": "HUANG",
-      "clue": "Nvidia CEO Jensen ___",
+      "row": 3,
+      "col": 3,
+      "answer": "THAKUR",
+      "clue": "Netam and ___ talk about being arrested along with more than 60 others",
       "topic": "current_affairs",
       "source": {
-        "title": "100 Nvidia chips stolen from Taiwan’s Foxconn, smuggled to China, Hong Kong",
-        "url": "https://indianexpress.com/article/world/foxconn-fires-staff-100-nvidia-chips-stolen-taiwan-smuggle-china-hong-kong-jensen-huang-11011752/",
+        "title": "What is Sarva Adivasi Samaj, body at forefront of Chhattisgarh Assembly protest",
+        "url": "https://indianexpress.com/article/political-pulse/sarva-adivasi-samaj-chhattisgarh-assembly-protest-32-percent-st-quota-11011737/",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "SHARMA",
+      "clue": "Naveen Kasturia and Shubhanjali ___ blessed with a baby girl",
+      "topic": "entertainment",
+      "source": {
+        "title": "Naveen Kasturia and Shubhanjali Sharma blessed with a baby girl; shares first photo",
+        "url": "https://indianexpress.com/article/entertainment/web-series/naveen-kasturia-shubhanjali-sharma-blessed-with-a-baby-girl-11011696/",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 3,
+      "answer": "NETPAC",
+      "clue": "Shruthi Sharanyam's Ottanjaavalmaram earned the ___ Special Jury Mention",
+      "topic": "entertainment",
+      "source": {
+        "title": "IFFK 2026: Keralam CM promises permanent venue for fest; Gugu’s World, Chevittorma and Selvi win big",
+        "url": "https://indianexpress.com/article/entertainment/malayalam/iffk-2026-cm-promises-permanent-venue-for-fest-gugus-world-chevittorma-and-selvi-win-big-11011879/",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "MARCO",
+      "clue": "Cricket South Africa rubbishes claims of blocking ___ Jansen’s PSL move",
+      "topic": "sports",
+      "source": {
+        "title": "‘Unfounded and factually incorrect’: Cricket South Africa rubbishes claims of blocking Marco Jansen’s PSL move",
+        "url": "https://indianexpress.com/article/sports/cricket/cricket-south-africa-claims-blocking-marco-jansens-psl-move-11011591/",
         "published_date": "2026-12-18"
       }
     },
     {
       "id": "8A",
       "direction": "across",
-      "row": 8,
-      "col": 1,
-      "answer": "PIETERSEN",
-      "clue": "Who says off-field issues affecting Jansen?",
+      "row": 9,
+      "col": 5,
+      "answer": "NAHID",
+      "clue": "IPL welcomed Bangladesh’s fastest bowler ___ Rana",
       "topic": "sports",
       "source": {
-        "title": "‘Looks really down in dumps’: Pietersen says off-field issues affecting Jansen",
-        "url": "https://indianexpress.com/article/sports/cricket/marco-jansen-kevin-pietersen-down-in-dumps-ipl-psl-controversy-11011888/",
+        "title": "How IPL welcomed Bangladesh’s fastest bowler Nahid Rana — 150 kmph — for Rs 15 crore",
+        "url": "https://indianexpress.com/article/sports/cricket/nahid-rana-ipl-auction-rajasthan-royals-15-cr-bangladesh-pacer-11011853/",
         "published_date": "2026-12-18"
       }
     }
@@ -131,35 +131,35 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "6A",
-          "guess": "SRI"
+          "word": "7A",
+          "guess": "MARCO"
         },
         {
-          "word": "2D",
-          "guess": "BAHUTULE"
-        },
-        {
-          "word": "3D",
-          "guess": "FERNANDEZ"
+          "word": "5D",
+          "guess": "SHARMA"
         },
         {
           "word": "8A",
-          "guess": "PIETERSEN"
+          "guess": "NAHID"
         },
         {
-          "word": "1D",
-          "guess": "NANO"
+          "word": "1A",
+          "guess": "JACK"
+        },
+        {
+          "word": "3D",
+          "guess": "BUMRAH"
+        },
+        {
+          "word": "2D",
+          "guess": ""
         },
         {
           "word": "4A",
           "guess": ""
         },
         {
-          "word": "5D",
-          "guess": ""
-        },
-        {
-          "word": "7A",
+          "word": "6A",
           "guess": ""
         }
       ],
@@ -170,32 +170,71 @@
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "3D",
-          "guess": "FERNANDEZ"
-        },
-        {
           "word": "5D",
-          "guess": "AKKINENI"
-        },
-        {
-          "word": "2D",
-          "guess": "BAHUTULE"
-        },
-        {
-          "word": "8A",
-          "guess": "PIETERSEN"
-        },
-        {
-          "word": "1D",
-          "guess": "NANO"
-        },
-        {
-          "word": "4A",
-          "guess": "ACADEMY"
+          "guess": "SHARMA"
         },
         {
           "word": "7A",
-          "guess": "SUNNY"
+          "guess": "MARCO"
+        },
+        {
+          "word": "6A",
+          "guess": "NETPAC"
+        },
+        {
+          "word": "1A",
+          "guess": "JACK"
+        },
+        {
+          "word": "8A",
+          "guess": "NAHID"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "COALITION"
+        },
+        {
+          "word": "1A",
+          "guess": "JACK"
+        },
+        {
+          "word": "7A",
+          "guess": "MARCO"
+        },
+        {
+          "word": "5D",
+          "guess": "SHARMA"
+        },
+        {
+          "word": "8A",
+          "guess": "NAHID"
+        },
+        {
+          "word": "4A",
+          "guess": "THAKUR"
+        },
+        {
+          "word": "3D",
+          "guess": ""
         },
         {
           "word": "6A",
@@ -204,45 +243,6 @@
       ],
       "gave_up": false,
       "words_solved": 6
-    },
-    {
-      "persona": "current_affairs_fan",
-      "attempts": [
-        {
-          "word": "3D",
-          "guess": "FERNANDEZ"
-        },
-        {
-          "word": "2D",
-          "guess": "BAHUTULE"
-        },
-        {
-          "word": "7A",
-          "guess": "HUANG"
-        },
-        {
-          "word": "8A",
-          "guess": "PIETERSEN"
-        },
-        {
-          "word": "1D",
-          "guess": "NANO"
-        },
-        {
-          "word": "4A",
-          "guess": ""
-        },
-        {
-          "word": "5D",
-          "guess": ""
-        },
-        {
-          "word": "6A",
-          "guess": ""
-        }
-      ],
-      "gave_up": false,
-      "words_solved": 5
     }
   ]
 }

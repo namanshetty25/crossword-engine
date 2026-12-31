@@ -1,224 +1,140 @@
 {
   "evidence": {
-    "1D": {
-      "style": "direct",
+    "1A": {
+      "style": "compact",
       "rule": "phrase",
-      "span": "Frieda Pinto, Siddharth star in a pretty but passionless show",
+      "span": "Telugu actor Poojitha Jonnalagadda dies at 50, son Charitharyan pens note",
       "category": "headline",
       "crosses": [
-        "2A",
-        "6A"
+        "2D",
+        "3D"
       ]
     },
-    "2A": {
-      "style": "indirect",
-      "rule": "initial",
-      "span": "Lucknow Super Giants (LSG)",
-      "category": "sports",
+    "2D": {
+      "style": "compact",
+      "rule": "phrase",
+      "span": "Why Liam Livingstone retired from IPL ahead of 2027 auction to sign with Karachi Kings",
+      "category": "headline",
       "crosses": [
-        "1D",
-        "3D"
+        "1A",
+        "4A"
       ]
     },
     "3D": {
       "style": "direct",
       "rule": "phrase",
-      "span": "Epstein records bill becomes law as US Congress swiftly overrides Trump’s veto",
-      "category": "headline",
+      "span": "The previous best was fifth, at the 2024 edition in Hong Kong.",
+      "category": "sports",
       "crosses": [
-        "2A",
-        "5A",
-        "8A"
+        "1A"
+      ]
+    },
+    "4A": {
+      "style": "compact",
+      "rule": "phrase",
+      "span": "The Tamil and Telugu versions contributed Rs 7.22 crore and Rs 4.90 crore, respectively.",
+      "category": "entertainment",
+      "crosses": [
+        "2D",
+        "4D"
       ]
     },
     "4D": {
       "style": "direct",
-      "rule": "role",
-      "span": "Dharma Productions CEO Apoorva Mehta",
-      "category": "entertainment",
+      "rule": "phrase",
+      "span": "Mohanlal’s eccentric cop lands in trouble in Tharun Moorthy’s film",
+      "category": "headline",
       "crosses": [
-        "5A",
-        "8A"
+        "4A",
+        "5A"
       ]
     },
     "5A": {
-      "style": "indirect",
-      "rule": "initial",
-      "span": "Pakistan Super League (PSL)",
-      "category": "sports",
-      "crosses": [
-        "3D",
-        "4D"
-      ]
-    },
-    "6A": {
-      "style": "direct",
+      "style": "compact",
       "rule": "phrase",
-      "span": "Avengers Doomsday co-director Joe Russo responds to negative reviews",
-      "category": "headline",
+      "span": "Ranbir Kapoor's Ramayana recorded Rs 42.96 crore, while Rajinikanth's Jailer 2 registered Rs 37.60 crore.",
+      "category": "entertainment",
       "crosses": [
-        "1D"
+        "4D",
+        "6D"
       ]
     },
-    "7D": {
+    "6D": {
       "style": "direct",
       "rule": "phrase",
       "span": "PV Sindhu’s coach Irwansyah departs India",
       "category": "headline",
       "crosses": [
-        "8A"
+        "5A",
+        "7A"
       ]
     },
-    "8A": {
-      "style": "direct",
-      "rule": "role",
-      "span": "Russian President Vladimir Putin",
+    "7A": {
+      "style": "compact",
+      "rule": "phrase",
+      "span": "Senate OVERRIDES President Trump's veto to release Epstein Files, 98-1.",
       "category": "current_affairs",
       "crosses": [
-        "3D",
-        "4D",
-        "7D"
+        "6D"
       ]
     }
   },
   "attempts": {
     "sports_fan": [
       {
-        "word": "6A",
-        "guess": "JOE",
-        "mask": "...",
-        "confidence": 1.1053,
-        "unassisted": "JOE",
-        "candidates": 5,
-        "prior_misses": 0,
-        "outcome": "hit"
-      },
-      {
-        "word": "1D",
-        "guess": "PINTO",
-        "mask": "....O",
-        "confidence": 1.1474,
-        "unassisted": "PINTO",
-        "candidates": 1,
-        "prior_misses": 0,
-        "outcome": "hit"
-      },
-      {
         "word": "3D",
-        "guess": "TRUMP",
-        "mask": ".....",
-        "confidence": 0.9624,
-        "unassisted": "TRUMP",
-        "candidates": 1,
+        "guess": "HONG",
+        "mask": "....",
+        "confidence": 1.015,
+        "unassisted": "HONG",
+        "candidates": 4,
         "prior_misses": 0,
         "outcome": "hit"
       },
       {
-        "word": "7D",
-        "guess": "INDIA",
-        "mask": ".....",
-        "confidence": 0.9217,
-        "unassisted": "INDIA",
-        "candidates": 28,
-        "prior_misses": 0,
-        "outcome": "hit"
-      },
-      {
-        "word": "2A",
-        "guess": "GIANTS",
-        "mask": ".I..T.",
-        "confidence": 0.7642,
-        "unassisted": "GIANTS",
-        "candidates": 1,
-        "prior_misses": 0,
-        "outcome": "hit"
-      },
-      {
-        "word": "5A",
-        "guess": "SUPER",
-        "mask": ".U...",
-        "confidence": 0.7328,
-        "unassisted": "SUPER",
-        "candidates": 1,
-        "prior_misses": 0,
-        "outcome": "hit"
-      },
-      {
-        "word": "8A",
-        "guess": "PAVAN",
-        "mask": "P...N",
-        "confidence": 0.4,
-        "unassisted": "",
-        "candidates": 1,
-        "prior_misses": 0,
-        "outcome": "wrong"
-      },
-      {
-        "word": "4D",
-        "guess": "",
-        "mask": ".E...",
-        "confidence": 0,
-        "unassisted": "",
-        "candidates": 0,
-        "prior_misses": 1,
-        "outcome": "blank"
-      }
-    ],
-    "entertainment_fan": [
-      {
-        "word": "6A",
-        "guess": "JOE",
-        "mask": "...",
-        "confidence": 1.1963,
-        "unassisted": "JOE",
-        "candidates": 18,
-        "prior_misses": 0,
-        "outcome": "hit"
-      },
-      {
-        "word": "1D",
-        "guess": "PINTO",
-        "mask": "....O",
-        "confidence": 1.1988,
-        "unassisted": "PINTO",
-        "candidates": 1,
-        "prior_misses": 0,
-        "outcome": "hit"
-      },
-      {
-        "word": "3D",
-        "guess": "TRUMP",
-        "mask": ".....",
-        "confidence": 0.9638,
-        "unassisted": "TRUMP",
-        "candidates": 1,
-        "prior_misses": 0,
-        "outcome": "hit"
-      },
-      {
-        "word": "7D",
-        "guess": "INDIA",
-        "mask": ".....",
-        "confidence": 0.9375,
-        "unassisted": "INDIA",
+        "word": "1A",
+        "guess": "POOJITHA",
+        "mask": "......H.",
+        "confidence": 1.07,
+        "unassisted": "POOJITHA",
         "candidates": 1,
         "prior_misses": 0,
         "outcome": "hit"
       },
       {
         "word": "4D",
-        "guess": "MEHTA",
-        "mask": ".....",
-        "confidence": 0.9367,
-        "unassisted": "MEHTA",
-        "candidates": 8,
+        "guess": "THARUN",
+        "mask": "......",
+        "confidence": 0.9886,
+        "unassisted": "THARUN",
+        "candidates": 1,
         "prior_misses": 0,
         "outcome": "hit"
       },
       {
-        "word": "2A",
+        "word": "2D",
+        "guess": "IPL",
+        "mask": "I..",
+        "confidence": 0.9736,
+        "unassisted": "IPL",
+        "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "6D",
+        "guess": "INDIA",
+        "mask": ".....",
+        "confidence": 0.7998,
+        "unassisted": "INDIA",
+        "candidates": 11,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "4A",
         "guess": "",
-        "mask": ".I..T.",
+        "mask": "T...L",
         "confidence": 0,
         "unassisted": "",
         "candidates": 0,
@@ -228,7 +144,7 @@
       {
         "word": "5A",
         "guess": "",
-        "mask": ".U.E.",
+        "mask": ".A..I.",
         "confidence": 0,
         "unassisted": "",
         "candidates": 0,
@@ -236,9 +152,9 @@
         "outcome": "blank"
       },
       {
-        "word": "8A",
+        "word": "7A",
         "guess": "",
-        "mask": "P.T.N",
+        "mask": ".I...",
         "confidence": 0,
         "unassisted": "",
         "candidates": 0,
@@ -246,61 +162,71 @@
         "outcome": "blank"
       }
     ],
-    "current_affairs_fan": [
+    "entertainment_fan": [
       {
-        "word": "6A",
-        "guess": "JOE",
-        "mask": "...",
-        "confidence": 1.1149,
-        "unassisted": "JOE",
-        "candidates": 5,
+        "word": "4D",
+        "guess": "THARUN",
+        "mask": "......",
+        "confidence": 1.065,
+        "unassisted": "THARUN",
+        "candidates": 9,
         "prior_misses": 0,
         "outcome": "hit"
       },
       {
-        "word": "1D",
-        "guess": "PINTO",
-        "mask": "....O",
-        "confidence": 1.1488,
-        "unassisted": "PINTO",
-        "candidates": 1,
+        "word": "1A",
+        "guess": "POOJITHA",
+        "mask": "........",
+        "confidence": 1.0631,
+        "unassisted": "POOJITHA",
+        "candidates": 7,
         "prior_misses": 0,
         "outcome": "hit"
       },
       {
-        "word": "3D",
-        "guess": "TRUMP",
-        "mask": ".....",
-        "confidence": 1.0241,
-        "unassisted": "TRUMP",
-        "candidates": 10,
-        "prior_misses": 0,
-        "outcome": "hit"
-      },
-      {
-        "word": "8A",
-        "guess": "PUTIN",
-        "mask": "P....",
-        "confidence": 1.1243,
-        "unassisted": "PUTIN",
+        "word": "5A",
+        "guess": "RANBIR",
+        "mask": ".A....",
+        "confidence": 1.0304,
+        "unassisted": "RANBIR",
         "candidates": 4,
         "prior_misses": 0,
         "outcome": "hit"
       },
       {
-        "word": "7D",
+        "word": "4A",
+        "guess": "TAMIL",
+        "mask": "T....",
+        "confidence": 0.925,
+        "unassisted": "TAMIL",
+        "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "2D",
+        "guess": "IPL",
+        "mask": "I.L",
+        "confidence": 0.98,
+        "unassisted": "IPL",
+        "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "6D",
         "guess": "INDIA",
-        "mask": ".N...",
-        "confidence": 1.0175,
+        "mask": "I....",
+        "confidence": 0.9,
         "unassisted": "INDIA",
         "candidates": 1,
         "prior_misses": 0,
         "outcome": "hit"
       },
       {
-        "word": "2A",
+        "word": "3D",
         "guess": "",
-        "mask": ".I..T.",
+        "mask": "H...",
         "confidence": 0,
         "unassisted": "",
         "candidates": 0,
@@ -308,19 +234,91 @@
         "outcome": "blank"
       },
       {
-        "word": "4D",
+        "word": "7A",
         "guess": "",
-        "mask": "...T.",
+        "mask": ".I...",
         "confidence": 0,
         "unassisted": "",
-        "candidates": 2,
+        "candidates": 0,
+        "prior_misses": 1,
+        "outcome": "blank"
+      }
+    ],
+    "current_affairs_fan": [
+      {
+        "word": "7A",
+        "guess": "FILES",
+        "mask": ".....",
+        "confidence": 0.9935,
+        "unassisted": "FILES",
+        "candidates": 22,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "1A",
+        "guess": "POOJITHA",
+        "mask": "........",
+        "confidence": 0.99,
+        "unassisted": "POOJITHA",
+        "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "4D",
+        "guess": "THARUN",
+        "mask": "......",
+        "confidence": 0.99,
+        "unassisted": "THARUN",
+        "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "2D",
+        "guess": "IPL",
+        "mask": "I..",
+        "confidence": 0.9,
+        "unassisted": "IPL",
+        "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "6D",
+        "guess": "INDIA",
+        "mask": "...I.",
+        "confidence": 0.9,
+        "unassisted": "INDIA",
+        "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "3D",
+        "guess": "",
+        "mask": "H...",
+        "confidence": 0,
+        "unassisted": "",
+        "candidates": 0,
+        "prior_misses": 0,
+        "outcome": "blank"
+      },
+      {
+        "word": "4A",
+        "guess": "",
+        "mask": "T...L",
+        "confidence": 0,
+        "unassisted": "",
+        "candidates": 0,
         "prior_misses": 1,
         "outcome": "blank"
       },
       {
         "word": "5A",
         "guess": "",
-        "mask": ".U...",
+        "mask": ".A..I.",
         "confidence": 0,
         "unassisted": "",
         "candidates": 0,

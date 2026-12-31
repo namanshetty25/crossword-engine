@@ -2,94 +2,66 @@
   "puzzle_id": "round-4",
   "news_date": "2026-12-17",
   "grid": [
-    "#P#######",
-    "GIANTS###",
-    "#N##R#M##",
-    "#T#SUPER#",
-    "JOE#M#H#I",
-    "####PUTIN",
-    "######A#D",
-    "########I",
-    "########A"
+    "#POOJITHA",
+    "#####P#O#",
+    "#TAMIL#N#",
+    "#H#####G#",
+    "RANBIR###",
+    "#R##N####",
+    "#U##D####",
+    "#N#FILES#",
+    "####A####"
   ],
   "words": [
     {
-      "id": "1D",
-      "direction": "down",
+      "id": "1A",
+      "direction": "across",
       "row": 1,
       "col": 2,
-      "answer": "PINTO",
-      "clue": "Frieda ___, Siddharth star in a pretty but passionless show",
+      "answer": "POOJITHA",
+      "clue": "Telugu actor ___ Jonnalagadda dies at 50",
       "topic": "entertainment",
       "source": {
-        "title": "Unaccustomed Earth review: Frieda Pinto, Siddharth star in a pretty but passionless show",
-        "url": "https://indianexpress.com/article/entertainment/web-series/unaccustomed-earth-review-frieda-pinto-siddharth-show-is-pretty-but-passionless-11010221/",
+        "title": "Telugu actor Poojitha Jonnalagadda dies at 50, son Charitharyan pens note",
+        "url": "https://indianexpress.com/article/entertainment/telugu/telugu-actor-poojitha-jonnalagadda-dies-at-50-son-charitharyan-pens-note-11010169/",
         "published_date": "2026-12-17"
       }
     },
     {
-      "id": "2A",
-      "direction": "across",
-      "row": 2,
-      "col": 1,
-      "answer": "GIANTS",
-      "clue": "The G in LSG",
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "IPL",
+      "clue": "Liam Livingstone retired from ___ ahead of 2027 auction to sign with Karachi Kings",
       "topic": "sports",
       "source": {
-        "title": "Who knew Paul Walter, Sonny Baker? For DC and LSG, they were already ‘family’",
-        "url": "https://indianexpress.com/article/sports/cricket/who-knew-paul-walter-sonny-baker-dc-lsg-already-family-11010302/",
+        "title": "Why Liam Livingstone retired from IPL ahead of 2027 auction to sign with Karachi Kings",
+        "url": "https://indianexpress.com/article/sports/cricket/liam-livingstone-ipl-retirement-csk-karachi-kings-psl-2027-11010215/",
         "published_date": "2026-12-17"
       }
     },
     {
       "id": "3D",
       "direction": "down",
-      "row": 2,
-      "col": 5,
-      "answer": "TRUMP",
-      "clue": "Epstein records bill becomes law as US Congress swiftly overrides ___’s veto",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Epstein records bill becomes law as US Congress swiftly overrides Trump’s veto",
-        "url": "https://indianexpress.com/article/world/us-house-votes-415-5-override-president-donald-trump-veto-jeffrey-epstein-files-bill-senate-11010541/",
-        "published_date": "2026-12-17"
-      }
-    },
-    {
-      "id": "4D",
-      "direction": "down",
-      "row": 3,
-      "col": 7,
-      "answer": "MEHTA",
-      "clue": "Dharma Productions CEO Apoorva ___",
-      "topic": "entertainment",
-      "source": {
-        "title": "Aishwarya Rai, Abhishek Bachchan twin at Ambani school annual day; Kareena, Suriya attend",
-        "url": "https://indianexpress.com/article/entertainment/bollywood/aishwarya-rai-abhishek-bachchan-kareena-shahid-ambani-school-annual-day-11010488/",
-        "published_date": "2026-12-17"
-      }
-    },
-    {
-      "id": "5A",
-      "direction": "across",
-      "row": 4,
-      "col": 4,
-      "answer": "SUPER",
-      "clue": "The S in PSL",
+      "row": 1,
+      "col": 8,
+      "answer": "HONG",
+      "clue": "The previous best was fifth, at the 2024 edition in ___ Kong",
       "topic": "sports",
       "source": {
-        "title": "Punjab Kings set to take legal action against Marco Jansen after late IPL 2027 exit",
-        "url": "https://indianexpress.com/article/sports/cricket/punjab-kings-legal-action-marco-jansen-ipl-retirement-ness-wadia-11010382/",
+        "title": "Indian men seal historic World Squash Team Championships medal",
+        "url": "https://indianexpress.com/article/sports/india-men-world-squash-team-championships-medal-confirm-11010462/",
         "published_date": "2026-12-17"
       }
     },
     {
-      "id": "6A",
+      "id": "4A",
       "direction": "across",
-      "row": 5,
-      "col": 1,
-      "answer": "JOE",
-      "clue": "Avengers Doomsday co-director ___ Russo responds to negative reviews",
+      "row": 3,
+      "col": 2,
+      "answer": "TAMIL",
+      "clue": "The ___ and Telugu versions contributed Rs 7.22 crore and Rs 4.90 crore",
       "topic": "entertainment",
       "source": {
         "title": "Avengers Doomsday co-director Joe Russo responds to negative reviews: ‘Form your own opinions’",
@@ -98,10 +70,38 @@
       }
     },
     {
-      "id": "7D",
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "THARUN",
+      "clue": "Mohanlal’s eccentric cop lands in trouble in ___ Moorthy’s film",
+      "topic": "entertainment",
+      "source": {
+        "title": "Athimanoharam trailer: Mohanlal’s eccentric cop lands in trouble in Tharun Moorthy’s film",
+        "url": "https://indianexpress.com/article/entertainment/malayalam/athimanoharam-trailer-mohanlal-eccentric-cop-lands-in-trouble-in-tharun-moorthy-film-11010256/",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "RANBIR",
+      "clue": "___ Kapoor's Ramayana recorded Rs 42.96 crore",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers Doomsday Box Office Day 1 early report: First film to sell 57 lakh tickets in pre-sales, earns Rs 281 cr",
+        "url": "https://indianexpress.com/article/entertainment/hollywood/avengers-doomsday-box-office-collection-day-1-early-report-rs-281-crore-11010110/",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "6D",
       "direction": "down",
       "row": 5,
-      "col": 9,
+      "col": 5,
       "answer": "INDIA",
       "clue": "PV Sindhu’s coach Irwansyah departs ___",
       "topic": "sports",
@@ -112,16 +112,16 @@
       }
     },
     {
-      "id": "8A",
+      "id": "7A",
       "direction": "across",
-      "row": 6,
-      "col": 5,
-      "answer": "PUTIN",
-      "clue": "Russian President Vladimir ___",
+      "row": 8,
+      "col": 4,
+      "answer": "FILES",
+      "clue": "Senate OVERRIDES President Trump's veto to release Epstein ___",
       "topic": "current_affairs",
       "source": {
-        "title": "Modi-Meloni selfie, Trump’s ‘sexist’ joke: 5 viral moments from G20 summit",
-        "url": "https://indianexpress.com/article/world/g20-summit-miami-viral-moments-donald-trump-narendra-modi-carpet-giorgia-meloni-selfie-tayyip-erdogan-melania-trump-11010199/",
+        "title": "Epstein records bill becomes law as US Congress swiftly overrides Trump’s veto",
+        "url": "https://indianexpress.com/article/world/us-house-votes-415-5-override-president-donald-trump-veto-jeffrey-epstein-files-bill-senate-11010541/",
         "published_date": "2026-12-17"
       }
     }
@@ -131,35 +131,74 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "6A",
-          "guess": "JOE"
-        },
-        {
-          "word": "1D",
-          "guess": "PINTO"
-        },
-        {
           "word": "3D",
-          "guess": "TRUMP"
+          "guess": "HONG"
         },
         {
-          "word": "7D",
-          "guess": "INDIA"
-        },
-        {
-          "word": "2A",
-          "guess": "GIANTS"
-        },
-        {
-          "word": "5A",
-          "guess": "SUPER"
-        },
-        {
-          "word": "8A",
-          "guess": "PAVAN"
+          "word": "1A",
+          "guess": "POOJITHA"
         },
         {
           "word": "4D",
+          "guess": "THARUN"
+        },
+        {
+          "word": "2D",
+          "guess": "IPL"
+        },
+        {
+          "word": "6D",
+          "guess": "INDIA"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "THARUN"
+        },
+        {
+          "word": "1A",
+          "guess": "POOJITHA"
+        },
+        {
+          "word": "5A",
+          "guess": "RANBIR"
+        },
+        {
+          "word": "4A",
+          "guess": "TAMIL"
+        },
+        {
+          "word": "2D",
+          "guess": "IPL"
+        },
+        {
+          "word": "6D",
+          "guess": "INDIA"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
           "guess": ""
         }
       ],
@@ -167,73 +206,34 @@
       "words_solved": 6
     },
     {
-      "persona": "entertainment_fan",
-      "attempts": [
-        {
-          "word": "6A",
-          "guess": "JOE"
-        },
-        {
-          "word": "1D",
-          "guess": "PINTO"
-        },
-        {
-          "word": "3D",
-          "guess": "TRUMP"
-        },
-        {
-          "word": "7D",
-          "guess": "INDIA"
-        },
-        {
-          "word": "4D",
-          "guess": "MEHTA"
-        },
-        {
-          "word": "2A",
-          "guess": ""
-        },
-        {
-          "word": "5A",
-          "guess": ""
-        },
-        {
-          "word": "8A",
-          "guess": ""
-        }
-      ],
-      "gave_up": false,
-      "words_solved": 5
-    },
-    {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "6A",
-          "guess": "JOE"
+          "word": "7A",
+          "guess": "FILES"
         },
         {
-          "word": "1D",
-          "guess": "PINTO"
-        },
-        {
-          "word": "3D",
-          "guess": "TRUMP"
-        },
-        {
-          "word": "8A",
-          "guess": "PUTIN"
-        },
-        {
-          "word": "7D",
-          "guess": "INDIA"
-        },
-        {
-          "word": "2A",
-          "guess": ""
+          "word": "1A",
+          "guess": "POOJITHA"
         },
         {
           "word": "4D",
+          "guess": "THARUN"
+        },
+        {
+          "word": "2D",
+          "guess": "IPL"
+        },
+        {
+          "word": "6D",
+          "guess": "INDIA"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
           "guess": ""
         },
         {

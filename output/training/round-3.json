@@ -2,61 +2,47 @@
   "puzzle_id": "round-3",
   "news_date": "2026-12-16",
   "grid": [
-    "#######S#",
-    "#######R#",
-    "####PARIS",
-    "#T######T",
-    "SIVA##S#O",
-    "#G####I#K",
-    "#EXCHANGE",
-    "#R####G#S",
-    "###EETHA#"
+    "######S##",
+    "##INDIA##",
+    "######M##",
+    "#T##KHAN#",
+    "SINGH#N##",
+    "#G##EETHA",
+    "#E##L####",
+    "#ROHIT###",
+    "####F####"
   ],
   "words": [
     {
       "id": "1D",
       "direction": "down",
       "row": 1,
-      "col": 8,
-      "answer": "SRI",
-      "clue": "Rohit Sharma after 179 vs ___ Lanka",
+      "col": 7,
+      "answer": "SAMANT",
+      "clue": "Biggest buys: ___ Jakhar - Rs 5.20 crore 5",
       "topic": "sports",
       "source": {
-        "title": "I’m in a pretty good space in my life: Rohit Sharma after 179 vs Sri Lanka",
-        "url": "https://indianexpress.com/article/sports/cricket/rohit-sharma-quotes-life-future-india-sri-lanka-2nd-odi-179-11009057/",
+        "title": "IPL 2027 Auction: Owners’ day out in Goa",
+        "url": "https://indianexpress.com/article/sports/cricket/ipl-auction-2027-rcb-csk-mi-kkr-lsg-gt-pbks-dc-rr-srh-takeaways-11008993/",
         "published_date": "2026-12-16"
       }
     },
     {
       "id": "2A",
       "direction": "across",
-      "row": 3,
-      "col": 5,
-      "answer": "PARIS",
-      "clue": "Imane Khelif, two years after ___ Olympics controversy, wins first professional bout",
-      "topic": "sports",
+      "row": 2,
+      "col": 3,
+      "answer": "INDIA",
+      "clue": "EU lifts scrap export curbs to ___ ahead of trade deal",
+      "topic": "current_affairs",
       "source": {
-        "title": "Imane Khelif, two years after Paris Olympics controversy, wins first professional bout",
-        "url": "https://indianexpress.com/article/sports/imane-khelif-pro-debut-knockout-elsa-hemat-gender-controversy-11008464/",
+        "title": "EU lifts scrap export curbs to India ahead of trade deal, easing carbon tax fears",
+        "url": "https://indianexpress.com/article/business/eu-lifts-scrap-export-curbs-to-india-ahead-of-trade-deal-easing-carbon-tax-fears-11009073/",
         "published_date": "2026-12-16"
       }
     },
     {
       "id": "3D",
-      "direction": "down",
-      "row": 3,
-      "col": 9,
-      "answer": "STOKES",
-      "clue": "Former England captain Ben ___",
-      "topic": "sports",
-      "source": {
-        "title": "Who is Sonny Baker, England player who went to Delhi Capitals for Rs 24 crore",
-        "url": "https://indianexpress.com/article/sports/cricket/sonny-baker-delhi-capitals-ipl-2027-auction-rs-24-crore-11008489/",
-        "published_date": "2026-12-16"
-      }
-    },
-    {
-      "id": "4D",
       "direction": "down",
       "row": 4,
       "col": 2,
@@ -70,58 +56,72 @@
       }
     },
     {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 5,
+      "answer": "KHAN",
+      "clue": "Aamrapali's exit left Arishfa ___ and Yung DSA emotional",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bigg Boss 20: Aamrapali Dubey gets evicted days before grand finale",
+        "url": "https://indianexpress.com/article/entertainment/television/bigg-boss-20-aamrapali-dubey-gets-evicted-days-before-grand-finale-11008870/",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "KHELIF",
+      "clue": "Imane ___, two years after Paris Olympics controversy, wins first professional bout",
+      "topic": "sports",
+      "source": {
+        "title": "Imane Khelif, two years after Paris Olympics controversy, wins first professional bout",
+        "url": "https://indianexpress.com/article/sports/imane-khelif-pro-debut-knockout-elsa-hemat-gender-controversy-11008464/",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
       "id": "5A",
       "direction": "across",
       "row": 5,
       "col": 1,
-      "answer": "SIVA",
-      "clue": "Devara director Koratala ___",
-      "topic": "entertainment",
-      "source": {
-        "title": "Dada trailer: Nandamuri Balakrishna promises high-octane action set in 1980s Bombay",
-        "url": "https://indianexpress.com/article/entertainment/telugu/dada-trailer-nandamuri-balakrishna-promises-high-octane-action-set-in-1980s-bombay-11008939/",
-        "published_date": "2026-12-16"
-      }
-    },
-    {
-      "id": "6D",
-      "direction": "down",
-      "row": 5,
-      "col": 7,
       "answer": "SINGH",
-      "clue": "Former CBI director Joginder ___",
+      "clue": "Officers booked Bhanu and ___ at West Valley Detention Center",
       "topic": "current_affairs",
       "source": {
-        "title": "New JD(U) chief Sanjay Jha: ‘Tough to step into Nitish’s shoes… Nishant has to lead the party’",
-        "url": "https://indianexpress.com/article/political-pulse/sanjay-jha-jdu-president-nishant-kumar-nitish-succession-11008648/",
+        "title": "Two Indians arrested in US over $200 million Nvidia chip theft",
+        "url": "https://indianexpress.com/article/world/indian-nationals-arrested-southern-california-200-million-stolen-nvidia-chips-11009047/",
         "published_date": "2026-12-16"
       }
     },
     {
-      "id": "7A",
+      "id": "6A",
       "direction": "across",
-      "row": 7,
-      "col": 2,
-      "answer": "EXCHANGE",
-      "clue": "Securities and ___ Board of India",
-      "topic": "current_affairs",
-      "source": {
-        "title": "SEBI cracks down on grey market premium, tells intermediaries not to publish figures",
-        "url": "https://indianexpress.com/article/business/sebi-cracks-down-on-grey-market-premium-tells-intermediaries-not-to-publish-figures-11008954/",
-        "published_date": "2026-12-16"
-      }
-    },
-    {
-      "id": "8A",
-      "direction": "across",
-      "row": 9,
-      "col": 4,
+      "row": 6,
+      "col": 5,
       "answer": "EETHA",
       "clue": "Shraddha Kapoor celebrates ___’s Rs 129 cr box office",
       "topic": "entertainment",
       "source": {
         "title": "Shraddha Kapoor celebrates Eetha’s Rs 129 cr box office: ‘Getting respect as an actor’",
         "url": "https://indianexpress.com/article/entertainment/bollywood/shraddha-kapoor-eetha-rs-129-cr-box-office-success-getting-respect-as-an-actor-11008740/",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "ROHIT",
+      "clue": "___ Sharma after 179 vs Sri Lanka",
+      "topic": "sports",
+      "source": {
+        "title": "I’m in a pretty good space in my life: Rohit Sharma after 179 vs Sri Lanka",
+        "url": "https://indianexpress.com/article/sports/cricket/rohit-sharma-quotes-life-future-india-sri-lanka-2nd-odi-179-11009057/",
         "published_date": "2026-12-16"
       }
     }
@@ -131,113 +131,113 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "2A",
-          "guess": "PARIS"
-        },
-        {
-          "word": "1D",
-          "guess": "SRI"
-        },
-        {
-          "word": "3D",
-          "guess": "STOKES"
-        },
-        {
           "word": "4D",
-          "guess": "TIGER"
-        },
-        {
-          "word": "8A",
-          "guess": "EETHA"
-        },
-        {
-          "word": "5A",
-          "guess": ""
-        },
-        {
-          "word": "6D",
-          "guess": ""
+          "guess": "KHELIF"
         },
         {
           "word": "7A",
-          "guess": ""
+          "guess": "ROHIT"
+        },
+        {
+          "word": "3D",
+          "guess": "TIGER"
+        },
+        {
+          "word": "1D",
+          "guess": "SAMANT"
+        },
+        {
+          "word": "6A",
+          "guess": "EETHA"
+        },
+        {
+          "word": "2A",
+          "guess": "INDIA"
+        },
+        {
+          "word": "4A",
+          "guess": "KHAN"
+        },
+        {
+          "word": "5A",
+          "guess": "SINGH"
         }
       ],
-      "gave_up": true,
-      "words_solved": 5
+      "gave_up": false,
+      "words_solved": 8
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
+          "word": "4A",
+          "guess": "KHAN"
+        },
+        {
           "word": "4D",
-          "guess": "TIGER"
-        },
-        {
-          "word": "5A",
-          "guess": "SIVA"
-        },
-        {
-          "word": "2A",
-          "guess": "PARIS"
-        },
-        {
-          "word": "1D",
-          "guess": "SRI"
-        },
-        {
-          "word": "8A",
-          "guess": "EETHA"
-        },
-        {
-          "word": "3D",
-          "guess": ""
-        },
-        {
-          "word": "6D",
-          "guess": ""
+          "guess": "KHELIF"
         },
         {
           "word": "7A",
-          "guess": ""
+          "guess": "ROHIT"
+        },
+        {
+          "word": "3D",
+          "guess": "TIGER"
+        },
+        {
+          "word": "6A",
+          "guess": "EETHA"
+        },
+        {
+          "word": "2A",
+          "guess": "INDIA"
+        },
+        {
+          "word": "1D",
+          "guess": "SAMAIT"
+        },
+        {
+          "word": "5A",
+          "guess": "SINGH"
         }
       ],
       "gave_up": false,
-      "words_solved": 5
+      "words_solved": 7
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "2A",
-          "guess": "PARIS"
-        },
-        {
-          "word": "1D",
-          "guess": "SRI"
+          "word": "7A",
+          "guess": "ROHIT"
         },
         {
           "word": "4D",
-          "guess": "TIGER"
-        },
-        {
-          "word": "6D",
-          "guess": "SINGH"
-        },
-        {
-          "word": "7A",
-          "guess": "EXCHANGE"
-        },
-        {
-          "word": "8A",
-          "guess": "EETHA"
+          "guess": "KHELIF"
         },
         {
           "word": "3D",
-          "guess": ""
+          "guess": "TIGER"
         },
         {
           "word": "5A",
+          "guess": "SINGH"
+        },
+        {
+          "word": "6A",
+          "guess": "EETHA"
+        },
+        {
+          "word": "2A",
+          "guess": "INDIA"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
           "guess": ""
         }
       ],
