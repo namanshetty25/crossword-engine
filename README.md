@@ -2,7 +2,7 @@
 
 A news crossword creator that learns from three simulated readers. Each puzzle has eight connected words on a 9×9 grid. The aim is for **each reader to solve five or six**. Built by Naman V Shetty.
 
-**[Play the puzzles](Play.html)** · [One-page report](docs/Crossword-Report.pdf) · [Improvement log](output/improvement_log.json) · [Benchmark](output/audit.json)
+**[Play online](https://namanshetty25.github.io/crossword-engine/)** · [Offline page](Play.html) · [One-page report](docs/Crossword-Report.pdf) · [Improvement log](output/improvement_log.json) · [Benchmark](output/audit.json)
 
 ## Run it
 
