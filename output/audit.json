@@ -1,38 +1,188 @@
-[
-  {
-    "date": "2026-12-26",
+{
+  "dates": 12,
+  "seeds": 10,
+  "target_brier": 0.06539,
+  "recoveries": 84,
+  "policies": {
     "initial": {
-      "sports_fan": 4,
-      "entertainment_fan": 4,
-      "current_affairs_fan": 4
+      "in_range": 38,
+      "total": 360,
+      "rate": 0.10556,
+      "mean_gap": 0.91667,
+      "learned_minus_arm_and_95pct_interval": [
+        0.83333,
+        0.76667,
+        0.89722
+      ],
+      "all_three_in_range": 0,
+      "puzzles": 120,
+      "all_three_difference_and_95pct_interval": [
+        0.83333,
+        0.725,
+        0.91667
+      ]
+    },
+    "random": {
+      "in_range": 205,
+      "total": 360,
+      "rate": 0.56944,
+      "mean_gap": 0.56111,
+      "learned_minus_arm_and_95pct_interval": [
+        0.36944,
+        0.30278,
+        0.45
+      ],
+      "all_three_in_range": 46,
+      "puzzles": 120,
+      "all_three_difference_and_95pct_interval": [
+        0.45,
+        0.35,
+        0.55
+      ]
+    },
+    "fixed": {
+      "in_range": 325,
+      "total": 360,
+      "rate": 0.90278,
+      "mean_gap": 0.1,
+      "learned_minus_arm_and_95pct_interval": [
+        0.03611,
+        -0.01667,
+        0.07778
+      ],
+      "all_three_in_range": 90,
+      "puzzles": 120,
+      "all_three_difference_and_95pct_interval": [
+        0.08333,
+        -0.03333,
+        0.18333
+      ]
+    },
+    "bucket": {
+      "in_range": 332,
+      "total": 360,
+      "rate": 0.92222,
+      "mean_gap": 0.07778,
+      "learned_minus_arm_and_95pct_interval": [
+        0.01667,
+        -0.02222,
+        0.06111
+      ],
+      "all_three_in_range": 95,
+      "puzzles": 120,
+      "all_three_difference_and_95pct_interval": [
+        0.04167,
+        -0.06667,
+        0.16667
+      ]
+    },
+    "features_only": {
+      "in_range": 336,
+      "total": 360,
+      "rate": 0.93333,
+      "mean_gap": 0.06667,
+      "learned_minus_arm_and_95pct_interval": [
+        0.00556,
+        -0.02778,
+        0.03333
+      ],
+      "all_three_in_range": 97,
+      "puzzles": 120,
+      "all_three_difference_and_95pct_interval": [
+        0.025,
+        -0.05833,
+        0.1
+      ]
+    },
+    "no_editor": {
+      "in_range": 334,
+      "total": 360,
+      "rate": 0.92778,
+      "mean_gap": 0.075,
+      "learned_minus_arm_and_95pct_interval": [
+        0.01111,
+        -0.00278,
+        0.025
+      ],
+      "all_three_in_range": 97,
+      "puzzles": 120,
+      "all_three_difference_and_95pct_interval": [
+        0.025,
+        -0.00833,
+        0.05833
+      ]
+    },
+    "no_graph": {
+      "in_range": 336,
+      "total": 360,
+      "rate": 0.93333,
+      "mean_gap": 0.06667,
+      "learned_minus_arm_and_95pct_interval": [
+        0.00556,
+        -0.025,
+        0.03056
+      ],
+      "all_three_in_range": 97,
+      "puzzles": 120,
+      "all_three_difference_and_95pct_interval": [
+        0.025,
+        -0.05,
+        0.09167
+      ]
     },
     "learned": {
-      "sports_fan": 6,
-      "entertainment_fan": 5,
-      "current_affairs_fan": 5
+      "in_range": 338,
+      "total": 360,
+      "rate": 0.93889,
+      "mean_gap": 0.06389,
+      "learned_minus_arm_and_95pct_interval": [
+        0,
+        0.0,
+        0.0
+      ],
+      "all_three_in_range": 100,
+      "puzzles": 120,
+      "all_three_difference_and_95pct_interval": [
+        0,
+        0.0,
+        0.0
+      ]
     },
-    "five_headline_rule": {
-      "sports_fan": 6,
-      "entertainment_fan": 6,
-      "current_affairs_fan": 6
-    }
-  },
-  {
-    "date": "2026-12-27",
-    "initial": {
-      "sports_fan": 4,
-      "entertainment_fan": 4,
-      "current_affairs_fan": 4
+    "no_letters": {
+      "in_range": 323,
+      "total": 360,
+      "rate": 0.89722,
+      "mean_gap": 0.10556,
+      "learned_minus_arm_and_95pct_interval": [
+        0.04167,
+        -0.00556,
+        0.08611
+      ],
+      "all_three_in_range": 99,
+      "puzzles": 120,
+      "all_three_difference_and_95pct_interval": [
+        0.00833,
+        -0.08333,
+        0.10833
+      ]
     },
-    "learned": {
-      "sports_fan": 6,
-      "entertainment_fan": 5,
-      "current_affairs_fan": 5
-    },
-    "five_headline_rule": {
-      "sports_fan": 6,
-      "entertainment_fan": 6,
-      "current_affairs_fan": 6
+    "lexical": {
+      "in_range": 339,
+      "total": 360,
+      "rate": 0.94167,
+      "mean_gap": 0.06111,
+      "learned_minus_arm_and_95pct_interval": [
+        -0.00278,
+        -0.01111,
+        0.00556
+      ],
+      "all_three_in_range": 101,
+      "puzzles": 120,
+      "all_three_difference_and_95pct_interval": [
+        -0.00833,
+        -0.025,
+        0.0
+      ]
     }
   }
-]
+}

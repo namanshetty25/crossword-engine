@@ -2,15 +2,15 @@
   "puzzle_id": "round-4",
   "news_date": "2026-12-17",
   "grid": [
-    "#P#####W#",
-    "#U#MARCO#",
-    "#T#E###R#",
-    "HIGH#R#L#",
-    "#N#T#U#D#",
-    "##MARSH##",
-    "#####S###",
-    "#PINTO###",
-    "#########"
+    "#P#######",
+    "GIANTS###",
+    "#N##R#M##",
+    "#T#SUPER#",
+    "JOE#M#H#I",
+    "####PUTIN",
+    "######A#D",
+    "########I",
+    "########A"
   ],
   "words": [
     {
@@ -18,40 +18,26 @@
       "direction": "down",
       "row": 1,
       "col": 2,
-      "answer": "PUTIN",
-      "clue": "Russian President Vladimir ___",
-      "topic": "current_affairs",
+      "answer": "PINTO",
+      "clue": "Frieda ___, Siddharth star in a pretty but passionless show",
+      "topic": "entertainment",
       "source": {
-        "title": "Modi-Meloni selfie, Trump’s ‘sexist’ joke: 5 viral moments from G20 summit",
-        "url": "https://indianexpress.com/article/world/g20-summit-miami-viral-moments-donald-trump-narendra-modi-carpet-giorgia-meloni-selfie-tayyip-erdogan-melania-trump-11010199/",
+        "title": "Unaccustomed Earth review: Frieda Pinto, Siddharth star in a pretty but passionless show",
+        "url": "https://indianexpress.com/article/entertainment/web-series/unaccustomed-earth-review-frieda-pinto-siddharth-show-is-pretty-but-passionless-11010221/",
         "published_date": "2026-12-17"
       }
     },
     {
-      "id": "2D",
-      "direction": "down",
-      "row": 1,
-      "col": 8,
-      "answer": "WORLD",
-      "clue": "Indian men seal historic ___ Squash Team Championships medal",
-      "topic": "sports",
-      "source": {
-        "title": "Indian men seal historic World Squash Team Championships medal",
-        "url": "https://indianexpress.com/article/sports/india-men-world-squash-team-championships-medal-confirm-11010462/",
-        "published_date": "2026-12-17"
-      }
-    },
-    {
-      "id": "3A",
+      "id": "2A",
       "direction": "across",
       "row": 2,
-      "col": 4,
-      "answer": "MARCO",
-      "clue": "Punjab Kings set to take legal action against ___ Jansen after late IPL 2027 exit",
+      "col": 1,
+      "answer": "GIANTS",
+      "clue": "The G in LSG",
       "topic": "sports",
       "source": {
-        "title": "Punjab Kings set to take legal action against Marco Jansen after late IPL 2027 exit",
-        "url": "https://indianexpress.com/article/sports/cricket/punjab-kings-legal-action-marco-jansen-ipl-retirement-ness-wadia-11010382/",
+        "title": "Who knew Paul Walter, Sonny Baker? For DC and LSG, they were already ‘family’",
+        "url": "https://indianexpress.com/article/sports/cricket/who-knew-paul-walter-sonny-baker-dc-lsg-already-family-11010302/",
         "published_date": "2026-12-17"
       }
     },
@@ -59,7 +45,21 @@
       "id": "3D",
       "direction": "down",
       "row": 2,
-      "col": 4,
+      "col": 5,
+      "answer": "TRUMP",
+      "clue": "Epstein records bill becomes law as US Congress swiftly overrides ___’s veto",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Epstein records bill becomes law as US Congress swiftly overrides Trump’s veto",
+        "url": "https://indianexpress.com/article/world/us-house-votes-415-5-override-president-donald-trump-veto-jeffrey-epstein-files-bill-senate-11010541/",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
       "answer": "MEHTA",
       "clue": "Dharma Productions CEO Apoorva ___",
       "topic": "entertainment",
@@ -70,26 +70,26 @@
       }
     },
     {
-      "id": "4A",
+      "id": "5A",
       "direction": "across",
       "row": 4,
-      "col": 1,
-      "answer": "HIGH",
-      "clue": "The H in NHSRCL",
-      "topic": "current_affairs",
+      "col": 4,
+      "answer": "SUPER",
+      "clue": "The S in PSL",
+      "topic": "sports",
       "source": {
-        "title": "Indian Railways to manufacture new bullet train of 350 kmph speed",
-        "url": "https://indianexpress.com/article/business/indian-railways-plans-b35-350-kmph-made-in-india-bullet-train-after-b28-11010208/",
+        "title": "Punjab Kings set to take legal action against Marco Jansen after late IPL 2027 exit",
+        "url": "https://indianexpress.com/article/sports/cricket/punjab-kings-legal-action-marco-jansen-ipl-retirement-ness-wadia-11010382/",
         "published_date": "2026-12-17"
       }
     },
     {
-      "id": "5D",
-      "direction": "down",
-      "row": 4,
-      "col": 6,
-      "answer": "RUSSO",
-      "clue": "Avengers Doomsday co-director Joe ___ responds to negative reviews",
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "JOE",
+      "clue": "Avengers Doomsday co-director ___ Russo responds to negative reviews",
       "topic": "entertainment",
       "source": {
         "title": "Avengers Doomsday co-director Joe Russo responds to negative reviews: ‘Form your own opinions’",
@@ -98,30 +98,30 @@
       }
     },
     {
-      "id": "6A",
-      "direction": "across",
-      "row": 6,
-      "col": 3,
-      "answer": "MARSH",
-      "clue": "Australian captain Mitchell ___",
+      "id": "7D",
+      "direction": "down",
+      "row": 5,
+      "col": 9,
+      "answer": "INDIA",
+      "clue": "PV Sindhu’s coach Irwansyah departs ___",
       "topic": "sports",
       "source": {
-        "title": "Other leagues may not be comfortable sharing profits with players, says PSL CEO",
-        "url": "https://indianexpress.com/article/sports/cricket/psl-ceo-salman-naseer-leagues-profits-players-ipl-comparison-11010276/",
+        "title": "PV Sindhu’s coach Irwansyah departs India: These are the reasons behind it",
+        "url": "https://indianexpress.com/article/sports/badminton/pv-sindhu-ayush-shetty-coach-irwansyah-badminton-association-of-india-11009953/",
         "published_date": "2026-12-17"
       }
     },
     {
-      "id": "7A",
+      "id": "8A",
       "direction": "across",
-      "row": 8,
-      "col": 2,
-      "answer": "PINTO",
-      "clue": "Frieda ___, Siddharth star in a pretty but passionless show",
-      "topic": "entertainment",
+      "row": 6,
+      "col": 5,
+      "answer": "PUTIN",
+      "clue": "Russian President Vladimir ___",
+      "topic": "current_affairs",
       "source": {
-        "title": "Unaccustomed Earth review: Frieda Pinto, Siddharth star in a pretty but passionless show",
-        "url": "https://indianexpress.com/article/entertainment/web-series/unaccustomed-earth-review-frieda-pinto-siddharth-show-is-pretty-but-passionless-11010221/",
+        "title": "Modi-Meloni selfie, Trump’s ‘sexist’ joke: 5 viral moments from G20 summit",
+        "url": "https://indianexpress.com/article/world/g20-summit-miami-viral-moments-donald-trump-narendra-modi-carpet-giorgia-meloni-selfie-tayyip-erdogan-melania-trump-11010199/",
         "published_date": "2026-12-17"
       }
     }
@@ -131,74 +131,74 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "2D",
-          "guess": "WORLD"
-        },
-        {
-          "word": "3A",
-          "guess": "MARCO"
-        },
-        {
-          "word": "5D",
-          "guess": "RUSSO"
-        },
-        {
-          "word": "7A",
-          "guess": "PINTO"
-        },
-        {
           "word": "6A",
-          "guess": "MARSH"
+          "guess": "JOE"
         },
         {
           "word": "1D",
-          "guess": ""
+          "guess": "PINTO"
         },
         {
           "word": "3D",
-          "guess": ""
+          "guess": "TRUMP"
         },
         {
-          "word": "4A",
+          "word": "7D",
+          "guess": "INDIA"
+        },
+        {
+          "word": "2A",
+          "guess": "GIANTS"
+        },
+        {
+          "word": "5A",
+          "guess": "SUPER"
+        },
+        {
+          "word": "8A",
+          "guess": "PAVAN"
+        },
+        {
+          "word": "4D",
           "guess": ""
         }
       ],
-      "gave_up": true,
-      "words_solved": 5
+      "gave_up": false,
+      "words_solved": 6
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "3A",
-          "guess": "MARCO"
+          "word": "6A",
+          "guess": "JOE"
         },
         {
-          "word": "2D",
-          "guess": "WORLD"
-        },
-        {
-          "word": "5D",
-          "guess": "RUSSO"
-        },
-        {
-          "word": "7A",
+          "word": "1D",
           "guess": "PINTO"
         },
         {
           "word": "3D",
+          "guess": "TRUMP"
+        },
+        {
+          "word": "7D",
+          "guess": "INDIA"
+        },
+        {
+          "word": "4D",
           "guess": "MEHTA"
         },
         {
-          "word": "1D",
+          "word": "2A",
           "guess": ""
         },
         {
-          "word": "4A",
+          "word": "5A",
           "guess": ""
         },
         {
-          "word": "6A",
+          "word": "8A",
           "guess": ""
         }
       ],
@@ -209,40 +209,40 @@
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "3A",
-          "guess": "MARCO"
-        },
-        {
-          "word": "2D",
-          "guess": "WORLD"
-        },
-        {
-          "word": "5D",
-          "guess": "RUSSO"
-        },
-        {
-          "word": "7A",
-          "guess": "PINTO"
+          "word": "6A",
+          "guess": "JOE"
         },
         {
           "word": "1D",
-          "guess": "PUTIN"
-        },
-        {
-          "word": "4A",
-          "guess": "HIGH"
+          "guess": "PINTO"
         },
         {
           "word": "3D",
+          "guess": "TRUMP"
+        },
+        {
+          "word": "8A",
+          "guess": "PUTIN"
+        },
+        {
+          "word": "7D",
+          "guess": "INDIA"
+        },
+        {
+          "word": "2A",
           "guess": ""
         },
         {
-          "word": "6A",
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
           "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 6
+      "words_solved": 5
     }
   ]
 }

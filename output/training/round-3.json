@@ -2,36 +2,78 @@
   "puzzle_id": "round-3",
   "news_date": "2026-12-16",
   "grid": [
-    "I########",
-    "N##S#####",
-    "D#KINGS##",
-    "I##V##I##",
-    "A#PATANI#",
-    "N#A###G##",
-    "SHRADDHA#",
-    "##I######",
-    "##SONNY##"
+    "#######S#",
+    "#######R#",
+    "####PARIS",
+    "#T######T",
+    "SIVA##S#O",
+    "#G####I#K",
+    "#EXCHANGE",
+    "#R####G#S",
+    "###EETHA#"
   ],
   "words": [
     {
       "id": "1D",
       "direction": "down",
       "row": 1,
-      "col": 1,
-      "answer": "INDIANS",
-      "clue": "Two ___ arrested in US over $200 million Nvidia chip theft",
-      "topic": "current_affairs",
+      "col": 8,
+      "answer": "SRI",
+      "clue": "Rohit Sharma after 179 vs ___ Lanka",
+      "topic": "sports",
       "source": {
-        "title": "Two Indians arrested in US over $200 million Nvidia chip theft",
-        "url": "https://indianexpress.com/article/world/indian-nationals-arrested-southern-california-200-million-stolen-nvidia-chips-11009047/",
+        "title": "I’m in a pretty good space in my life: Rohit Sharma after 179 vs Sri Lanka",
+        "url": "https://indianexpress.com/article/sports/cricket/rohit-sharma-quotes-life-future-india-sri-lanka-2nd-odi-179-11009057/",
         "published_date": "2026-12-16"
       }
     },
     {
-      "id": "2D",
+      "id": "2A",
+      "direction": "across",
+      "row": 3,
+      "col": 5,
+      "answer": "PARIS",
+      "clue": "Imane Khelif, two years after ___ Olympics controversy, wins first professional bout",
+      "topic": "sports",
+      "source": {
+        "title": "Imane Khelif, two years after Paris Olympics controversy, wins first professional bout",
+        "url": "https://indianexpress.com/article/sports/imane-khelif-pro-debut-knockout-elsa-hemat-gender-controversy-11008464/",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "3D",
       "direction": "down",
-      "row": 2,
-      "col": 4,
+      "row": 3,
+      "col": 9,
+      "answer": "STOKES",
+      "clue": "Former England captain Ben ___",
+      "topic": "sports",
+      "source": {
+        "title": "Who is Sonny Baker, England player who went to Delhi Capitals for Rs 24 crore",
+        "url": "https://indianexpress.com/article/sports/cricket/sonny-baker-delhi-capitals-ipl-2027-auction-rs-24-crore-11008489/",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 2,
+      "answer": "TIGER",
+      "clue": "Disha Patani recalls visiting ‘close friend’ ___ Shroff after firing incident",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Love doesn’t fade’: Disha Patani recalls visiting ‘close friend’ Tiger Shroff after firing incident",
+        "url": "https://indianexpress.com/article/entertainment/web-series/disha-patani-visiting-close-friend-tiger-shroff-after-firing-incident-love-doesnt-fade-11008822/",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
       "answer": "SIVA",
       "clue": "Devara director Koratala ___",
       "topic": "entertainment",
@@ -42,23 +84,9 @@
       }
     },
     {
-      "id": "3A",
-      "direction": "across",
-      "row": 3,
-      "col": 3,
-      "answer": "KINGS",
-      "clue": "The K in CSK",
-      "topic": "sports",
-      "source": {
-        "title": "IPL 2027 Auction: Owners’ day out in Goa",
-        "url": "https://indianexpress.com/article/sports/cricket/ipl-auction-2027-rcb-csk-mi-kkr-lsg-gt-pbks-dc-rr-srh-takeaways-11008993/",
-        "published_date": "2026-12-16"
-      }
-    },
-    {
-      "id": "4D",
+      "id": "6D",
       "direction": "down",
-      "row": 3,
+      "row": 5,
       "col": 7,
       "answer": "SINGH",
       "clue": "Former CBI director Joginder ___",
@@ -70,58 +98,30 @@
       }
     },
     {
-      "id": "5A",
-      "direction": "across",
-      "row": 5,
-      "col": 3,
-      "answer": "PATANI",
-      "clue": "Disha ___ recalls visiting ‘close friend’ Tiger Shroff after firing incident",
-      "topic": "entertainment",
-      "source": {
-        "title": "‘Love doesn’t fade’: Disha Patani recalls visiting ‘close friend’ Tiger Shroff after firing incident",
-        "url": "https://indianexpress.com/article/entertainment/web-series/disha-patani-visiting-close-friend-tiger-shroff-after-firing-incident-love-doesnt-fade-11008822/",
-        "published_date": "2026-12-16"
-      }
-    },
-    {
-      "id": "5D",
-      "direction": "down",
-      "row": 5,
-      "col": 3,
-      "answer": "PARIS",
-      "clue": "Imane Khelif, two years after ___ Olympics controversy, wins first professional bout",
-      "topic": "sports",
-      "source": {
-        "title": "Imane Khelif, two years after Paris Olympics controversy, wins first professional bout",
-        "url": "https://indianexpress.com/article/sports/imane-khelif-pro-debut-knockout-elsa-hemat-gender-controversy-11008464/",
-        "published_date": "2026-12-16"
-      }
-    },
-    {
-      "id": "6A",
+      "id": "7A",
       "direction": "across",
       "row": 7,
-      "col": 1,
-      "answer": "SHRADDHA",
-      "clue": "___ Kapoor celebrates Eetha’s Rs 129 cr box office",
+      "col": 2,
+      "answer": "EXCHANGE",
+      "clue": "Securities and ___ Board of India",
+      "topic": "current_affairs",
+      "source": {
+        "title": "SEBI cracks down on grey market premium, tells intermediaries not to publish figures",
+        "url": "https://indianexpress.com/article/business/sebi-cracks-down-on-grey-market-premium-tells-intermediaries-not-to-publish-figures-11008954/",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "EETHA",
+      "clue": "Shraddha Kapoor celebrates ___’s Rs 129 cr box office",
       "topic": "entertainment",
       "source": {
         "title": "Shraddha Kapoor celebrates Eetha’s Rs 129 cr box office: ‘Getting respect as an actor’",
         "url": "https://indianexpress.com/article/entertainment/bollywood/shraddha-kapoor-eetha-rs-129-cr-box-office-success-getting-respect-as-an-actor-11008740/",
-        "published_date": "2026-12-16"
-      }
-    },
-    {
-      "id": "7A",
-      "direction": "across",
-      "row": 9,
-      "col": 3,
-      "answer": "SONNY",
-      "clue": "___ Baker, IPL’s second costliest buy",
-      "topic": "sports",
-      "source": {
-        "title": "Sonny Baker, IPL’s second costliest buy: how The Hundred became a feeder league",
-        "url": "https://indianexpress.com/article/sports/cricket/sonny-baker-ipl-second-costliest-buy-hundred-feeder-league-11008978/",
         "published_date": "2026-12-16"
       }
     }
@@ -131,113 +131,113 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "5D",
+          "word": "2A",
           "guess": "PARIS"
         },
         {
-          "word": "5A",
-          "guess": "PATANI"
-        },
-        {
-          "word": "6A",
-          "guess": "SHRADDHA"
-        },
-        {
-          "word": "7A",
-          "guess": "SONNY"
-        },
-        {
           "word": "1D",
-          "guess": "INDIANS"
+          "guess": "SRI"
         },
         {
-          "word": "3A",
-          "guess": "KINGS"
-        },
-        {
-          "word": "2D",
-          "guess": ""
+          "word": "3D",
+          "guess": "STOKES"
         },
         {
           "word": "4D",
+          "guess": "TIGER"
+        },
+        {
+          "word": "8A",
+          "guess": "EETHA"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
           "guess": ""
         }
       ],
-      "gave_up": false,
-      "words_solved": 6
+      "gave_up": true,
+      "words_solved": 5
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "5D",
-          "guess": "PARIS"
+          "word": "4D",
+          "guess": "TIGER"
         },
         {
           "word": "5A",
-          "guess": "PATANI"
-        },
-        {
-          "word": "6A",
-          "guess": "SHRADDHA"
-        },
-        {
-          "word": "7A",
-          "guess": "SONNY"
-        },
-        {
-          "word": "2D",
           "guess": "SIVA"
         },
         {
-          "word": "1D",
-          "guess": "INDIANS"
+          "word": "2A",
+          "guess": "PARIS"
         },
         {
-          "word": "3A",
+          "word": "1D",
+          "guess": "SRI"
+        },
+        {
+          "word": "8A",
+          "guess": "EETHA"
+        },
+        {
+          "word": "3D",
           "guess": ""
         },
         {
-          "word": "4D",
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
           "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 6
+      "words_solved": 5
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "5D",
+          "word": "2A",
           "guess": "PARIS"
         },
         {
-          "word": "5A",
-          "guess": "PATANI"
-        },
-        {
-          "word": "6A",
-          "guess": "SHRADDHA"
-        },
-        {
-          "word": "7A",
-          "guess": "SONNY"
+          "word": "1D",
+          "guess": "SRI"
         },
         {
           "word": "4D",
+          "guess": "TIGER"
+        },
+        {
+          "word": "6D",
           "guess": "SINGH"
         },
         {
-          "word": "1D",
-          "guess": "INDIANS"
+          "word": "7A",
+          "guess": "EXCHANGE"
         },
         {
-          "word": "2D",
+          "word": "8A",
+          "guess": "EETHA"
+        },
+        {
+          "word": "3D",
           "guess": ""
         },
         {
-          "word": "3A",
+          "word": "5A",
           "guess": ""
         }
       ],

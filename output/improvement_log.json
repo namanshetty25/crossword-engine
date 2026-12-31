@@ -5,65 +5,165 @@
     "solved": {
       "sports_fan": 4,
       "entertainment_fan": 4,
-      "current_affairs_fan": 4
+      "current_affairs_fan": 6
     },
-    "before": {
-      "headline": 2,
-      "sports": 2,
-      "entertainment": 2,
-      "current_affairs": 2
-    },
-    "played": {
-      "headline": 2,
-      "sports": 2,
-      "entertainment": 2,
-      "current_affairs": 2
-    },
-    "after": {
-      "headline": 5,
-      "sports": 1,
-      "entertainment": 1,
-      "current_affairs": 1
-    },
-    "change": "headline 2 to 5, sports 2 to 1, entertainment 2 to 1, current_affairs 2 to 1",
-    "estimated_solves_for_previous_mix": {
-      "sports_fan": 4.167,
-      "entertainment_fan": 4.0,
-      "current_affairs_fan": 4.0
-    },
-    "estimated_solves_for_next_mix": {
-      "sports_fan": 5.417,
-      "entertainment_fan": 5.333,
-      "current_affairs_fan": 5.333
-    },
-    "types": {
-      "1A": "current_affairs",
-      "2D": "headline",
-      "3D": "sports",
-      "4A": "entertainment",
-      "5A": "headline",
-      "6D": "sports",
-      "7A": "entertainment",
-      "8A": "current_affairs"
-    },
-    "cumulative_hits_over_attempts": {
+    "mix": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "forecasts": {
       "sports_fan": {
-        "headline": "2/2",
-        "sports": "2/2",
-        "entertainment": "0/2",
-        "current_affairs": "0/1"
+        "target": 0.34909,
+        "mean": 3.63331,
+        "stop": 0.38325,
+        "lost": 1.14285
       },
       "entertainment_fan": {
-        "headline": "2/2",
-        "sports": "0/2",
-        "entertainment": "2/2",
-        "current_affairs": "0/2"
+        "target": 0.37002,
+        "mean": 4.00961,
+        "stop": 0.17071,
+        "lost": 0.40462
       },
       "current_affairs_fan": {
-        "headline": "2/2",
-        "sports": "0/2",
-        "entertainment": "0/2",
-        "current_affairs": "2/2"
+        "target": 0.37002,
+        "mean": 4.19843,
+        "stop": 0.02852,
+        "lost": 0.03731
+      }
+    },
+    "styles": {
+      "direct": 4,
+      "indirect": 2,
+      "question": 2
+    },
+    "changes": {
+      "specialist": 1.5809,
+      "readable": 1.2886,
+      "other_title": -0.9703,
+      "headline": 0.7328
+    },
+    "after": {
+      "observations": 23,
+      "coefficients": {
+        "intercept": -0.44694,
+        "readable": 1.28864,
+        "specialist": 1.5809,
+        "headline": 0.73282,
+        "other_title": -0.97033,
+        "length": -0.17612,
+        "prominence": 0.42265,
+        "competition": -0.53011,
+        "specificity": 0.27122,
+        "direct": -0.26867,
+        "indirect": -0.41515,
+        "affinity": 0.67896,
+        "degree": -0.27108,
+        "streak": -0.58419
+      },
+      "editorial_risk": {
+        "direct": {
+          "evidence": 8,
+          "failures": 1,
+          "risk": 0.1538
+        },
+        "indirect": {
+          "evidence": 4,
+          "failures": 1,
+          "risk": 0.2222
+        },
+        "question": {
+          "evidence": 4,
+          "failures": 0,
+          "risk": 0.1111
+        }
+      },
+      "recovery_coefficients": {
+        "any_letter": -1.96373,
+        "fraction": 0.16248,
+        "elimination": 0.32842,
+        "multiple": 0.77207
+      },
+      "recovery_opportunities": 9,
+      "rescued": {
+        "current_affairs_fan": 2
+      },
+      "missed_despite_access": {
+        "sports_fan": 1,
+        "entertainment_fan": 1
+      }
+    },
+    "same_day_replan": {
+      "mix": [
+        4,
+        1,
+        1,
+        2
+      ],
+      "styles": {
+        "indirect": 2,
+        "direct": 4,
+        "question": 2
+      },
+      "changed_clues": 6
+    },
+    "forecasts_after": {
+      "sports_fan": {
+        "target": 0.50078,
+        "mean": 4.7112,
+        "stop": 0.45253,
+        "lost": 0.43388
+      },
+      "entertainment_fan": {
+        "target": 0.45989,
+        "mean": 4.55425,
+        "stop": 0.34896,
+        "lost": 0.13438
+      },
+      "current_affairs_fan": {
+        "target": 0.52991,
+        "mean": 4.79777,
+        "stop": 0.0061,
+        "lost": 0.00155
+      }
+    },
+    "types": {
+      "1D": "current_affairs",
+      "2A": "sports",
+      "2D": "entertainment",
+      "3A": "current_affairs",
+      "4D": "entertainment",
+      "5A": "headline",
+      "6A": "headline",
+      "7A": "sports"
+    },
+    "decision": "Largest coefficient change was specialist (+1.58). Estimated question clue risk moved from 20% to 11%. Replanning would replace 6 of eight clues.",
+    "training_controls": {
+      "learned": {
+        "sports_fan": 4,
+        "entertainment_fan": 4,
+        "current_affairs_fan": 6
+      },
+      "no_editor": {
+        "sports_fan": 4,
+        "entertainment_fan": 4,
+        "current_affairs_fan": 6
+      },
+      "no_graph": {
+        "sports_fan": 4,
+        "entertainment_fan": 4,
+        "current_affairs_fan": 6
+      },
+      "features_only": {
+        "sports_fan": 4,
+        "entertainment_fan": 4,
+        "current_affairs_fan": 6
+      },
+      "bucket": {
+        "sports_fan": 4,
+        "entertainment_fan": 4,
+        "current_affairs_fan": 6
       }
     }
   },
@@ -75,63 +175,169 @@
       "entertainment_fan": 6,
       "current_affairs_fan": 6
     },
-    "before": {
-      "headline": 5,
-      "sports": 1,
-      "entertainment": 1,
-      "current_affairs": 1
-    },
-    "played": {
-      "headline": 5,
-      "sports": 1,
-      "entertainment": 1,
-      "current_affairs": 1
-    },
-    "after": {
-      "headline": 5,
-      "sports": 1,
-      "entertainment": 1,
-      "current_affairs": 1
-    },
-    "change": "Keep the mix and update the rate estimates",
-    "estimated_solves_for_previous_mix": {
-      "sports_fan": 5.854,
-      "entertainment_fan": 5.812,
-      "current_affairs_fan": 5.812
-    },
-    "estimated_solves_for_next_mix": {
-      "sports_fan": 5.854,
-      "entertainment_fan": 5.812,
-      "current_affairs_fan": 5.812
-    },
-    "types": {
-      "1D": "headline",
-      "2D": "entertainment",
-      "3D": "headline",
-      "4D": "headline",
-      "5A": "headline",
-      "6A": "sports",
-      "7A": "current_affairs",
-      "8A": "headline"
-    },
-    "cumulative_hits_over_attempts": {
+    "mix": [
+      4,
+      2,
+      1,
+      1
+    ],
+    "forecasts": {
       "sports_fan": {
-        "headline": "7/7",
-        "sports": "3/3",
-        "entertainment": "0/3",
-        "current_affairs": "0/2"
+        "target": 0.54367,
+        "mean": 6.04504,
+        "stop": 0.09503,
+        "lost": 0.05469
       },
       "entertainment_fan": {
-        "headline": "7/7",
-        "sports": "0/3",
-        "entertainment": "3/3",
-        "current_affairs": "0/3"
+        "target": 0.62861,
+        "mean": 5.41887,
+        "stop": 0.07484,
+        "lost": 0.03369
       },
       "current_affairs_fan": {
-        "headline": "7/7",
-        "sports": "0/3",
-        "entertainment": "0/3",
-        "current_affairs": "3/3"
+        "target": 0.58498,
+        "mean": 5.54791,
+        "stop": 0.00361,
+        "lost": 0.00082
+      }
+    },
+    "styles": {
+      "direct": 5,
+      "question": 2,
+      "compact": 1
+    },
+    "changes": {
+      "direct": -0.642,
+      "indirect": -0.4365,
+      "affinity": 0.4224,
+      "headline": 0.3976
+    },
+    "after": {
+      "observations": 47,
+      "coefficients": {
+        "intercept": -0.2263,
+        "readable": 1.55106,
+        "specialist": 1.75197,
+        "headline": 1.13042,
+        "other_title": -0.76568,
+        "length": -0.26886,
+        "prominence": 0.57679,
+        "competition": -0.36295,
+        "specificity": 0.12291,
+        "direct": -0.91067,
+        "indirect": -0.85167,
+        "affinity": 1.10138,
+        "degree": -0.04587,
+        "streak": -0.91926
+      },
+      "editorial_risk": {
+        "compact": {
+          "evidence": 3,
+          "failures": 0,
+          "risk": 0.125
+        },
+        "direct": {
+          "evidence": 21,
+          "failures": 5,
+          "risk": 0.2308
+        },
+        "indirect": {
+          "evidence": 4,
+          "failures": 1,
+          "risk": 0.2222
+        },
+        "question": {
+          "evidence": 10,
+          "failures": 0,
+          "risk": 0.0667
+        }
+      },
+      "recovery_coefficients": {
+        "any_letter": -2.19739,
+        "fraction": 0.03526,
+        "elimination": 0.12804,
+        "multiple": 0.5527
+      },
+      "recovery_opportunities": 15,
+      "rescued": {
+        "current_affairs_fan": 2
+      },
+      "missed_despite_access": {
+        "sports_fan": 2,
+        "entertainment_fan": 1,
+        "current_affairs_fan": 1
+      }
+    },
+    "same_day_replan": {
+      "mix": [
+        3,
+        1,
+        2,
+        2
+      ],
+      "styles": {
+        "compact": 3,
+        "direct": 3,
+        "question": 2
+      },
+      "changed_clues": 4
+    },
+    "forecasts_after": {
+      "sports_fan": {
+        "target": 0.53117,
+        "mean": 6.3606,
+        "stop": 0.04413,
+        "lost": 0.00977
+      },
+      "entertainment_fan": {
+        "target": 0.71374,
+        "mean": 5.69714,
+        "stop": 0.04687,
+        "lost": 0.00936
+      },
+      "current_affairs_fan": {
+        "target": 0.60793,
+        "mean": 6.0146,
+        "stop": 0.00042,
+        "lost": 3e-05
+      }
+    },
+    "types": {
+      "1D": "current_affairs",
+      "2A": "headline",
+      "3D": "headline",
+      "4D": "sports",
+      "5A": "sports",
+      "6D": "entertainment",
+      "7A": "headline",
+      "8A": "headline"
+    },
+    "decision": "Largest coefficient change was direct (-0.64). Estimated direct clue risk moved from 15% to 23%. Replanning would replace 4 of eight clues.",
+    "training_controls": {
+      "learned": {
+        "sports_fan": 6,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 6
+      },
+      "no_editor": {
+        "sports_fan": 6,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 6
+      },
+      "no_graph": {
+        "sports_fan": 4,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 5
+      },
+      "features_only": {
+        "sports_fan": 4,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 5
+      },
+      "bucket": {
+        "sports_fan": 6,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 6
       }
     }
   },
@@ -139,67 +345,171 @@
     "round": 3,
     "date": "2026-12-16",
     "solved": {
-      "sports_fan": 6,
-      "entertainment_fan": 6,
+      "sports_fan": 5,
+      "entertainment_fan": 5,
       "current_affairs_fan": 6
     },
-    "before": {
-      "headline": 5,
-      "sports": 1,
-      "entertainment": 1,
-      "current_affairs": 1
+    "mix": [
+      4,
+      1,
+      1,
+      2
+    ],
+    "forecasts": {
+      "sports_fan": {
+        "target": 0.76851,
+        "mean": 5.3131,
+        "stop": 0.55991,
+        "lost": 0.06472
+      },
+      "entertainment_fan": {
+        "target": 0.77827,
+        "mean": 5.28156,
+        "stop": 0.05625,
+        "lost": 0.00648
+      },
+      "current_affairs_fan": {
+        "target": 0.72003,
+        "mean": 5.96235,
+        "stop": 0.00011,
+        "lost": 2e-05
+      }
     },
-    "played": {
-      "headline": 5,
-      "sports": 1,
-      "entertainment": 1,
-      "current_affairs": 1
+    "styles": {
+      "direct": 7,
+      "compact": 1
+    },
+    "changes": {
+      "readable": 0.3463,
+      "other_title": -0.2475,
+      "headline": 0.1526,
+      "affinity": 0.0934
     },
     "after": {
-      "headline": 4,
-      "sports": 1,
-      "entertainment": 1,
-      "current_affairs": 2
+      "observations": 71,
+      "coefficients": {
+        "intercept": -0.27366,
+        "readable": 1.89739,
+        "specialist": 1.81737,
+        "headline": 1.28304,
+        "other_title": -1.01321,
+        "length": -0.28316,
+        "prominence": 0.52894,
+        "competition": -0.40701,
+        "specificity": 0.132,
+        "direct": -0.85055,
+        "indirect": -0.84957,
+        "affinity": 1.1948,
+        "degree": -0.12414,
+        "streak": -0.9887
+      },
+      "editorial_risk": {
+        "compact": {
+          "evidence": 4,
+          "failures": 0,
+          "risk": 0.1111
+        },
+        "direct": {
+          "evidence": 36,
+          "failures": 5,
+          "risk": 0.1463
+        },
+        "indirect": {
+          "evidence": 4,
+          "failures": 1,
+          "risk": 0.2222
+        },
+        "question": {
+          "evidence": 10,
+          "failures": 0,
+          "risk": 0.0667
+        }
+      },
+      "recovery_coefficients": {
+        "any_letter": -2.46738,
+        "fraction": 0.02737,
+        "elimination": 0.06934,
+        "multiple": 0.58822
+      },
+      "recovery_opportunities": 23,
+      "rescued": {
+        "current_affairs_fan": 2
+      },
+      "missed_despite_access": {
+        "sports_fan": 2,
+        "entertainment_fan": 1,
+        "current_affairs_fan": 1
+      }
     },
-    "change": "headline 5 to 4, current_affairs 1 to 2",
-    "estimated_solves_for_previous_mix": {
-      "sports_fan": 5.933,
-      "entertainment_fan": 5.908,
-      "current_affairs_fan": 5.908
+    "same_day_replan": {
+      "mix": [
+        4,
+        1,
+        1,
+        2
+      ],
+      "styles": {
+        "direct": 7,
+        "compact": 1
+      },
+      "changed_clues": 0
     },
-    "estimated_solves_for_next_mix": {
-      "sports_fan": 5.096,
-      "entertainment_fan": 5.046,
-      "current_affairs_fan": 5.846
+    "forecasts_after": {
+      "sports_fan": {
+        "target": 0.8386,
+        "mean": 5.26591,
+        "stop": 0.65209,
+        "lost": 0.04451
+      },
+      "entertainment_fan": {
+        "target": 0.84756,
+        "mean": 5.23091,
+        "stop": 0.04441,
+        "lost": 0.0028
+      },
+      "current_affairs_fan": {
+        "target": 0.76779,
+        "mean": 6.02733,
+        "stop": 3e-05,
+        "lost": 0.0
+      }
     },
     "types": {
       "1D": "headline",
-      "2D": "entertainment",
-      "3A": "sports",
-      "4D": "current_affairs",
-      "5A": "headline",
-      "5D": "headline",
-      "6A": "headline",
-      "7A": "headline"
+      "2A": "headline",
+      "3D": "sports",
+      "4D": "headline",
+      "5A": "entertainment",
+      "6D": "current_affairs",
+      "7A": "current_affairs",
+      "8A": "headline"
     },
-    "cumulative_hits_over_attempts": {
-      "sports_fan": {
-        "headline": "12/12",
-        "sports": "4/4",
-        "entertainment": "0/4",
-        "current_affairs": "0/3"
+    "decision": "Largest coefficient change was readable (+0.35). Estimated direct clue risk moved from 23% to 15%. Replanning would replace 0 of eight clues.",
+    "training_controls": {
+      "learned": {
+        "sports_fan": 5,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 6
       },
-      "entertainment_fan": {
-        "headline": "12/12",
-        "sports": "0/4",
-        "entertainment": "4/4",
-        "current_affairs": "0/4"
+      "no_editor": {
+        "sports_fan": 7,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 6
       },
-      "current_affairs_fan": {
-        "headline": "12/12",
-        "sports": "0/4",
-        "entertainment": "0/4",
-        "current_affairs": "4/4"
+      "no_graph": {
+        "sports_fan": 7,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 6
+      },
+      "features_only": {
+        "sports_fan": 7,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 6
+      },
+      "bucket": {
+        "sports_fan": 5,
+        "entertainment_fan": 7,
+        "current_affairs_fan": 5
       }
     }
   },
@@ -207,67 +517,171 @@
     "round": 4,
     "date": "2026-12-17",
     "solved": {
-      "sports_fan": 5,
+      "sports_fan": 6,
       "entertainment_fan": 5,
-      "current_affairs_fan": 6
+      "current_affairs_fan": 5
     },
-    "before": {
-      "headline": 4,
-      "sports": 1,
-      "entertainment": 1,
-      "current_affairs": 2
-    },
-    "played": {
-      "headline": 4,
-      "sports": 1,
-      "entertainment": 1,
-      "current_affairs": 2
-    },
-    "after": {
-      "headline": 4,
-      "sports": 1,
-      "entertainment": 2,
-      "current_affairs": 1
-    },
-    "change": "entertainment 1 to 2, current_affairs 2 to 1",
-    "estimated_solves_for_previous_mix": {
-      "sports_fan": 5.049,
-      "entertainment_fan": 5.025,
-      "current_affairs_fan": 5.906
-    },
-    "estimated_solves_for_next_mix": {
-      "sports_fan": 5.049,
-      "entertainment_fan": 5.87,
-      "current_affairs_fan": 5.061
-    },
-    "types": {
-      "1D": "current_affairs",
-      "2D": "headline",
-      "3A": "headline",
-      "3D": "entertainment",
-      "4A": "current_affairs",
-      "5D": "headline",
-      "6A": "sports",
-      "7A": "headline"
-    },
-    "cumulative_hits_over_attempts": {
+    "mix": [
+      4,
+      2,
+      1,
+      1
+    ],
+    "forecasts": {
       "sports_fan": {
-        "headline": "16/16",
-        "sports": "5/5",
-        "entertainment": "0/5",
-        "current_affairs": "0/5"
+        "target": 0.77223,
+        "mean": 6.03129,
+        "stop": 0.06644,
+        "lost": 0.00788
       },
       "entertainment_fan": {
-        "headline": "16/16",
-        "sports": "0/5",
-        "entertainment": "5/5",
-        "current_affairs": "0/6"
+        "target": 0.78084,
+        "mean": 5.27618,
+        "stop": 0.06515,
+        "lost": 0.00931
       },
       "current_affairs_fan": {
-        "headline": "16/16",
-        "sports": "0/5",
-        "entertainment": "0/5",
-        "current_affairs": "6/6"
+        "target": 0.81102,
+        "mean": 5.22159,
+        "stop": 0.00039,
+        "lost": 3e-05
+      }
+    },
+    "styles": {
+      "direct": 6,
+      "indirect": 2
+    },
+    "changes": {
+      "readable": 0.1946,
+      "headline": 0.1818,
+      "prominence": 0.0948,
+      "indirect": -0.0906
+    },
+    "after": {
+      "observations": 95,
+      "coefficients": {
+        "intercept": -0.35682,
+        "readable": 2.09194,
+        "specialist": 1.87936,
+        "headline": 1.46487,
+        "other_title": -1.0274,
+        "length": -0.25651,
+        "prominence": 0.62371,
+        "competition": -0.48404,
+        "specificity": 0.16585,
+        "direct": -0.77902,
+        "indirect": -0.9402,
+        "affinity": 1.21366,
+        "degree": -0.10424,
+        "streak": -1.01404
+      },
+      "editorial_risk": {
+        "compact": {
+          "evidence": 4,
+          "failures": 0,
+          "risk": 0.1111
+        },
+        "direct": {
+          "evidence": 51,
+          "failures": 6,
+          "risk": 0.125
+        },
+        "indirect": {
+          "evidence": 6,
+          "failures": 1,
+          "risk": 0.1818
+        },
+        "question": {
+          "evidence": 10,
+          "failures": 0,
+          "risk": 0.0667
+        }
+      },
+      "recovery_coefficients": {
+        "any_letter": -2.59223,
+        "fraction": -0.02566,
+        "elimination": -0.06757,
+        "multiple": 0.48175
+      },
+      "recovery_opportunities": 31,
+      "rescued": {
+        "current_affairs_fan": 2
+      },
+      "missed_despite_access": {
+        "sports_fan": 2,
+        "entertainment_fan": 1,
+        "current_affairs_fan": 1
+      }
+    },
+    "same_day_replan": {
+      "mix": [
+        4,
+        2,
+        1,
+        1
+      ],
+      "styles": {
+        "direct": 6,
+        "indirect": 2
+      },
+      "changed_clues": 0
+    },
+    "forecasts_after": {
+      "sports_fan": {
+        "target": 0.81851,
+        "mean": 6.01363,
+        "stop": 0.0509,
+        "lost": 0.00522
+      },
+      "entertainment_fan": {
+        "target": 0.83455,
+        "mean": 5.19503,
+        "stop": 0.05064,
+        "lost": 0.00558
+      },
+      "current_affairs_fan": {
+        "target": 0.85148,
+        "mean": 5.16941,
+        "stop": 0.00018,
+        "lost": 1e-05
+      }
+    },
+    "types": {
+      "1D": "headline",
+      "2A": "sports",
+      "3D": "headline",
+      "4D": "entertainment",
+      "5A": "sports",
+      "6A": "headline",
+      "7D": "headline",
+      "8A": "current_affairs"
+    },
+    "decision": "Largest coefficient change was readable (+0.19). Estimated indirect clue risk moved from 22% to 18%. Replanning would replace 0 of eight clues.",
+    "training_controls": {
+      "learned": {
+        "sports_fan": 6,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 5
+      },
+      "no_editor": {
+        "sports_fan": 6,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 5
+      },
+      "no_graph": {
+        "sports_fan": 6,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 6
+      },
+      "features_only": {
+        "sports_fan": 6,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 6
+      },
+      "bucket": {
+        "sports_fan": 6,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 5
       }
     }
   },
@@ -279,63 +693,170 @@
       "entertainment_fan": 6,
       "current_affairs_fan": 5
     },
-    "before": {
-      "headline": 4,
-      "sports": 1,
-      "entertainment": 2,
-      "current_affairs": 1
+    "mix": [
+      4,
+      1,
+      2,
+      1
+    ],
+    "forecasts": {
+      "sports_fan": {
+        "target": 0.90654,
+        "mean": 5.30065,
+        "stop": 0.67346,
+        "lost": 0.02074
+      },
+      "entertainment_fan": {
+        "target": 0.80277,
+        "mean": 6.02499,
+        "stop": 0.00421,
+        "lost": 0.00033
+      },
+      "current_affairs_fan": {
+        "target": 0.8891,
+        "mean": 5.12403,
+        "stop": 7e-05,
+        "lost": 0.0
+      }
     },
-    "played": {
-      "headline": 4,
-      "sports": 1,
-      "entertainment": 2,
-      "current_affairs": 1
+    "styles": {
+      "direct": 5,
+      "question": 2,
+      "indirect": 1
+    },
+    "changes": {
+      "indirect": -0.4561,
+      "specialist": -0.2466,
+      "degree": -0.2227,
+      "prominence": 0.1806
     },
     "after": {
-      "headline": 4,
-      "sports": 2,
-      "entertainment": 1,
-      "current_affairs": 1
+      "observations": 119,
+      "coefficients": {
+        "intercept": -0.4952,
+        "readable": 2.08478,
+        "specialist": 1.63276,
+        "headline": 1.50232,
+        "other_title": -0.87066,
+        "length": -0.41246,
+        "prominence": 0.80433,
+        "competition": -0.58533,
+        "specificity": 0.16498,
+        "direct": -0.70415,
+        "indirect": -1.39632,
+        "affinity": 1.38908,
+        "degree": -0.32693,
+        "streak": -1.04702
+      },
+      "editorial_risk": {
+        "compact": {
+          "evidence": 4,
+          "failures": 0,
+          "risk": 0.1111
+        },
+        "direct": {
+          "evidence": 61,
+          "failures": 7,
+          "risk": 0.1212
+        },
+        "indirect": {
+          "evidence": 7,
+          "failures": 1,
+          "risk": 0.1667
+        },
+        "question": {
+          "evidence": 16,
+          "failures": 0,
+          "risk": 0.0476
+        }
+      },
+      "recovery_coefficients": {
+        "any_letter": -2.63207,
+        "fraction": 0.01704,
+        "elimination": 0.00417,
+        "multiple": 0.58207
+      },
+      "recovery_opportunities": 39,
+      "rescued": {
+        "current_affairs_fan": 2,
+        "entertainment_fan": 1
+      },
+      "missed_despite_access": {
+        "sports_fan": 2,
+        "entertainment_fan": 1,
+        "current_affairs_fan": 1
+      }
     },
-    "change": "sports 1 to 2, entertainment 2 to 1",
-    "estimated_solves_for_previous_mix": {
-      "sports_fan": 5.03,
-      "entertainment_fan": 5.914,
-      "current_affairs_fan": 5.039
+    "same_day_replan": {
+      "mix": [
+        4,
+        1,
+        2,
+        1
+      ],
+      "styles": {
+        "direct": 5,
+        "question": 2,
+        "indirect": 1
+      },
+      "changed_clues": 0
     },
-    "estimated_solves_for_next_mix": {
-      "sports_fan": 5.896,
-      "entertainment_fan": 5.048,
-      "current_affairs_fan": 5.048
+    "forecasts_after": {
+      "sports_fan": {
+        "target": 0.9026,
+        "mean": 5.32861,
+        "stop": 0.65191,
+        "lost": 0.0196
+      },
+      "entertainment_fan": {
+        "target": 0.79994,
+        "mean": 5.9035,
+        "stop": 0.01294,
+        "lost": 0.00104
+      },
+      "current_affairs_fan": {
+        "target": 0.8734,
+        "mean": 5.10448,
+        "stop": 0.00012,
+        "lost": 1e-05
+      }
     },
     "types": {
       "1D": "headline",
-      "2A": "entertainment",
+      "2D": "headline",
       "3D": "headline",
-      "4D": "headline",
-      "5A": "headline",
-      "6D": "current_affairs",
-      "7A": "sports",
-      "8A": "entertainment"
+      "4A": "entertainment",
+      "5D": "entertainment",
+      "6A": "sports",
+      "7A": "current_affairs",
+      "8A": "headline"
     },
-    "cumulative_hits_over_attempts": {
-      "sports_fan": {
-        "headline": "20/20",
-        "sports": "6/6",
-        "entertainment": "0/7",
-        "current_affairs": "0/6"
+    "decision": "Largest coefficient change was indirect (-0.46). Estimated question clue risk moved from 7% to 5%. Replanning would replace 0 of eight clues.",
+    "training_controls": {
+      "learned": {
+        "sports_fan": 5,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 5
       },
-      "entertainment_fan": {
-        "headline": "20/20",
-        "sports": "0/6",
-        "entertainment": "7/7",
-        "current_affairs": "0/7"
+      "no_editor": {
+        "sports_fan": 5,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 5
       },
-      "current_affairs_fan": {
-        "headline": "20/20",
-        "sports": "0/6",
-        "entertainment": "0/7",
-        "current_affairs": "7/7"
+      "no_graph": {
+        "sports_fan": 6,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 5
+      },
+      "features_only": {
+        "sports_fan": 6,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 5
+      },
+      "bucket": {
+        "sports_fan": 6,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 5
       }
     }
   }

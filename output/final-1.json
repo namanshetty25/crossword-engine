@@ -1,128 +1,128 @@
 {
   "puzzle_id": "final-1",
-  "news_date": "2026-12-23",
+  "news_date": "2026-12-28",
   "grid": [
-    "###T#S###",
-    "SHARMA###",
-    "O##U#R#B#",
-    "N##M#I#A#",
-    "S##PANEL#",
-    "####P##A#",
-    "####P##J#",
-    "##MALINI#",
-    "####E####"
+    "####K####",
+    "##HEAD###",
+    "##E#U##N#",
+    "##GANDHI#",
+    "##S####A#",
+    "CHESS####",
+    "##T#I####",
+    "JOHAR####",
+    "#########"
   ],
   "words": [
     {
       "id": "1D",
       "direction": "down",
       "row": 1,
-      "col": 4,
-      "answer": "TRUMP",
-      "clue": "US President Donald ___",
-      "topic": "current_affairs",
+      "col": 5,
+      "answer": "KAUN",
+      "clue": "The K in KBC",
+      "topic": "entertainment",
       "source": {
-        "title": "Nvidia H-1B filings reveal software engineer salaries of up to Rs 3.9 crore: Report",
-        "url": "https://indianexpress.com/article/world/us-news/nvidia-h1b-filings-software-engineer-salaries-11018441/",
-        "published_date": "2026-12-23"
+        "title": "KBC 18 completes 100 episodes, Amitabh Bachchan puzzled by celebrations: ‘Why the cake?",
+        "url": "https://indianexpress.com/article/entertainment/television/kaun-banega-crorepati-18-completes-100-episodes-amitabh-bachchan-puzzled-by-celebrations-11024438/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 3,
+      "answer": "HEAD",
+      "clue": "Australia opener Travis ___",
+      "topic": "sports",
+      "source": {
+        "title": "PSL and IPL can co-exist, says Multan Sultans owner",
+        "url": "https://indianexpress.com/article/sports/cricket/psl-ipl-co-exist-multan-sultans-owner-gohar-shah-11024540/",
+        "published_date": "2026-12-28"
       }
     },
     {
       "id": "2D",
       "direction": "down",
-      "row": 1,
-      "col": 6,
-      "answer": "SARIN",
-      "clue": "Nihal ___’s wild two weeks after passport theft",
-      "topic": "sports",
-      "source": {
-        "title": "‘No clue how I won vs Hans Niemann’: Nihal Sarin’s wild two weeks after passport theft",
-        "url": "https://indianexpress.com/article/sports/chess/how-won-hans-niemann-nihal-sarin-wild-2-weeks-passport-theft-11018437/",
-        "published_date": "2026-12-23"
-      }
-    },
-    {
-      "id": "3A",
-      "direction": "across",
       "row": 2,
-      "col": 1,
-      "answer": "SHARMA",
-      "clue": "Swashbuckling India opener Abhishek ___",
-      "topic": "sports",
+      "col": 3,
+      "answer": "HEGSETH",
+      "clue": "Who said US F-35 fighter jets conducted the strikes, led by the military's Southern Command?",
+      "topic": "current_affairs",
       "source": {
-        "title": "I’ll be there as an elder brother: Abhishek on chat with Sooryavanshi in Rajkot",
-        "url": "https://indianexpress.com/article/sports/cricket/abhishek-sharma-chat-vaibhav-sooryavanshi-india-home-debut-11018309/",
-        "published_date": "2026-12-23"
+        "title": "‘We’re not finished’: Trump warns Cuba against striking back",
+        "url": "https://indianexpress.com/article/world/us-precision-strikes-cuba-havana-donald-trump-f35-drones-diaz-canel-11024553/",
+        "published_date": "2026-12-28"
       }
     },
     {
       "id": "3D",
       "direction": "down",
-      "row": 2,
-      "col": 1,
-      "answer": "SONS",
-      "clue": "Tata ___ Chairman Chandrasekaran asks employees to brace for prolonged volatility",
-      "topic": "current_affairs",
+      "row": 3,
+      "col": 8,
+      "answer": "NIA",
+      "clue": "Jayasurya, Ritika Singh go off-book as ___ officers in new actioner",
+      "topic": "entertainment",
       "source": {
-        "title": "Tata Sons Chairman Chandrasekaran asks employees to brace for prolonged volatility",
-        "url": "https://indianexpress.com/article/business/tata-sons-n-chandrasekaran-new-year-ai-revenue-volatility-manufacturing-jobs-11018512/",
-        "published_date": "2026-12-23"
+        "title": "Operation Tral trailer: Jayasurya, Ritika Singh go off-book as NIA officers in new actioner",
+        "url": "https://indianexpress.com/article/entertainment/malayalam/operation-tral-trailer-jayasurya-ritika-singh-go-off-book-as-nia-officers-in-new-actioner-11024555/",
+        "published_date": "2026-12-28"
       }
     },
     {
-      "id": "4D",
-      "direction": "down",
-      "row": 3,
-      "col": 8,
-      "answer": "BALAJI",
-      "clue": "The show appeared on the Alt ___ app",
-      "topic": "entertainment",
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 3,
+      "answer": "GANDHI",
+      "clue": "Sparks fly in Lok Sabha over Rahul ___’s ‘Adivasi vs Vanvasi’ barbs, Rijiju hits back",
+      "topic": "current_affairs",
       "source": {
-        "title": "Lock Upp 2 announces release date with a new promo after Govinda joins Alliance 2. Watch",
-        "url": "https://indianexpress.com/article/entertainment/television/lock-upp-2-release-date-new-promo-after-govinda-alliance-2-watch-11018114/",
-        "published_date": "2026-12-23"
+        "title": "Sparks fly in Lok Sabha over Rahul Gandhi’s ‘Adivasi vs Vanvasi’ barbs, Rijiju hits back",
+        "url": "https://indianexpress.com/article/political-pulse/rahul-gandhi-adivasi-vs-vanvasi-remark-sparks-lok-sabha-uproar-and-opposition-walkout-tribal-rights-debate-11024599/",
+        "published_date": "2026-12-28"
       }
     },
     {
       "id": "5A",
       "direction": "across",
-      "row": 5,
-      "col": 4,
-      "answer": "PANEL",
-      "clue": "The P in CDP",
+      "row": 6,
+      "col": 1,
+      "answer": "CHESS",
+      "clue": "Kazakhstan’s capital Astana announced as 2030 ___ Olympiad host",
       "topic": "sports",
       "source": {
-        "title": "How did being dropped from England’s Test squad save Brydon Carse from a suspension?",
-        "url": "https://indianexpress.com/article/sports/cricket/brydon-carse-reprimanded-avoids-ban-fine-derby-nightclub-incident-11018581/",
-        "published_date": "2026-12-23"
+        "title": "Kazakhstan’s capital Astana announced as 2030 Chess Olympiad host",
+        "url": "https://indianexpress.com/article/sports/chess/2030-chess-olympiad-host-announced-kazakhstan-astana-11024315/",
+        "published_date": "2026-12-28"
       }
     },
     {
       "id": "6D",
       "direction": "down",
-      "row": 5,
+      "row": 6,
       "col": 5,
-      "answer": "APPLE",
-      "clue": "What warns iPhone users of security flaw exploited in ‘sophisticated attack’?",
+      "answer": "SIR",
+      "clue": "The S in SDTT",
       "topic": "current_affairs",
       "source": {
-        "title": "Apple warns iPhone users of security flaw exploited in ‘sophisticated attack’: What to know",
-        "url": "https://indianexpress.com/article/technology/tech-news-technology/apple-iphone-users-security-flaw-exploited-cyber-attack-what-to-know-11018321/",
-        "published_date": "2026-12-23"
+        "title": "End power struggle by January 15 or face action: Ultimatum to Tata Trusts",
+        "url": "https://indianexpress.com/article/business/maharashtra-charity-commissioner-ultimatum-tata-trusts-srtt-sdtt-january-15-settlement-11024582/",
+        "published_date": "2026-12-28"
       }
     },
     {
       "id": "7A",
       "direction": "across",
       "row": 8,
-      "col": 3,
-      "answer": "MALINI",
-      "clue": "When Hema ___ rescued a tied-up Amitabh Bachchan, Jeetendra",
+      "col": 1,
+      "answer": "JOHAR",
+      "clue": "Karan ___ reacts to Rannvijay’s choice",
       "topic": "entertainment",
       "source": {
-        "title": "When Hema Malini rescued a tied-up Amitabh Bachchan, Jeetendra: ‘Our films flopped so…’",
-        "url": "https://indianexpress.com/article/entertainment/bollywood/hema-malini-rescued-a-tied-up-amitabh-bachchan-jeetendra-our-films-flopped-she-was-a-success-11018159/",
-        "published_date": "2026-12-23"
+        "title": "‘Best Koffee episode was with Kangana Ranaut’: Karan Johar reacts to Rannvijay’s choice",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/best-koffee-episode-was-with-kangana-ranaut-karan-johar-reacts-to-rannvijays-choice-11024053/",
+        "published_date": "2026-12-28"
       }
     }
   ],
@@ -131,74 +131,74 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "3D",
-          "guess": "SONS"
+          "word": "5A",
+          "guess": "CHESS"
+        },
+        {
+          "word": "4A",
+          "guess": "GANDHI"
         },
         {
           "word": "7A",
-          "guess": "MALINI"
+          "guess": "JOHAR"
         },
         {
-          "word": "2D",
-          "guess": "SARIN"
+          "word": "2A",
+          "guess": "HEAD"
         },
         {
-          "word": "3A",
-          "guess": "SHARMA"
-        },
-        {
-          "word": "6D",
-          "guess": "APPLE"
-        },
-        {
-          "word": "5A",
-          "guess": "PANEL"
+          "word": "3D",
+          "guess": "NIA"
         },
         {
           "word": "1D",
           "guess": ""
         },
         {
-          "word": "4D",
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
           "guess": ""
         }
       ],
-      "gave_up": false,
-      "words_solved": 6
+      "gave_up": true,
+      "words_solved": 5
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "3D",
-          "guess": "SONS"
-        },
-        {
-          "word": "4D",
-          "guess": "BALAJI"
-        },
-        {
           "word": "7A",
-          "guess": "MALINI"
+          "guess": "JOHAR"
         },
         {
-          "word": "2D",
-          "guess": "SARIN"
-        },
-        {
-          "word": "6D",
-          "guess": "APPLE"
-        },
-        {
-          "word": "1D",
-          "guess": ""
-        },
-        {
-          "word": "3A",
-          "guess": ""
+          "word": "4A",
+          "guess": "GANDHI"
         },
         {
           "word": "5A",
+          "guess": "CHESS"
+        },
+        {
+          "word": "3D",
+          "guess": "NIA"
+        },
+        {
+          "word": "1D",
+          "guess": "KAUN"
+        },
+        {
+          "word": "2D",
+          "guess": "VIGNESH"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
           "guess": ""
         }
       ],
@@ -209,40 +209,40 @@
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "3D",
-          "guess": "SONS"
-        },
-        {
-          "word": "7A",
-          "guess": "MALINI"
-        },
-        {
-          "word": "2D",
-          "guess": "SARIN"
-        },
-        {
-          "word": "6D",
-          "guess": "APPLE"
-        },
-        {
-          "word": "1D",
-          "guess": "TRUMP"
-        },
-        {
-          "word": "3A",
-          "guess": ""
-        },
-        {
-          "word": "4D",
-          "guess": ""
+          "word": "4A",
+          "guess": "GANDHI"
         },
         {
           "word": "5A",
+          "guess": "CHESS"
+        },
+        {
+          "word": "2D",
+          "guess": "HEGSETH"
+        },
+        {
+          "word": "7A",
+          "guess": "JOHAR"
+        },
+        {
+          "word": "3D",
+          "guess": "NIA"
+        },
+        {
+          "word": "6D",
+          "guess": "SIR"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
           "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 5
+      "words_solved": 6
     }
   ]
 }

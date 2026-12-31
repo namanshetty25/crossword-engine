@@ -1,13 +1,17 @@
 import hashlib
 import json
-from pathlib import Path
 import re
 import unittest
+from pathlib import Path
 
 from check_puzzle import check
-from crossword.creator import Creator, KINDS
-from engine import evaluate, load, scores
-from crossword.player import LIMITS, Slot, play, reader, reading, index_text
+from crossword.creator import KINDS, Creator
+from crossword.editor import catalogue
+from crossword.learning import Policy
+from crossword.planner import menu
+from crossword.player import LIMITS, Slot, index_text, play, reader, reading
+from crossword.semantic import signatures
+from engine import evaluate, evidence, load, prediction, scores
 
 
 def read(path):
@@ -86,7 +90,7 @@ class ExperimentTests(unittest.TestCase):
         manifest = {a["url"]: a for a in read("data/sources.json")}
         days = sorted(Path("data/snapshot").glob("*.json.gz"))
         self.assertEqual(len(days), 8)
-        creator = Creator()
+        creator = Policy()
         log = read("output/improvement_log.json")
         comparison = read("output/comparison.json")
         self.assertEqual((len(log), len(comparison)), (5, 3))
@@ -98,7 +102,7 @@ class ExperimentTests(unittest.TestCase):
                 self.assertEqual(manifest[a["url"]]["topic"], a["topic"])
                 self.assertNotIn(a["url"], used)
                 used.add(a["url"])
-            pid = f"round-{i+1}" if i < 5 else f"final-{i-4}"
+            pid = f"round-{i + 1}" if i < 5 else f"final-{i - 4}"
             directory = "output/training" if i < 5 else "output"
             puzzle = read(f"{directory}/{pid}.json")
             self.assertEqual(check(puzzle), [])
@@ -108,33 +112,45 @@ class ExperimentTests(unittest.TestCase):
             self.assertEqual(len({w["source"]["url"] for w in puzzle["words"]}), 8)
             self.assertEqual(len({a.rstrip("S") for a in answers}), 8)
             types = {}
+            options = catalogue(news)
+            vectors = signatures(Path("data/semantic", day.name))
+            candidates = menu(news, 0)
+            selected = creator.select(candidates)
+            self.assertEqual(selected.words, puzzle["words"])
+            self.assertEqual(selected.grid, puzzle["grid"])
+            record = read(f"output/traces/{pid}.json")
+            self.assertEqual(record["evidence"], evidence(selected))
             for w in puzzle["words"]:
                 self.assertFalse(answers & set(re.findall("[A-Z]+", w["clue"].upper())))
                 row = next(a for a in news if a["url"] == w["source"]["url"])
                 self.assertEqual(w["source"], {k: row[k] for k in w["source"]})
                 self.assertEqual(w["topic"], row["topic"])
-                opt = next(
-                    o
-                    for o in row["options"]
-                    if o["answer"] == w["answer"] and o["clue"] == w["clue"]
-                )
+                opt = next(o for o in row["options"] if o["answer"] == w["answer"])
                 self.assertIn(w["answer"], opt["evidence"].upper())
+                self.assertIn(
+                    w["clue"], [x.text for x in options[row["url"], w["answer"]]]
+                )
                 types[w["id"]] = "headline" if opt["headline"] else w["topic"]
             expected = puzzle["plays"]
-            key = evaluate(puzzle, news)
+            trace = {}
+            evaluate(puzzle, news, vectors, trace=trace)
+            self.assertEqual(record["attempts"], trace)
             self.assertEqual(expected, puzzle["plays"])
             if i < 5:
-                self.assertEqual(log[i]["before"], dict(zip(KINDS, creator.plan())))
+                self.assertEqual(log[i]["forecasts"], prediction(creator, selected))
                 self.assertEqual(log[i]["solved"], scores(puzzle))
                 self.assertEqual(log[i]["types"], types)
-                creator.update(types, expected, key)
-                self.assertEqual(log[i]["after"], dict(zip(KINDS, creator.plan())))
+                creator.update(selected, trace)
+                self.assertEqual(log[i]["after"], creator.state())
             else:
                 self.assertEqual(comparison[i - 5]["learned"], scores(puzzle))
         self.assertEqual(used, set(manifest))
 
     @unittest.skipUnless(
-        Path("cache/news/2026-12-14.json").exists(),
+        all(
+            Path("cache/news", d.stem).exists()
+            for d in Path("data/snapshot").glob("*.json.gz")
+        ),
         "Optional publisher downloads absent",
     )
     def test_original_evidence(self):

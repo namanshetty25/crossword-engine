@@ -1,7 +1,7 @@
 """Export a stand-alone playable page, without network calls or a server."""
 
-from pathlib import Path
 import json
+from pathlib import Path
 
 PAGE = """<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -35,15 +35,93 @@ footer{margin-top:28px;border-top:1px solid #9bb0a7;padding-top:12px;flex-wrap:w
 details{margin-top:18px;font-size:14px}a{color:#146150}li{margin-bottom:8px}
 button:focus-visible,summary:focus-visible{outline:3px solid #b67100;outline-offset:-3px}
 @media(max-width:780px){main{max-width:540px;padding:16px}section{display:block}#active{display:block}#clues{margin-top:14px}.meta{margin:12px 0}header{justify-content:center}.cell input{font-size:clamp(18px,5vw,26px)}.actions button{padding:8px 10px}.clue{font-size:17px}}
+
+.views{display:flex;gap:18px}.views button{border-bottom:1px dotted;font-weight:700}.views button:hover{color:#000}
+@media(max-width:660px){.meta{flex-wrap:wrap}.views{order:3;width:100%}.views button{padding:4px 0}}
+dialog{padding:24px;width:min(810px,96vw);max-width:96vw;max-height:94dvh;border:none;border-radius:14px;background:#f9f7ef;color:#152f2c}
+dialog::backdrop{background:#0e2d29aa}dialog h2{border:0;margin:0;font-size:30px}
+.bar,.row,.legend{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.row{border-bottom:1px solid #b4ccc2;padding:8px 0;font-size:14px}
+.row b{font:600 17px monospace;letter-spacing:1px}
+.filters{margin:14px 0 22px;justify-content:flex-start}
+select{font:600 14px system-ui;padding:8px;border:1px solid #466c5c;background:#fffefa;border-radius:6px;color:inherit;max-width:53%}
+#columns{display:grid;grid-template-columns:40% 1fr;gap:28px}
+#mini{display:grid;grid-template-columns:repeat(9,1fr);gap:1px;background:#172f30;border:2px solid #172f30}
+#mini div{aspect-ratio:1;display:grid;place-items:center;font:bold 17px Arial}
+#mini .empty{background:#fffefa}#mini .known,.hit{background:#b2e0d5}#mini .focus{background:#ffd270}
+.legend,.small{font-size:13px;color:#376457;margin-top:8px}.legend span+span{color:#8c5700}
+.small{font-weight:700;margin:0;text-transform:uppercase;letter-spacing:.05em}
+h3{font:23px/1.25 Georgia;margin:12px 0}#why{font-size:14px;margin:10px 0}
+#track{display:grid;grid-template-columns:repeat(8,1fr);gap:5px;margin:24px 0 14px}
+#track button{padding:8px 0;font-weight:bold;border-radius:5px;font-size:14px}
+#track button[aria-current=true]{outline:2px solid;outline-offset:1px}
+.blank{background:#e8e5dc}.wrong{background:#fac2ae}
+#rounds{display:flex;gap:4px;margin:16px 0 20px}
+#rounds button{flex:1;font-size:14px;font-weight:650;padding:10px 0;border-radius:5px;background:#e5eae0}
+#rounds button[aria-pressed=true]{background:#134c40;color:white}
+#training table{width:100%;border-collapse:collapse;font-size:14px}
+#training td,#training th{padding:9px 0;border-bottom:1px solid #b4ccc2;text-align:right}
+#training th:first-child,#training td:first-child{text-align:left}
+#training td span{display:inline-block;border-radius:5px;padding:3px 8px;font-weight:700}
+#training p{margin:9px 0;font-size:15px}#training h3{margin:18px 0 6px}
+#training .note{font-size:13px;color:#376457}
+#distribution{display:flex;gap:4px;margin:12px 0}
+#distribution span{flex:1;background:#dadfd6;text-align:center;font:700 13px system-ui;border-radius:3px;padding:8px 0}
+#distribution .headline{background:#134c40;color:white}
+@media(max-width:500px){#training td,#training th{font-size:12px}#training p{font-size:14px}#rounds button{font-size:12px}#rounds{margin-bottom:12px}}
+#impact{font-weight:650;margin:0}button:disabled{opacity:.4;cursor:default}
+@media(max-width:700px){dialog{padding:16px}dialog h2{font-size:22px}#columns{display:block}#mini{width:min(55vw,220px);margin:auto}#mini div{font-size:13px}.filters{margin:8px 0 12px}select{font-size:12px;min-width:0;padding:6px}#columns .legend{display:none}.small{margin-top:12px}h3{font-size:18px;margin:6px 0}.row{padding:5px 0}#track{margin-top:14px}#impact{font-size:14px}}
 </style></head><body><main>
 <header><h1>The Daily <i>Crossing</i></h1><nav aria-label="Choose edition"></nav></header>
-<div class="meta"><span id="edition"></span><span id="progress"></span></div>
+<div class="meta"><span id="edition"></span><div class="views"><button id="learn">Creator log ↗</button><button id="review">Reader replay ↗</button></div><span id="progress"></span></div>
 <section><div><div id="board" aria-label="Crossword"></div><div id="active"></div>
 <div class="actions"><button id="check">Check</button><button id="reveal">Reveal word</button><button id="clear">Clear grid</button></div>
 <div role="status" id="status"></div></div><div id="clues"></div></section>
 <details><summary>Answers, news sources and player scores</summary><p id="scores"></p><ol id="sources"></ol></details>
 <footer><span>Reporting by The Indian Express</span><span>Crossword engine by Naman V Shetty</span></footer>
-</main><script>
+</main>
+<dialog id="training" aria-labelledby="training-title">
+ <div class="bar"><h2 id="training-title">What the creator learned</h2><button id="done">Close ×</button></div>
+ <div id="rounds" aria-label="Training rounds"></div>
+ <div aria-live="polite">
+  <div class="bar small"><span id="trained"></span><span id="observed"></span></div>
+  <h3 id="picked"></h3>
+  <div id="distribution" aria-hidden="true"></div>
+  <p class="note">H = headline · S = sports · E = entertainment · C = current affairs</p>
+  <table><thead><tr><th>Reader</th><th>Forecast</th><th>Solved</th><th>Revised forecast</th></tr></thead><tbody id="predictions"></tbody></table>
+  <p class="note">Forecasts show the expected number of solves for this puzzle before and after the update. The target is five or six.</p>
+  <h3>What changed</h3>
+  <p id="delta"></p>
+  <p id="replan"></p>
+  <p id="following"></p>
+  <p class="note">The creator reconsidered the same choices to measure the effect of the update. It never played the alternate puzzle.</p>
+ </div>
+</dialog>
+<dialog id="replay" aria-labelledby="replay-title">
+ <div class="bar"><h2 id="replay-title">How the reader solved it</h2><button id="close">Close ×</button></div>
+ <div class="bar filters">
+  <select id="day" aria-label="Edition"></select>
+  <select id="persona" aria-label="Reader"><option value="sports_fan">Sports fan</option><option value="entertainment_fan">Entertainment fan</option><option value="current_affairs_fan">Current affairs fan</option></select>
+ </div>
+ <div id="columns">
+  <div><div id="mini" role="img" aria-label="Confirmed answers and current slot"></div>
+   <div class="legend"><span>■ Earlier solves</span><span>■ Current clue</span></div>
+  </div>
+  <div id="details" aria-live="polite">
+   <div class="bar small"><span id="turn"></span><span id="outcome"></span></div>
+   <h3 id="question"></h3>
+   <div class="row"><span>Before crossings</span><b id="before"></b></div>
+   <div class="row"><span>Known letters</span><b id="pattern"></b></div>
+   <div class="row"><span>Submitted</span><b id="guess"></b></div>
+   <p id="why"></p>
+   <div class="actions"><button id="next">Next →</button><button id="prev">← Back</button><button id="rescue">Find a rescue</button></div>
+  </div>
+ </div>
+ <div id="track" aria-label="Attempts"></div>
+ <p id="impact"></p>
+ <p class="legend">The grid shows confirmed letters just before the attempt. The comparison replays the whole puzzle with letter sharing disabled.</p>
+</dialog>
+<script>
 const editions=__DATA__;
 const $=id=>document.getElementById(id);
 const states=editions.map(()=>Array(81).fill(''));
@@ -103,11 +181,92 @@ function selectCell(i,toggle){
  const chosen=toggle&&choices.length>1?choices.find(w=>w!==active):choices.find(w=>w===active)||choices[0];
  choose(chosen,i);
 }
+const traces=__TRACES__, comparisons=__COMPARISON__;
+const displayDate=(p,full)=>new Date(p.news_date+'T00:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:full?'long':'short',year:full?'numeric':undefined,timeZone:'UTC'});
+const training=__TRAINING__;
+const signals={specialist:'reading the full article',readable:'access to the fact',direct:'a direct clue',indirect:'an indirect clue',headline:'a headline answer',other_title:'a mention in another headline',affinity:'overlap with the headline',length:'word length',competition:'competing words',specificity:'clue detail',degree:'number of crossings',prominence:'frequency in the news',streak:'consecutive misses',intercept:'the starting estimate'};
+function showRound(i){
+ const r=training[i],next=training[i+1],alt=r.same_day_replan;
+ Array.from($('rounds').children,(b,k)=>b.setAttribute('aria-pressed',String(k===i)));
+ $('trained').textContent=displayDate({news_date:r.date},true);
+ $('observed').textContent=r.after.observations+' attempts so far';
+ const mixLabel=m=>m[0]+' headline '+(m[0]===1?'clue':'clues')+' and '+(8-m[0])+' article '+(m[0]===7?'detail':'details');
+ $('picked').textContent=mixLabel(r.mix);
+ $('distribution').replaceChildren();
+ r.mix.forEach((n,k)=>{for(let j=0;j<n;j++){
+   const tag=document.createElement('span');tag.textContent='HSEC'[k];if(!k)tag.className='headline';$('distribution').append(tag);
+ }});
+ $('predictions').replaceChildren();
+ for(const [p,hits] of Object.entries(r.solved)){
+  const row=$('predictions').insertRow();
+  row.insertCell().textContent={sports_fan:'Sports',entertainment_fan:'Entertainment',current_affairs_fan:'Current affairs'}[p];
+  row.insertCell().textContent=r.forecasts[p].mean.toFixed(2);
+  const score=document.createElement('span');score.textContent=hits;score.className=hits>=5&&hits<=6?'hit':'wrong';
+  row.insertCell().append(score);
+  row.insertCell().textContent=r.forecasts_after[p].mean.toFixed(2);
+ }
+ const [feature,change]=Object.entries(r.changes)[0];
+ const before=training[i-1]?.after.editorial_risk||{};
+ const risks=Object.entries(r.after.editorial_risk).map(([style,v])=>({style,old:before[style]?.risk??0.2,now:v.risk}));
+ const lead=risks.sort((a,b)=>Math.abs(b.now-b.old)-Math.abs(a.now-a.old))[0];
+ const percent=x=>Math.round(100*x)+'%';
+ $('delta').textContent='The largest shift was in the weight for '+(signals[feature]||feature)+' ('+(change>0?'+':'')+change.toFixed(2)+').'+(lead?' Estimated risk for the '+lead.style+' style moved from '+percent(lead.old)+' to '+percent(lead.now)+'.':'');
+ $('replan').textContent=alt.changed_clues?'With the same news, the updated creator would change '+alt.changed_clues+' of eight clues and choose '+mixLabel(alt.mix)+'.':'The updated creator would keep all eight clues on this date.';
+ $('following').textContent=next?'The next day it chose '+mixLabel(next.mix)+'.':'Training ended here. The creator chose all three final puzzles before the first reader played.';
+}
+training.forEach((r,i)=>{const b=document.createElement('button');b.textContent='Round '+r.round;b.onclick=()=>showRound(i);$('rounds').append(b)});
+$('learn').onclick=()=>{showRound(0);$('training').showModal()};
+$('done').onclick=()=>$('training').close();
+let step=0;
+function replayTurn(){
+ const n=Number($('day').value),person=$('persona').value,edition=editions[n];
+ const attempts=traces[n].attempts[person],current=attempts[step];
+ const entry=attempt=>edition.words.find(w=>w.id===attempt.word);
+ const known={},slot=cells(entry(current));
+ for(const a of attempts.slice(0,step))if(a.outcome==='hit')cells(entry(a)).forEach((i,k)=>known[i]=a.guess[k]);
+ $('mini').replaceChildren();
+ Array.from(edition.grid.join('')).forEach((letter,i)=>{
+  const box=document.createElement('div');
+  if(letter!=='#')box.className=slot.includes(i)?'focus':known[i]?'known':'empty';
+  box.textContent=known[i]||'';$('mini').append(box);
+ });
+ $('turn').textContent='Attempt '+(step+1)+' / '+attempts.length+'   ·   '+current.word;
+ $('question').textContent=entry(current).clue;
+ $('outcome').textContent={hit:'Solved',wrong:'Miss',blank:'Passed'}[current.outcome];
+ $('before').textContent=current.unassisted||'No guess';
+ $('pattern').textContent=current.mask.replaceAll('.','·');
+ $('guess').textContent=current.guess||'No guess';
+ const rescued=current.outcome==='hit'&&current.unassisted!==current.guess;
+ const helpers=attempts.slice(0,step).filter(a=>a.outcome==='hit'&&cells(entry(a)).some(i=>slot.includes(i))).map(a=>a.word);
+ const change=current.unassisted!==current.guess;
+ $('why').textContent=rescued?'Letters from '+helpers.join(' and ')+' unlocked this answer.':change?'The confirmed letters changed the guess, but the reader still missed.':current.outcome==='hit'?'The reader already had enough evidence without crossing letters.':current.outcome==='blank'?'No candidate cleared both the evidence and the tie checks.':'The highest-ranked candidate was incorrect.';
+ $('prev').disabled=step===0;$('next').disabled=step===attempts.length-1;
+ $('track').replaceChildren();
+ attempts.forEach((a,i)=>{
+   const b=document.createElement('button');b.textContent=a.word;b.className=a.outcome;
+   b.setAttribute('aria-current',String(step===i));b.onclick=()=>{step=i;replayTurn()};$('track').append(b);
+ });
+ const result=comparisons[n];
+ $('impact').textContent='Full game   '+result.learned[person]+'/8 with crossings    ·    '+result.no_letters[person]+'/8 without crossings';
+}
+editions.forEach((e,i)=>$('day').add(new Option(displayDate(e,true),String(i))));
+$('review').onclick=()=>{$('day').value=String(editions.indexOf(puzzle));step=0;replayTurn();$('replay').showModal()};
+$('persona').onchange=$('day').onchange=()=>{step=0;replayTurn()};
+$('next').onclick=()=>{step++;replayTurn()};
+$('prev').onclick=()=>{step--;replayTurn()};
+$('close').onclick=()=>$('replay').close();
+const recoveries=traces.flatMap((t,i)=>Object.entries(t.attempts).flatMap(([p,list])=>list.map((a,k)=>({i,p,k,a})).filter(x=>x.a.outcome==='hit'&&x.a.unassisted!==x.a.guess)));
+$('rescue').disabled=!recoveries.length;
+$('rescue').onclick=()=>{
+ const n=recoveries.findIndex(x=>x.i===Number($('day').value)&&x.p===$('persona').value&&x.k===step);
+ const hit=recoveries[(n+1)%recoveries.length];$('day').value=String(hit.i);$('persona').value=hit.p;step=hit.k;replayTurn();
+};
+
 function load(n){
  puzzle=editions[n];values=states[n];inputs=[];buttons={};active=null;pos=-1;
  words=['across','down'].flatMap(dir=>puzzle.words.filter(w=>w.direction===dir));
  Array.from(document.querySelectorAll('nav button')).forEach((b,k)=>b.setAttribute('aria-pressed',String(k===n)));
- $('edition').textContent='Edition 0'+(n+1)+'  /  '+puzzle.news_date.slice(-2)+' December 2026';
+ $('edition').textContent='Edition 0'+(n+1)+'  /  '+displayDate(puzzle,true);
  $('board').replaceChildren();$('clues').replaceChildren();$('sources').replaceChildren();
  document.querySelector('details').open=false;
  for(const dir of ['across','down']){
@@ -147,13 +306,30 @@ $('check').onclick=()=>{
 };
 $('reveal').onclick=()=>{cells(active).forEach((j,k)=>put(j,active.answer[k]));update();advance()};
 $('clear').onclick=()=>{if(!values.some(Boolean)||confirm('Clear this edition?')){inputs.forEach((el,i)=>put(i,''));choose(words[0],point(words[0],0),false);update()}};
-editions.forEach((p,i)=>{const b=document.createElement('button');b.textContent=p.news_date.slice(-2)+' Dec';b.onclick=()=>load(i);document.querySelector('nav').append(b)});
+editions.forEach((p,i)=>{const b=document.createElement('button');b.textContent=displayDate(p,false);b.onclick=()=>load(i);document.querySelector('nav').append(b)});
 load(0);
 </script></body></html>"""
 
-if __name__ == "__main__":
-    puzzles = [
-        json.loads(Path(f"output/final-{i}.json").read_bytes()) for i in range(1, 4)
+
+def build(out, target):
+    def encode(data):
+        return json.dumps(data, ensure_ascii=False).replace("<", "\\u003c")
+
+    puzzles = [json.loads((out / f"final-{i}.json").read_bytes()) for i in range(1, 4)]
+    traces = [
+        json.loads((out / "traces" / f"final-{i}.json").read_bytes())
+        for i in range(1, 4)
     ]
-    data = json.dumps(puzzles, ensure_ascii=False).replace("<", "\\u003c")
-    Path("Play.html").write_bytes(PAGE.replace("__DATA__", data).encode())
+    comparisons = json.loads((out / "comparison.json").read_bytes())
+    training = json.loads((out / "improvement_log.json").read_bytes())
+    page = (
+        PAGE.replace("__DATA__", encode(puzzles))
+        .replace("__TRACES__", encode(traces))
+        .replace("__COMPARISON__", encode(comparisons))
+        .replace("__TRAINING__", encode(training))
+    )
+    target.write_bytes(page.encode())
+
+
+if __name__ == "__main__":
+    build(Path("output"), Path("Play.html"))

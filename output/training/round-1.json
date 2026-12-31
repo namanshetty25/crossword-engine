@@ -2,22 +2,22 @@
   "puzzle_id": "round-1",
   "news_date": "2026-12-14",
   "grid": [
-    "##TRUMP##",
-    "####L####",
-    "##D#TILAK",
+    "######T##",
+    "##SUPER##",
+    "##I###U##",
+    "BANK##M##",
+    "##G#P#PAT",
     "JOHAR####",
-    "##U#A##K#",
-    "#AMITABH#",
-    "##A#E##A#",
-    "POLICY#N#",
-    "####H####"
+    "####I####",
+    "####M####",
+    "MUSHEER##"
   ],
   "words": [
     {
-      "id": "1A",
-      "direction": "across",
+      "id": "1D",
+      "direction": "down",
       "row": 1,
-      "col": 3,
+      "col": 7,
       "answer": "TRUMP",
       "clue": "US President Donald ___",
       "topic": "current_affairs",
@@ -28,26 +28,68 @@
       }
     },
     {
-      "id": "2D",
-      "direction": "down",
-      "row": 1,
-      "col": 5,
-      "answer": "ULTRATECH",
-      "clue": "___ Cement announces Rs 13,779-cr expansion plan to meet rising infra demand",
-      "topic": "current_affairs",
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 3,
+      "answer": "SUPER",
+      "clue": "The S in PSL",
+      "topic": "sports",
       "source": {
-        "title": "UltraTech Cement announces Rs 13,779-cr expansion plan to meet rising infra demand",
-        "url": "https://indianexpress.com/article/business/ultratech-cement-rs-13779-crore-investment-expand-capacity-11005663/",
+        "title": "Why Sunil Gavaskar thinks IPL won’t flounder without foreign players",
+        "url": "https://indianexpress.com/article/sports/cricket/sunil-gavaskar-ipl-foreign-players-marco-jansen-mitch-marsh-11005470/",
         "published_date": "2026-12-14"
       }
     },
     {
-      "id": "3D",
+      "id": "2D",
       "direction": "down",
-      "row": 3,
+      "row": 2,
       "col": 3,
-      "answer": "DHUMAL",
-      "clue": "IPL chairman Arun ___",
+      "answer": "SINGH",
+      "clue": "Bollywood actor Ranveer ___",
+      "topic": "entertainment",
+      "source": {
+        "title": "A 308% return in 10 years: Shreya Ghoshal sells two Goregaon East apartments",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/shreya-ghoshal-and-parents-sell-two-mumbai-flats-for-rs-15-5-crore-11005137/",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "BANK",
+      "clue": "The B in RBI",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Retail inflation stays over 6% in November, food prices rise 9%",
+        "url": "https://indianexpress.com/article/business/household-inflation-rises-to-6-17-percent-november-11005230/",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 5,
+      "col": 5,
+      "answer": "PRIME",
+      "clue": "Amazon ___ Video has completed 10 years in India",
+      "topic": "entertainment",
+      "source": {
+        "title": "Alia Bhatt, Hrithik Roshan, Suriya and Nani give ‘Baar Baar Din Ye Aaye’ a fresh spin, watch",
+        "url": "https://indianexpress.com/article/entertainment/web-series/alia-bhatt-hrithik-roshan-suriya-and-nani-give-baar-baar-din-ye-aaye-a-fresh-spin-11005235/",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 7,
+      "answer": "PAT",
+      "clue": "Playing for SRH in IPL 2027 is the plan ‘at the moment’ for ___ Cummins",
       "topic": "sports",
       "source": {
         "title": "Playing for SRH in IPL 2027 is the plan ‘at the moment’ for Pat Cummins",
@@ -56,23 +98,9 @@
       }
     },
     {
-      "id": "4A",
+      "id": "6A",
       "direction": "across",
-      "row": 3,
-      "col": 5,
-      "answer": "TILAK",
-      "clue": "___ Gold Medal – Koratala Siva [MIRCHI] Best Screenplay Writer and Sri K.S",
-      "topic": "entertainment",
-      "source": {
-        "title": "Nandi Awards 2012-16 complete winners list: SS Rajamouli, Prabhas and Nani win big",
-        "url": "https://indianexpress.com/article/entertainment/telugu/nandi-awards-2012-16-complete-winners-list-ss-rajamouli-prabhas-and-nani-win-big-11005493/",
-        "published_date": "2026-12-14"
-      }
-    },
-    {
-      "id": "5A",
-      "direction": "across",
-      "row": 4,
+      "row": 6,
       "col": 1,
       "answer": "JOHAR",
       "clue": "Surname of Karan, who slams those questioning Bollywood’s silence on CJP protests",
@@ -84,44 +112,16 @@
       }
     },
     {
-      "id": "6D",
-      "direction": "down",
-      "row": 5,
-      "col": 8,
-      "answer": "KHAN",
-      "clue": "Surname of Musheer, who made 79 off 55 balls and Angkrish Raghuvanshi 68 off 73",
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "MUSHEER",
+      "clue": "First name of Khan, who made 79 off 55 balls and Angkrish Raghuvanshi 68 off 73",
       "topic": "sports",
       "source": {
         "title": "Sooryavanshi’s ton in vain as Bihar fall four runs short in Vijay Hazare Trophy",
         "url": "https://indianexpress.com/article/sports/cricket/vaibhav-sooryavanshi-bihar-vijay-hazare-trophy-wrap-11005553/",
-        "published_date": "2026-12-14"
-      }
-    },
-    {
-      "id": "7A",
-      "direction": "across",
-      "row": 6,
-      "col": 2,
-      "answer": "AMITABH",
-      "clue": "First name of Bachchan, who purchased two flats in the Oberoi project in 2012 for Rs",
-      "topic": "entertainment",
-      "source": {
-        "title": "A 308% return in 10 years: Shreya Ghoshal sells two Goregaon East apartments",
-        "url": "https://indianexpress.com/article/entertainment/bollywood/shreya-ghoshal-and-parents-sell-two-mumbai-flats-for-rs-15-5-crore-11005137/",
-        "published_date": "2026-12-14"
-      }
-    },
-    {
-      "id": "8A",
-      "direction": "across",
-      "row": 8,
-      "col": 1,
-      "answer": "POLICY",
-      "clue": "The P in MPC",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Retail inflation stays over 6% in November, food prices rise 9%",
-        "url": "https://indianexpress.com/article/business/household-inflation-rises-to-6-17-percent-november-11005230/",
         "published_date": "2026-12-14"
       }
     }
@@ -131,31 +131,31 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "2D",
-          "guess": "ULTRATECH"
+          "word": "7A",
+          "guess": "MUSHEER"
         },
         {
-          "word": "6D",
-          "guess": "KHAN"
-        },
-        {
-          "word": "5A",
+          "word": "6A",
           "guess": "JOHAR"
         },
         {
-          "word": "3D",
-          "guess": "DHUMAL"
+          "word": "5A",
+          "guess": "PAT"
         },
         {
-          "word": "1A",
+          "word": "2A",
+          "guess": "SUPER"
+        },
+        {
+          "word": "1D",
           "guess": ""
         },
         {
-          "word": "4A",
+          "word": "2D",
           "guess": ""
         },
         {
-          "word": "7A",
+          "word": "3A",
           "guess": ""
         }
       ],
@@ -166,35 +166,35 @@
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "2D",
-          "guess": "ULTRATECH"
-        },
-        {
-          "word": "7A",
-          "guess": "AMITABH"
-        },
-        {
-          "word": "5A",
+          "word": "6A",
           "guess": "JOHAR"
         },
         {
-          "word": "4A",
-          "guess": "TILAK"
+          "word": "4D",
+          "guess": "PRIME"
         },
         {
-          "word": "1A",
+          "word": "2D",
+          "guess": "SINGH"
+        },
+        {
+          "word": "5A",
+          "guess": "PAT"
+        },
+        {
+          "word": "1D",
           "guess": ""
         },
         {
-          "word": "3D",
+          "word": "2A",
           "guess": ""
         },
         {
-          "word": "6D",
+          "word": "3A",
           "guess": ""
         },
         {
-          "word": "8A",
+          "word": "7A",
           "guess": ""
         }
       ],
@@ -205,31 +205,31 @@
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "2D",
-          "guess": "ULTRATECH"
-        },
-        {
-          "word": "5A",
+          "word": "6A",
           "guess": "JOHAR"
         },
         {
-          "word": "1A",
+          "word": "5A",
+          "guess": "PAT"
+        },
+        {
+          "word": "1D",
           "guess": "TRUMP"
         },
         {
-          "word": "8A",
-          "guess": "POLICY"
+          "word": "3A",
+          "guess": "BANK"
         },
         {
-          "word": "3D",
-          "guess": ""
+          "word": "2D",
+          "guess": "SINGH"
         },
         {
-          "word": "4A",
-          "guess": ""
+          "word": "2A",
+          "guess": "SUPER"
         },
         {
-          "word": "6D",
+          "word": "4D",
           "guess": ""
         },
         {
@@ -238,7 +238,7 @@
         }
       ],
       "gave_up": false,
-      "words_solved": 4
+      "words_solved": 6
     }
   ]
 }

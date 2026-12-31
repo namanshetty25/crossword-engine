@@ -1,30 +1,30 @@
 {
   "puzzle_id": "final-2",
-  "news_date": "2026-12-24",
+  "news_date": "2026-12-29",
   "grid": [
-    "SUPER###C",
-    "####AWAMI",
-    "####N#G#N",
-    "####A#A#E",
-    "##SQUERI#",
-    "##I#T#K##",
-    "##N###A##",
-    "##G###R##",
-    "FAHADH###"
+    "##M#Y####",
+    "#RATAN###",
+    "##C#S#B##",
+    "A#RAHMAN#",
+    "S#O###N##",
+    "HANS##K##",
+    "I###BOARD",
+    "S########",
+    "H########"
   ],
   "words": [
     {
-      "id": "1A",
-      "direction": "across",
+      "id": "1D",
+      "direction": "down",
       "row": 1,
-      "col": 1,
-      "answer": "SUPER",
-      "clue": "The S in PSL",
-      "topic": "sports",
+      "col": 3,
+      "answer": "MACRON",
+      "clue": "French President Emmanuel ___",
+      "topic": "current_affairs",
       "source": {
-        "title": "David Warner likely to move to PSL, could replace Rizwan as Pindiz captain",
-        "url": "https://indianexpress.com/article/sports/cricket/david-warner-pakistan-super-league-replace-rizwan-pindiz-11019695/",
-        "published_date": "2026-12-24"
+        "title": "Who is backing Trump’s Cuba strikes, and who is calling out US?",
+        "url": "https://indianexpress.com/article/world/us-strikes-cuba-world-reaction-countries-back-trump-oppose-attack-11025706/",
+        "published_date": "2026-12-29"
       }
     },
     {
@@ -32,97 +32,97 @@
       "direction": "down",
       "row": 1,
       "col": 5,
-      "answer": "RANAUT",
-      "clue": "Surname of Kangana, who praises ‘beautiful’ Shraddha Kapoor’s performance in Eetha",
-      "topic": "entertainment",
+      "answer": "YASH",
+      "clue": "How ___ Rathod cracked white-ball code",
+      "topic": "sports",
       "source": {
-        "title": "‘Your time is now my friend’: Kangana Ranaut praises ‘beautiful’ Shraddha Kapoor’s performance in Eetha",
-        "url": "https://indianexpress.com/article/entertainment/bollywood/kangana-ranaut-praises-beautiful-shraddha-kapoors-performance-in-eetha-11020076/",
-        "published_date": "2026-12-24"
+        "title": "Staying stable, tweak in stance: How Yash Rathod cracked white-ball code",
+        "url": "https://indianexpress.com/article/sports/cricket/yash-rathod-cracks-white-ball-code-stable-tweak-stance-vidarbha-11026027/",
+        "published_date": "2026-12-29"
       }
     },
     {
-      "id": "3D",
-      "direction": "down",
-      "row": 1,
-      "col": 9,
-      "answer": "CINE",
-      "clue": "The C in FWICE",
-      "topic": "entertainment",
-      "source": {
-        "title": "‘Ridiculous to ask for apology’: Raees director, Sayani Gupta on Naseeruddin Shah-Dhurandhar row",
-        "url": "https://indianexpress.com/article/entertainment/bollywood/naseeruddin-shah-dhurandhar-controversy-raees-director-rahul-dholakia-sayani-gupta-react-11019850/",
-        "published_date": "2026-12-24"
-      }
-    },
-    {
-      "id": "4A",
+      "id": "3A",
       "direction": "across",
       "row": 2,
-      "col": 5,
-      "answer": "AWAMI",
-      "clue": "Bangladesh prosecutor urges India to arrest ___ League fugitives",
+      "col": 2,
+      "answer": "RATAN",
+      "clue": "Sir ___ Tata Trust",
       "topic": "current_affairs",
       "source": {
-        "title": "Sheikh Hasina return: Bangladesh prosecutor urges India to arrest Awami League fugitives",
-        "url": "https://indianexpress.com/article/world/bangladesh-ict-prosecutor-urges-india-arrest-sheikh-hasina-extradition-dhaka-return-threat-11020030/",
-        "published_date": "2026-12-24"
+        "title": "Tata Trusts row: Charity Commissioner relaxes curbs on SRTT, allows meeting to appoint 3 new trustees",
+        "url": "https://indianexpress.com/article/business/tata-trusts-governance-dispute-noel-tata-11026005/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "BANKA",
+      "clue": "WADA president Witold ___",
+      "topic": "sports",
+      "source": {
+        "title": "Parliament passes anti-doping Bill; provides for up to 10 yrs jail term",
+        "url": "https://indianexpress.com/article/sports/lok-sabha-anti-doping-amendment-bill-criminalise-supply-prohibited-substances-11025442/",
+        "published_date": "2026-12-29"
       }
     },
     {
       "id": "5D",
       "direction": "down",
-      "row": 2,
-      "col": 7,
-      "answer": "AGARKAR",
-      "clue": "Who opens up on why Suryakumar Yadav was dropped after T20 World Cup win?",
-      "topic": "sports",
+      "row": 4,
+      "col": 1,
+      "answer": "ASHISH",
+      "clue": "Indian Idol Legends Return winners Sayli Kamble Patil and ___ Kulkarni",
+      "topic": "entertainment",
       "source": {
-        "title": "Agarkar opens up on why Suryakumar Yadav was dropped after T20 World Cup win",
-        "url": "https://indianexpress.com/article/sports/cricket/ajit-agarkar-reasons-suryakumar-yadav-drop-india-t20-world-cup-11020058/",
-        "published_date": "2026-12-24"
+        "title": "Indian Idol Legends Return winners Sayli Kamble Patil and Ashish Kulkarni: ‘Planning a world tour now’",
+        "url": "https://indianexpress.com/article/entertainment/television/indian-idol-legends-winners-sayli-kamble-patil-and-ashish-kulkarni-future-plans-11025477/",
+        "published_date": "2026-12-29"
       }
     },
     {
       "id": "6A",
       "direction": "across",
-      "row": 5,
+      "row": 4,
       "col": 3,
-      "answer": "SQUERI",
-      "clue": "American Express CEO Steve ___",
+      "answer": "RAHMAN",
+      "clue": "Surname of Tarique, who slams Sheikh Hasina return bid",
       "topic": "current_affairs",
       "source": {
-        "title": "American Express CEO sued by bodyguard over alleged racist remarks about Indians, Jews",
-        "url": "https://indianexpress.com/article/world/american-express-ceo-steve-squeri-sued-by-bodyguard-racist-sexist-remarks-indians-lawsuit-11020082/",
-        "published_date": "2026-12-24"
-      }
-    },
-    {
-      "id": "6D",
-      "direction": "down",
-      "row": 5,
-      "col": 3,
-      "answer": "SINGH",
-      "clue": "Surname of Prabhsimran, who will keep wickets in the second innings",
-      "topic": "sports",
-      "source": {
-        "title": "Why did Kishan not come out to the field during India vs Sri Lanka 2nd innings",
-        "url": "https://indianexpress.com/article/sports/cricket/ishan-kishan-injury-back-spasms-india-sri-lanka-cuttack-11020102/",
-        "published_date": "2026-12-24"
+        "title": "Tarique Rahman slams Sheikh Hasina return bid; India flags ‘gun-wielding miscreants’ at Bangladesh border",
+        "url": "https://indianexpress.com/article/world/bangladesh-pm-tarique-rahman-india-sheikh-hasina-border-bid-dinesh-trivedi-summoned-11026014/",
+        "published_date": "2026-12-29"
       }
     },
     {
       "id": "7A",
       "direction": "across",
-      "row": 9,
+      "row": 6,
       "col": 1,
-      "answer": "FAHADH",
-      "clue": "First name of Faasil, who is at mercy of a mysterious caller in C Prem Kumar’s thriller",
+      "answer": "HANS",
+      "clue": "First name of Niemann, who accuses Magnus Carlsen of ‘swearing quite loudly’ in blitz draw",
+      "topic": "sports",
+      "source": {
+        "title": "Hans Niemann accuses Magnus Carlsen of ‘swearing quite loudly’ in blitz draw",
+        "url": "https://indianexpress.com/article/sports/chess/hans-niemann-accuses-magnus-carlsen-of-swearing-quite-loudly-in-blitz-draw-11026105/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 7,
+      "col": 5,
+      "answer": "BOARD",
+      "clue": "Central ___ of Film Certification",
       "topic": "entertainment",
       "source": {
-        "title": "Asareeri trailer: Fahadh Faasil is at mercy of a mysterious caller in C Prem Kumar’s thriller",
-        "url": "https://indianexpress.com/article/entertainment/tamil/asareeri-trailer-fahadh-faasil-is-at-mercy-of-a-mysterious-caller-in-c-prem-kumars-thriller-11020067/",
-        "published_date": "2026-12-24"
+        "title": "SRK, Suhana, Baadshah throwback: What’s in King’s new promo released after Durga Puja scene row",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/king-shah-rukh-khan-drops-new-promo-featuring-suhana-after-durga-puja-scene-row-11025878/",
+        "published_date": "2026-12-29"
       }
     }
   ],
@@ -131,74 +131,74 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "6D",
-          "guess": "SINGH"
-        },
-        {
           "word": "7A",
-          "guess": "FAHADH"
-        },
-        {
-          "word": "4A",
-          "guess": "AWAMI"
-        },
-        {
-          "word": "2D",
-          "guess": "RANAUT"
+          "guess": "HANS"
         },
         {
           "word": "5D",
-          "guess": "AGARKAR"
+          "guess": "ASHISH"
         },
         {
-          "word": "1A",
-          "guess": "SUPER"
-        },
-        {
-          "word": "3D",
-          "guess": ""
+          "word": "2D",
+          "guess": "YASH"
         },
         {
           "word": "6A",
+          "guess": "RAHMAN"
+        },
+        {
+          "word": "4D",
+          "guess": "BANKA"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
           "guess": ""
         }
       ],
-      "gave_up": false,
-      "words_solved": 6
+      "gave_up": true,
+      "words_solved": 5
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "7A",
-          "guess": "FAHADH"
+          "word": "5D",
+          "guess": "ASHISH"
         },
         {
-          "word": "4A",
-          "guess": "AWAMI"
+          "word": "7A",
+          "guess": "HANS"
         },
         {
           "word": "2D",
-          "guess": "RANAUT"
-        },
-        {
-          "word": "5D",
-          "guess": "AGARKAR"
-        },
-        {
-          "word": "3D",
-          "guess": "CINE"
-        },
-        {
-          "word": "1A",
-          "guess": ""
+          "guess": "YASH"
         },
         {
           "word": "6A",
+          "guess": "RAHMAN"
+        },
+        {
+          "word": "8A",
+          "guess": "BOARD"
+        },
+        {
+          "word": "1D",
           "guess": ""
         },
         {
-          "word": "6D",
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
           "guess": ""
         }
       ],
@@ -210,39 +210,39 @@
       "attempts": [
         {
           "word": "7A",
-          "guess": "FAHADH"
-        },
-        {
-          "word": "6A",
-          "guess": "SQUERI"
-        },
-        {
-          "word": "2D",
-          "guess": "RANAUT"
-        },
-        {
-          "word": "4A",
-          "guess": "AWAMI"
+          "guess": "HANS"
         },
         {
           "word": "5D",
-          "guess": "AGARKAR"
+          "guess": "ASHISH"
         },
         {
-          "word": "1A",
+          "word": "1D",
+          "guess": "MACRON"
+        },
+        {
+          "word": "6A",
+          "guess": "RAHMAN"
+        },
+        {
+          "word": "2D",
+          "guess": "YASH"
+        },
+        {
+          "word": "3A",
+          "guess": "RATAN"
+        },
+        {
+          "word": "4D",
           "guess": ""
         },
         {
-          "word": "3D",
-          "guess": ""
-        },
-        {
-          "word": "6D",
+          "word": "8A",
           "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 5
+      "words_solved": 6
     }
   ]
 }

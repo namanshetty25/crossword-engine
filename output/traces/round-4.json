@@ -1,0 +1,332 @@
+{
+  "evidence": {
+    "1D": {
+      "style": "direct",
+      "rule": "phrase",
+      "span": "Frieda Pinto, Siddharth star in a pretty but passionless show",
+      "category": "headline",
+      "crosses": [
+        "2A",
+        "6A"
+      ]
+    },
+    "2A": {
+      "style": "indirect",
+      "rule": "initial",
+      "span": "Lucknow Super Giants (LSG)",
+      "category": "sports",
+      "crosses": [
+        "1D",
+        "3D"
+      ]
+    },
+    "3D": {
+      "style": "direct",
+      "rule": "phrase",
+      "span": "Epstein records bill becomes law as US Congress swiftly overrides Trump’s veto",
+      "category": "headline",
+      "crosses": [
+        "2A",
+        "5A",
+        "8A"
+      ]
+    },
+    "4D": {
+      "style": "direct",
+      "rule": "role",
+      "span": "Dharma Productions CEO Apoorva Mehta",
+      "category": "entertainment",
+      "crosses": [
+        "5A",
+        "8A"
+      ]
+    },
+    "5A": {
+      "style": "indirect",
+      "rule": "initial",
+      "span": "Pakistan Super League (PSL)",
+      "category": "sports",
+      "crosses": [
+        "3D",
+        "4D"
+      ]
+    },
+    "6A": {
+      "style": "direct",
+      "rule": "phrase",
+      "span": "Avengers Doomsday co-director Joe Russo responds to negative reviews",
+      "category": "headline",
+      "crosses": [
+        "1D"
+      ]
+    },
+    "7D": {
+      "style": "direct",
+      "rule": "phrase",
+      "span": "PV Sindhu’s coach Irwansyah departs India",
+      "category": "headline",
+      "crosses": [
+        "8A"
+      ]
+    },
+    "8A": {
+      "style": "direct",
+      "rule": "role",
+      "span": "Russian President Vladimir Putin",
+      "category": "current_affairs",
+      "crosses": [
+        "3D",
+        "4D",
+        "7D"
+      ]
+    }
+  },
+  "attempts": {
+    "sports_fan": [
+      {
+        "word": "6A",
+        "guess": "JOE",
+        "mask": "...",
+        "confidence": 1.1053,
+        "unassisted": "JOE",
+        "candidates": 5,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "1D",
+        "guess": "PINTO",
+        "mask": "....O",
+        "confidence": 1.1474,
+        "unassisted": "PINTO",
+        "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "3D",
+        "guess": "TRUMP",
+        "mask": ".....",
+        "confidence": 0.9624,
+        "unassisted": "TRUMP",
+        "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "7D",
+        "guess": "INDIA",
+        "mask": ".....",
+        "confidence": 0.9217,
+        "unassisted": "INDIA",
+        "candidates": 28,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "2A",
+        "guess": "GIANTS",
+        "mask": ".I..T.",
+        "confidence": 0.7642,
+        "unassisted": "GIANTS",
+        "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "5A",
+        "guess": "SUPER",
+        "mask": ".U...",
+        "confidence": 0.7328,
+        "unassisted": "SUPER",
+        "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "8A",
+        "guess": "PAVAN",
+        "mask": "P...N",
+        "confidence": 0.4,
+        "unassisted": "",
+        "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "wrong"
+      },
+      {
+        "word": "4D",
+        "guess": "",
+        "mask": ".E...",
+        "confidence": 0,
+        "unassisted": "",
+        "candidates": 0,
+        "prior_misses": 1,
+        "outcome": "blank"
+      }
+    ],
+    "entertainment_fan": [
+      {
+        "word": "6A",
+        "guess": "JOE",
+        "mask": "...",
+        "confidence": 1.1963,
+        "unassisted": "JOE",
+        "candidates": 18,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "1D",
+        "guess": "PINTO",
+        "mask": "....O",
+        "confidence": 1.1988,
+        "unassisted": "PINTO",
+        "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "3D",
+        "guess": "TRUMP",
+        "mask": ".....",
+        "confidence": 0.9638,
+        "unassisted": "TRUMP",
+        "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "7D",
+        "guess": "INDIA",
+        "mask": ".....",
+        "confidence": 0.9375,
+        "unassisted": "INDIA",
+        "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "4D",
+        "guess": "MEHTA",
+        "mask": ".....",
+        "confidence": 0.9367,
+        "unassisted": "MEHTA",
+        "candidates": 8,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "2A",
+        "guess": "",
+        "mask": ".I..T.",
+        "confidence": 0,
+        "unassisted": "",
+        "candidates": 0,
+        "prior_misses": 0,
+        "outcome": "blank"
+      },
+      {
+        "word": "5A",
+        "guess": "",
+        "mask": ".U.E.",
+        "confidence": 0,
+        "unassisted": "",
+        "candidates": 0,
+        "prior_misses": 1,
+        "outcome": "blank"
+      },
+      {
+        "word": "8A",
+        "guess": "",
+        "mask": "P.T.N",
+        "confidence": 0,
+        "unassisted": "",
+        "candidates": 0,
+        "prior_misses": 2,
+        "outcome": "blank"
+      }
+    ],
+    "current_affairs_fan": [
+      {
+        "word": "6A",
+        "guess": "JOE",
+        "mask": "...",
+        "confidence": 1.1149,
+        "unassisted": "JOE",
+        "candidates": 5,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "1D",
+        "guess": "PINTO",
+        "mask": "....O",
+        "confidence": 1.1488,
+        "unassisted": "PINTO",
+        "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "3D",
+        "guess": "TRUMP",
+        "mask": ".....",
+        "confidence": 1.0241,
+        "unassisted": "TRUMP",
+        "candidates": 10,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "8A",
+        "guess": "PUTIN",
+        "mask": "P....",
+        "confidence": 1.1243,
+        "unassisted": "PUTIN",
+        "candidates": 4,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "7D",
+        "guess": "INDIA",
+        "mask": ".N...",
+        "confidence": 1.0175,
+        "unassisted": "INDIA",
+        "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "2A",
+        "guess": "",
+        "mask": ".I..T.",
+        "confidence": 0,
+        "unassisted": "",
+        "candidates": 0,
+        "prior_misses": 0,
+        "outcome": "blank"
+      },
+      {
+        "word": "4D",
+        "guess": "",
+        "mask": "...T.",
+        "confidence": 0,
+        "unassisted": "",
+        "candidates": 2,
+        "prior_misses": 1,
+        "outcome": "blank"
+      },
+      {
+        "word": "5A",
+        "guess": "",
+        "mask": ".U...",
+        "confidence": 0,
+        "unassisted": "",
+        "candidates": 0,
+        "prior_misses": 2,
+        "outcome": "blank"
+      }
+    ]
+  }
+}

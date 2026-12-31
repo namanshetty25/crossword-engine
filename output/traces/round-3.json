@@ -1,0 +1,330 @@
+{
+  "evidence": {
+    "1D": {
+      "style": "direct",
+      "rule": "phrase",
+      "span": "Rohit Sharma after 179 vs Sri Lanka",
+      "category": "headline",
+      "crosses": [
+        "2A"
+      ]
+    },
+    "2A": {
+      "style": "direct",
+      "rule": "phrase",
+      "span": "Imane Khelif, two years after Paris Olympics controversy, wins first professional bout",
+      "category": "headline",
+      "crosses": [
+        "1D",
+        "3D"
+      ]
+    },
+    "3D": {
+      "style": "direct",
+      "rule": "role",
+      "span": "former England captain Ben Stokes",
+      "category": "sports",
+      "crosses": [
+        "2A",
+        "7A"
+      ]
+    },
+    "4D": {
+      "style": "direct",
+      "rule": "phrase",
+      "span": "Disha Patani recalls visiting ‘close friend’ Tiger Shroff after firing incident",
+      "category": "headline",
+      "crosses": [
+        "5A",
+        "7A"
+      ]
+    },
+    "5A": {
+      "style": "direct",
+      "rule": "role",
+      "span": "Devara director Koratala Siva",
+      "category": "entertainment",
+      "crosses": [
+        "4D"
+      ]
+    },
+    "6D": {
+      "style": "direct",
+      "rule": "role",
+      "span": "former CBI director Joginder Singh",
+      "category": "current_affairs",
+      "crosses": [
+        "7A",
+        "8A"
+      ]
+    },
+    "7A": {
+      "style": "compact",
+      "rule": "initial",
+      "span": "Securities and Exchange Board of India (SEBI)",
+      "category": "current_affairs",
+      "crosses": [
+        "4D",
+        "6D",
+        "3D"
+      ]
+    },
+    "8A": {
+      "style": "direct",
+      "rule": "phrase",
+      "span": "Shraddha Kapoor celebrates Eetha’s Rs 129 cr box office",
+      "category": "headline",
+      "crosses": [
+        "6D"
+      ]
+    }
+  },
+  "attempts": {
+    "sports_fan": [
+      {
+        "word": "2A",
+        "guess": "PARIS",
+        "mask": ".....",
+        "confidence": 1.1663,
+        "unassisted": "PARIS",
+        "candidates": 5,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "1D",
+        "guess": "SRI",
+        "mask": "..I",
+        "confidence": 1.2116,
+        "unassisted": "SRI",
+        "candidates": 3,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "3D",
+        "guess": "STOKES",
+        "mask": "S.....",
+        "confidence": 1.1343,
+        "unassisted": "STOKES",
+        "candidates": 6,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "4D",
+        "guess": "TIGER",
+        "mask": ".....",
+        "confidence": 1.0582,
+        "unassisted": "TIGER",
+        "candidates": 2,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "8A",
+        "guess": "EETHA",
+        "mask": ".....",
+        "confidence": 0.9063,
+        "unassisted": "EETHA",
+        "candidates": 2,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "5A",
+        "guess": "",
+        "mask": ".I..",
+        "confidence": 0,
+        "unassisted": "",
+        "candidates": 0,
+        "prior_misses": 0,
+        "outcome": "blank"
+      },
+      {
+        "word": "6D",
+        "guess": "",
+        "mask": "....H",
+        "confidence": 0,
+        "unassisted": "",
+        "candidates": 0,
+        "prior_misses": 1,
+        "outcome": "blank"
+      },
+      {
+        "word": "7A",
+        "guess": "",
+        "mask": "E......E",
+        "confidence": 0,
+        "unassisted": "",
+        "candidates": 0,
+        "prior_misses": 2,
+        "outcome": "blank"
+      }
+    ],
+    "entertainment_fan": [
+      {
+        "word": "4D",
+        "guess": "TIGER",
+        "mask": ".....",
+        "confidence": 1.1583,
+        "unassisted": "TIGER",
+        "candidates": 15,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "5A",
+        "guess": "SIVA",
+        "mask": ".I..",
+        "confidence": 1.1625,
+        "unassisted": "SIVA",
+        "candidates": 3,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "2A",
+        "guess": "PARIS",
+        "mask": ".....",
+        "confidence": 1.1162,
+        "unassisted": "PARIS",
+        "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "1D",
+        "guess": "SRI",
+        "mask": "..I",
+        "confidence": 1.1663,
+        "unassisted": "SRI",
+        "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "8A",
+        "guess": "EETHA",
+        "mask": ".....",
+        "confidence": 0.9938,
+        "unassisted": "EETHA",
+        "candidates": 25,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "3D",
+        "guess": "",
+        "mask": "S.....",
+        "confidence": 0,
+        "unassisted": "",
+        "candidates": 0,
+        "prior_misses": 0,
+        "outcome": "blank"
+      },
+      {
+        "word": "6D",
+        "guess": "",
+        "mask": "....H",
+        "confidence": 0,
+        "unassisted": "",
+        "candidates": 0,
+        "prior_misses": 1,
+        "outcome": "blank"
+      },
+      {
+        "word": "7A",
+        "guess": "",
+        "mask": "E.......",
+        "confidence": 0,
+        "unassisted": "",
+        "candidates": 0,
+        "prior_misses": 2,
+        "outcome": "blank"
+      }
+    ],
+    "current_affairs_fan": [
+      {
+        "word": "2A",
+        "guess": "PARIS",
+        "mask": ".....",
+        "confidence": 1.1162,
+        "unassisted": "PARIS",
+        "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "1D",
+        "guess": "SRI",
+        "mask": "..I",
+        "confidence": 1.1663,
+        "unassisted": "SRI",
+        "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "4D",
+        "guess": "TIGER",
+        "mask": ".....",
+        "confidence": 1.0772,
+        "unassisted": "TIGER",
+        "candidates": 2,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "6D",
+        "guess": "SINGH",
+        "mask": ".....",
+        "confidence": 1.042,
+        "unassisted": "SINGH",
+        "candidates": 11,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "7A",
+        "guess": "EXCHANGE",
+        "mask": "E....N..",
+        "confidence": 1.1249,
+        "unassisted": "EXCHANGE",
+        "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "8A",
+        "guess": "EETHA",
+        "mask": "...H.",
+        "confidence": 1.0125,
+        "unassisted": "EETHA",
+        "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "3D",
+        "guess": "",
+        "mask": "S...E.",
+        "confidence": 0,
+        "unassisted": "",
+        "candidates": 0,
+        "prior_misses": 0,
+        "outcome": "blank"
+      },
+      {
+        "word": "5A",
+        "guess": "",
+        "mask": ".I..",
+        "confidence": 0,
+        "unassisted": "",
+        "candidates": 0,
+        "prior_misses": 1,
+        "outcome": "blank"
+      }
+    ]
+  }
+}

@@ -1,0 +1,332 @@
+{
+  "evidence": {
+    "1D": {
+      "style": "direct",
+      "rule": "role",
+      "span": "French President Emmanuel Macron",
+      "category": "current_affairs",
+      "crosses": [
+        "3A",
+        "6A",
+        "7A"
+      ]
+    },
+    "2D": {
+      "style": "direct",
+      "rule": "phrase",
+      "span": "How Yash Rathod cracked white-ball code",
+      "category": "headline",
+      "crosses": [
+        "3A",
+        "6A"
+      ]
+    },
+    "3A": {
+      "style": "compact",
+      "rule": "initial",
+      "span": "Sir Ratan Tata Trust (SRTT)",
+      "category": "current_affairs",
+      "crosses": [
+        "1D",
+        "2D"
+      ]
+    },
+    "4D": {
+      "style": "direct",
+      "rule": "role",
+      "span": "WADA president Witold Banka",
+      "category": "sports",
+      "crosses": [
+        "6A",
+        "8A"
+      ]
+    },
+    "5D": {
+      "style": "direct",
+      "rule": "phrase",
+      "span": "Indian Idol Legends Return winners Sayli Kamble Patil and Ashish Kulkarni",
+      "category": "headline",
+      "crosses": [
+        "7A"
+      ]
+    },
+    "6A": {
+      "style": "question",
+      "rule": "surname",
+      "span": "Tarique Rahman slams Sheikh Hasina return bid",
+      "category": "headline",
+      "crosses": [
+        "1D",
+        "2D",
+        "4D"
+      ]
+    },
+    "7A": {
+      "style": "question",
+      "rule": "first",
+      "span": "Hans Niemann accuses Magnus Carlsen of ‘swearing quite loudly’ in blitz draw",
+      "category": "headline",
+      "crosses": [
+        "5D",
+        "1D"
+      ]
+    },
+    "8A": {
+      "style": "compact",
+      "rule": "initial",
+      "span": "Central Board of Film Certification (CBFC)",
+      "category": "entertainment",
+      "crosses": [
+        "4D"
+      ]
+    }
+  },
+  "attempts": {
+    "sports_fan": [
+      {
+        "word": "7A",
+        "guess": "HANS",
+        "mask": "....",
+        "confidence": 1.2125,
+        "unassisted": "HANS",
+        "candidates": 21,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "5D",
+        "guess": "ASHISH",
+        "mask": "..H...",
+        "confidence": 1.2047,
+        "unassisted": "ASHISH",
+        "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "2D",
+        "guess": "YASH",
+        "mask": "....",
+        "confidence": 1.08,
+        "unassisted": "YASH",
+        "candidates": 16,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "6A",
+        "guess": "RAHMAN",
+        "mask": "..H...",
+        "confidence": 1.1434,
+        "unassisted": "RAHMAN",
+        "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "4D",
+        "guess": "BANKA",
+        "mask": ".A...",
+        "confidence": 1.1133,
+        "unassisted": "BANKA",
+        "candidates": 2,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "1D",
+        "guess": "",
+        "mask": "...R.N",
+        "confidence": 0,
+        "unassisted": "",
+        "candidates": 0,
+        "prior_misses": 0,
+        "outcome": "blank"
+      },
+      {
+        "word": "3A",
+        "guess": "",
+        "mask": "...A.",
+        "confidence": 0,
+        "unassisted": "STEEL",
+        "candidates": 2,
+        "prior_misses": 1,
+        "outcome": "blank"
+      },
+      {
+        "word": "8A",
+        "guess": "",
+        "mask": "..A..",
+        "confidence": 0,
+        "unassisted": "",
+        "candidates": 1,
+        "prior_misses": 2,
+        "outcome": "blank"
+      }
+    ],
+    "entertainment_fan": [
+      {
+        "word": "5D",
+        "guess": "ASHISH",
+        "mask": "......",
+        "confidence": 1.1825,
+        "unassisted": "ASHISH",
+        "candidates": 20,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "7A",
+        "guess": "HANS",
+        "mask": "H...",
+        "confidence": 1.2425,
+        "unassisted": "HANS",
+        "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "2D",
+        "guess": "YASH",
+        "mask": "....",
+        "confidence": 1.08,
+        "unassisted": "YASH",
+        "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "6A",
+        "guess": "RAHMAN",
+        "mask": "..H...",
+        "confidence": 1.1508,
+        "unassisted": "RAHMAN",
+        "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "8A",
+        "guess": "BOARD",
+        "mask": ".....",
+        "confidence": 0.9408,
+        "unassisted": "BOARD",
+        "candidates": 28,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "1D",
+        "guess": "",
+        "mask": "...R.N",
+        "confidence": 0,
+        "unassisted": "",
+        "candidates": 0,
+        "prior_misses": 0,
+        "outcome": "blank"
+      },
+      {
+        "word": "3A",
+        "guess": "",
+        "mask": "...A.",
+        "confidence": 0,
+        "unassisted": "",
+        "candidates": 0,
+        "prior_misses": 1,
+        "outcome": "blank"
+      },
+      {
+        "word": "4D",
+        "guess": "",
+        "mask": ".A..A",
+        "confidence": 0,
+        "unassisted": "",
+        "candidates": 0,
+        "prior_misses": 2,
+        "outcome": "blank"
+      }
+    ],
+    "current_affairs_fan": [
+      {
+        "word": "7A",
+        "guess": "HANS",
+        "mask": "....",
+        "confidence": 1.1625,
+        "unassisted": "HANS",
+        "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "5D",
+        "guess": "ASHISH",
+        "mask": "..H...",
+        "confidence": 1.2194,
+        "unassisted": "ASHISH",
+        "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "1D",
+        "guess": "MACRON",
+        "mask": ".....N",
+        "confidence": 1.1498,
+        "unassisted": "MACRON",
+        "candidates": 5,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "6A",
+        "guess": "RAHMAN",
+        "mask": "R.....",
+        "confidence": 1.1832,
+        "unassisted": "RAHMAN",
+        "candidates": 3,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "2D",
+        "guess": "YASH",
+        "mask": "...H",
+        "confidence": 1.16,
+        "unassisted": "YASH",
+        "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "3A",
+        "guess": "RATAN",
+        "mask": ".A.A.",
+        "confidence": 1.1691,
+        "unassisted": "RATAN",
+        "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "4D",
+        "guess": "",
+        "mask": ".A...",
+        "confidence": 0,
+        "unassisted": "",
+        "candidates": 7,
+        "prior_misses": 0,
+        "outcome": "blank"
+      },
+      {
+        "word": "8A",
+        "guess": "",
+        "mask": ".....",
+        "confidence": 0,
+        "unassisted": "",
+        "candidates": 7,
+        "prior_misses": 1,
+        "outcome": "blank"
+      }
+    ]
+  }
+}

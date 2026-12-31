@@ -38,9 +38,18 @@ def replicate(seed):
     return results
 
 
-def paired(rows, other, repeats=4000):
+def all_in_range(scores):
+    return all(5 <= score <= 6 for score in scores.values())
+
+
+def paired(rows, other, repeats=4000, *, whole_puzzle=False):
     groups = defaultdict(list)
     for r in rows:
+        if whole_puzzle:
+            groups[r["date"]].append(
+                int(all_in_range(r["learned"])) - int(all_in_range(r[other]))
+            )
+            continue
         for persona, score in r["learned"].items():
             groups[r["date"]].append(
                 int(5 <= score <= 6) - int(5 <= r[other][persona] <= 6)
@@ -72,6 +81,11 @@ def summarize(rows):
             rate=round(hits / len(scores), 5),
             mean_gap=round(mean(max(0, 5 - x, x - 6) for x in scores), 5),
             learned_minus_arm_and_95pct_interval=paired(rows, arm),
+            all_three_in_range=sum(all_in_range(r[arm]) for r in rows),
+            puzzles=len(rows),
+            all_three_difference_and_95pct_interval=paired(
+                rows, arm, whole_puzzle=True
+            ),
         )
     errors = [
         (r["prediction"][p]["target"] - int(5 <= s <= 6)) ** 2

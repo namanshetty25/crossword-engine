@@ -1,14 +1,14 @@
 """Fetch public Indian Express articles, either from a pinned manifest or new dates."""
 
 import argparse
-from concurrent.futures import ThreadPoolExecutor
-from collections import Counter
-from datetime import date
 import hashlib
-from html import unescape
 import json
-from pathlib import Path
 import time
+from collections import Counter
+from concurrent.futures import ThreadPoolExecutor
+from datetime import date
+from html import unescape
+from pathlib import Path
 
 import requests
 from bs4 import BeautifulSoup

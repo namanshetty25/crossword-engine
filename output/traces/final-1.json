@@ -1,0 +1,334 @@
+{
+  "evidence": {
+    "1D": {
+      "style": "indirect",
+      "rule": "initial",
+      "span": "Amitabh Bachchan-hosted Kaun Banega Crorepati (KBC)",
+      "category": "entertainment",
+      "crosses": [
+        "2A",
+        "4A"
+      ]
+    },
+    "2A": {
+      "style": "direct",
+      "rule": "role",
+      "span": "Australia opener Travis Head",
+      "category": "sports",
+      "crosses": [
+        "1D",
+        "2D"
+      ]
+    },
+    "2D": {
+      "style": "question",
+      "rule": "who",
+      "span": "Hegseth said US F-35 fighter jets conducted the strikes, led by the military's Southern Command.",
+      "category": "current_affairs",
+      "crosses": [
+        "2A",
+        "4A",
+        "5A",
+        "7A"
+      ]
+    },
+    "3D": {
+      "style": "direct",
+      "rule": "phrase",
+      "span": "Jayasurya, Ritika Singh go off-book as NIA officers in new actioner",
+      "category": "headline",
+      "crosses": [
+        "4A"
+      ]
+    },
+    "4A": {
+      "style": "direct",
+      "rule": "phrase",
+      "span": "Sparks fly in Lok Sabha over Rahul Gandhi’s ‘Adivasi vs Vanvasi’ barbs, Rijiju hits back",
+      "category": "headline",
+      "crosses": [
+        "2D",
+        "1D",
+        "3D"
+      ]
+    },
+    "5A": {
+      "style": "direct",
+      "rule": "phrase",
+      "span": "Kazakhstan’s capital Astana announced as 2030 Chess Olympiad host",
+      "category": "headline",
+      "crosses": [
+        "2D",
+        "6D"
+      ]
+    },
+    "6D": {
+      "style": "indirect",
+      "rule": "initial",
+      "span": "Sir Dorabji Tata Trust (SDTT)",
+      "category": "current_affairs",
+      "crosses": [
+        "5A",
+        "7A"
+      ]
+    },
+    "7A": {
+      "style": "direct",
+      "rule": "phrase",
+      "span": "Karan Johar reacts to Rannvijay’s choice",
+      "category": "headline",
+      "crosses": [
+        "2D",
+        "6D"
+      ]
+    }
+  },
+  "attempts": {
+    "sports_fan": [
+      {
+        "word": "5A",
+        "guess": "CHESS",
+        "mask": ".....",
+        "confidence": 1.1763,
+        "unassisted": "CHESS",
+        "candidates": 7,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "4A",
+        "guess": "GANDHI",
+        "mask": "......",
+        "confidence": 1.0857,
+        "unassisted": "GANDHI",
+        "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "7A",
+        "guess": "JOHAR",
+        "mask": ".....",
+        "confidence": 1.0535,
+        "unassisted": "JOHAR",
+        "candidates": 2,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "2A",
+        "guess": "HEAD",
+        "mask": "....",
+        "confidence": 1.0311,
+        "unassisted": "HEAD",
+        "candidates": 10,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "3D",
+        "guess": "NIA",
+        "mask": ".I.",
+        "confidence": 0.9906,
+        "unassisted": "NIA",
+        "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "1D",
+        "guess": "",
+        "mask": ".A.N",
+        "confidence": 0,
+        "unassisted": "",
+        "candidates": 0,
+        "prior_misses": 0,
+        "outcome": "blank"
+      },
+      {
+        "word": "2D",
+        "guess": "",
+        "mask": "H.G.E.H",
+        "confidence": 0,
+        "unassisted": "",
+        "candidates": 0,
+        "prior_misses": 1,
+        "outcome": "blank"
+      },
+      {
+        "word": "6D",
+        "guess": "",
+        "mask": "S.R",
+        "confidence": 0,
+        "unassisted": "",
+        "candidates": 0,
+        "prior_misses": 2,
+        "outcome": "blank"
+      }
+    ],
+    "entertainment_fan": [
+      {
+        "word": "7A",
+        "guess": "JOHAR",
+        "mask": ".....",
+        "confidence": 1.1438,
+        "unassisted": "JOHAR",
+        "candidates": 26,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "4A",
+        "guess": "GANDHI",
+        "mask": "......",
+        "confidence": 1.1113,
+        "unassisted": "GANDHI",
+        "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "5A",
+        "guess": "CHESS",
+        "mask": ".....",
+        "confidence": 1.0962,
+        "unassisted": "CHESS",
+        "candidates": 7,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "3D",
+        "guess": "NIA",
+        "mask": ".I.",
+        "confidence": 1.0088,
+        "unassisted": "NIA",
+        "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "1D",
+        "guess": "KAUN",
+        "mask": "...N",
+        "confidence": 0.7021,
+        "unassisted": "KAUN",
+        "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "2D",
+        "guess": "VIGNESH",
+        "mask": "..G.E.H",
+        "confidence": 0.4,
+        "unassisted": "",
+        "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "wrong"
+      },
+      {
+        "word": "2A",
+        "guess": "",
+        "mask": "..A.",
+        "confidence": 0,
+        "unassisted": "",
+        "candidates": 0,
+        "prior_misses": 1,
+        "outcome": "blank"
+      },
+      {
+        "word": "6D",
+        "guess": "",
+        "mask": "S.R",
+        "confidence": 0,
+        "unassisted": "",
+        "candidates": 0,
+        "prior_misses": 2,
+        "outcome": "blank"
+      }
+    ],
+    "current_affairs_fan": [
+      {
+        "word": "4A",
+        "guess": "GANDHI",
+        "mask": "......",
+        "confidence": 1.1362,
+        "unassisted": "GANDHI",
+        "candidates": 14,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "5A",
+        "guess": "CHESS",
+        "mask": ".....",
+        "confidence": 1.0962,
+        "unassisted": "CHESS",
+        "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "2D",
+        "guess": "HEGSETH",
+        "mask": "..G.E..",
+        "confidence": 1.1112,
+        "unassisted": "HEGSETH",
+        "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "7A",
+        "guess": "JOHAR",
+        "mask": "..H..",
+        "confidence": 1.1438,
+        "unassisted": "JOHAR",
+        "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "3D",
+        "guess": "NIA",
+        "mask": ".I.",
+        "confidence": 1.0088,
+        "unassisted": "NIA",
+        "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "6D",
+        "guess": "SIR",
+        "mask": "S.R",
+        "confidence": 0.728,
+        "unassisted": "SIR",
+        "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "1D",
+        "guess": "",
+        "mask": "...N",
+        "confidence": 0,
+        "unassisted": "",
+        "candidates": 0,
+        "prior_misses": 0,
+        "outcome": "blank"
+      },
+      {
+        "word": "2A",
+        "guess": "",
+        "mask": "H...",
+        "confidence": 0,
+        "unassisted": "",
+        "candidates": 0,
+        "prior_misses": 1,
+        "outcome": "blank"
+      }
+    ]
+  }
+}

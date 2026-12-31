@@ -1,4 +1,4 @@
-# Optional preprocessing only. Replay runs on Python 3.12's standard library.
+# Optional preprocessing and PDF export. Replay uses only Python 3.12's standard library.
 beautifulsoup4==4.12.3
 requests==2.32.3
 click==8.1.8
@@ -7,3 +7,4 @@ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0
 numpy==2.6.0
 onnxruntime==1.32.0
 tokenizers==0.22.2
+reportlab==4.4.7

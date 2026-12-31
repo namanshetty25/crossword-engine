@@ -1,0 +1,334 @@
+{
+  "evidence": {
+    "1D": {
+      "style": "direct",
+      "rule": "phrase",
+      "span": "Mistral unveils 2 new AI models, Mistral 5 Nano and Flash, developed with Nvidia",
+      "category": "headline",
+      "crosses": [
+        "4A"
+      ]
+    },
+    "2D": {
+      "style": "direct",
+      "rule": "role",
+      "span": "Bowling coach Sairaj Bahutule",
+      "category": "headline",
+      "crosses": [
+        "4A",
+        "7A",
+        "8A"
+      ]
+    },
+    "3D": {
+      "style": "question",
+      "rule": "surname",
+      "span": "Jacqueline Fernandez got gifts worth Rs 7 cr in 6 months from Sukesh Chandrashekhar",
+      "category": "headline",
+      "crosses": [
+        "4A",
+        "7A",
+        "8A"
+      ]
+    },
+    "4A": {
+      "style": "indirect",
+      "rule": "initial",
+      "span": "Kerala State Chalachitra Academy (KSCA)",
+      "category": "entertainment",
+      "crosses": [
+        "1D",
+        "2D",
+        "3D"
+      ]
+    },
+    "5D": {
+      "style": "direct",
+      "rule": "role",
+      "span": "Telugu star Nagarjuna Akkineni",
+      "category": "entertainment",
+      "crosses": [
+        "6A",
+        "8A"
+      ]
+    },
+    "6A": {
+      "style": "direct",
+      "rule": "phrase",
+      "span": "India vs Sri Lanka, Live on Star Sports Network and JioHotstar, 2 pm",
+      "category": "sports",
+      "crosses": [
+        "5D"
+      ]
+    },
+    "7A": {
+      "style": "direct",
+      "rule": "role",
+      "span": "Nvidia CEO Jensen Huang",
+      "category": "current_affairs",
+      "crosses": [
+        "2D",
+        "3D"
+      ]
+    },
+    "8A": {
+      "style": "question",
+      "rule": "who",
+      "span": "Pietersen says off-field issues affecting Jansen",
+      "category": "headline",
+      "crosses": [
+        "2D",
+        "3D",
+        "5D"
+      ]
+    }
+  },
+  "attempts": {
+    "sports_fan": [
+      {
+        "word": "6A",
+        "guess": "SRI",
+        "mask": "...",
+        "confidence": 1.1975,
+        "unassisted": "SRI",
+        "candidates": 3,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "2D",
+        "guess": "BAHUTULE",
+        "mask": "........",
+        "confidence": 1.1583,
+        "unassisted": "BAHUTULE",
+        "candidates": 25,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "3D",
+        "guess": "FERNANDEZ",
+        "mask": ".........",
+        "confidence": 1.1525,
+        "unassisted": "FERNANDEZ",
+        "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "8A",
+        "guess": "PIETERSEN",
+        "mask": "..E.E....",
+        "confidence": 1.09,
+        "unassisted": "PIETERSEN",
+        "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "1D",
+        "guess": "NANO",
+        "mask": "....",
+        "confidence": 0.9312,
+        "unassisted": "NANO",
+        "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "4A",
+        "guess": "",
+        "mask": "A.A.E..",
+        "confidence": 0,
+        "unassisted": "",
+        "candidates": 0,
+        "prior_misses": 0,
+        "outcome": "blank"
+      },
+      {
+        "word": "5D",
+        "guess": "",
+        "mask": "...I..N.",
+        "confidence": 0,
+        "unassisted": "",
+        "candidates": 0,
+        "prior_misses": 1,
+        "outcome": "blank"
+      },
+      {
+        "word": "7A",
+        "guess": "",
+        "mask": ".U.N.",
+        "confidence": 0,
+        "unassisted": "",
+        "candidates": 0,
+        "prior_misses": 2,
+        "outcome": "blank"
+      }
+    ],
+    "entertainment_fan": [
+      {
+        "word": "3D",
+        "guess": "FERNANDEZ",
+        "mask": ".........",
+        "confidence": 1.2325,
+        "unassisted": "FERNANDEZ",
+        "candidates": 10,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "5D",
+        "guess": "AKKINENI",
+        "mask": "........",
+        "confidence": 1.1281,
+        "unassisted": "AKKINENI",
+        "candidates": 16,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "2D",
+        "guess": "BAHUTULE",
+        "mask": "........",
+        "confidence": 1.0716,
+        "unassisted": "BAHUTULE",
+        "candidates": 2,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "8A",
+        "guess": "PIETERSEN",
+        "mask": "..E.E...N",
+        "confidence": 1.145,
+        "unassisted": "PIETERSEN",
+        "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "1D",
+        "guess": "NANO",
+        "mask": "....",
+        "confidence": 0.9312,
+        "unassisted": "NANO",
+        "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "4A",
+        "guess": "ACADEMY",
+        "mask": "A.A.E..",
+        "confidence": 0.8141,
+        "unassisted": "AFFAIRS",
+        "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "7A",
+        "guess": "SUNNY",
+        "mask": ".U.N.",
+        "confidence": 0.4,
+        "unassisted": "",
+        "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "wrong"
+      },
+      {
+        "word": "6A",
+        "guess": "",
+        "mask": "..I",
+        "confidence": 0,
+        "unassisted": "",
+        "candidates": 0,
+        "prior_misses": 1,
+        "outcome": "blank"
+      }
+    ],
+    "current_affairs_fan": [
+      {
+        "word": "3D",
+        "guess": "FERNANDEZ",
+        "mask": ".........",
+        "confidence": 1.1525,
+        "unassisted": "FERNANDEZ",
+        "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "2D",
+        "guess": "BAHUTULE",
+        "mask": "........",
+        "confidence": 1.0716,
+        "unassisted": "BAHUTULE",
+        "candidates": 2,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "7A",
+        "guess": "HUANG",
+        "mask": ".U.N.",
+        "confidence": 1.1674,
+        "unassisted": "HUANG",
+        "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "8A",
+        "guess": "PIETERSEN",
+        "mask": "..E.E....",
+        "confidence": 1.065,
+        "unassisted": "PIETERSEN",
+        "candidates": 1,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "1D",
+        "guess": "NANO",
+        "mask": "....",
+        "confidence": 1.0112,
+        "unassisted": "NANO",
+        "candidates": 11,
+        "prior_misses": 0,
+        "outcome": "hit"
+      },
+      {
+        "word": "4A",
+        "guess": "",
+        "mask": "A.A.E..",
+        "confidence": 0,
+        "unassisted": "",
+        "candidates": 0,
+        "prior_misses": 0,
+        "outcome": "blank"
+      },
+      {
+        "word": "5D",
+        "guess": "",
+        "mask": "......N.",
+        "confidence": 0,
+        "unassisted": "",
+        "candidates": 0,
+        "prior_misses": 1,
+        "outcome": "blank"
+      },
+      {
+        "word": "6A",
+        "guess": "",
+        "mask": "...",
+        "confidence": 0,
+        "unassisted": "",
+        "candidates": 0,
+        "prior_misses": 2,
+        "outcome": "blank"
+      }
+    ]
+  }
+}

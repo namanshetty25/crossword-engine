@@ -2,42 +2,42 @@
   "puzzle_id": "final-3",
   "news_date": "2026-12-30",
   "grid": [
-    "####K####",
-    "##PARTY##",
-    "####I#A##",
-    "##F#S#S#A",
-    "SMITH#H#W",
-    "##L#N#A#A",
-    "TAMTA#S#R",
-    "######V#D",
-    "#VINICIUS"
+    "#KHANDURI",
+    "F#######S",
+    "I####K##R",
+    "L####A##A",
+    "MUKHERJEE",
+    "##U##A##L",
+    "#CROWN###",
+    "##T######",
+    "HAZARE###"
   ],
   "words": [
     {
-      "id": "1D",
-      "direction": "down",
+      "id": "1A",
+      "direction": "across",
       "row": 1,
-      "col": 5,
-      "answer": "KRISHNA",
-      "clue": "First name of Mukherjee, who announces separation after 3 years of marriage",
-      "topic": "entertainment",
+      "col": 2,
+      "answer": "KHANDURI",
+      "clue": "BJP’s big women push for Uttarakhand polls, appoints Ritu ___ as campaign panel head",
+      "topic": "current_affairs",
       "source": {
-        "title": "Krishna Mukherjee announces separation after 3 years of marriage: ‘To new beginnings’",
-        "url": "https://indianexpress.com/article/entertainment/television/krishna-mukherjee-announces-separation-husband-chirag-batliwala-after-3-years-of-marriage-11027091/",
+        "title": "BJP’s big women push for Uttarakhand polls, appoints Ritu Khanduri as campaign panel head",
+        "url": "https://indianexpress.com/article/political-pulse/bjp-women-push-for-uttarakhand-polls-ritu-khanduri-campaign-panel-head-11027053/",
         "published_date": "2026-12-30"
       }
     },
     {
-      "id": "2A",
-      "direction": "across",
-      "row": 2,
-      "col": 3,
-      "answer": "PARTY",
-      "clue": "Congress leaders dismiss Samajwadi ___’s offer of 44 seats for UP polls",
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "ISRAEL",
+      "clue": "Omani flydubai co-pilot to stand trial over ___ plane plot",
       "topic": "current_affairs",
       "source": {
-        "title": "‘A joke’: Congress leaders dismiss Samajwadi Party’s offer of 44 seats for UP polls",
-        "url": "https://indianexpress.com/article/political-pulse/up-alliance-on-brink-samajwadi-party-offers-50-seats-congress-rejects-akhilesh-yadav-priyanka-gandhi-talks-11027242/",
+        "title": "Indian-origin pilot attacked: Omani flydubai co-pilot to stand trial over Israel plane plot",
+        "url": "https://indianexpress.com/article/world/omani-flydubai-co-pilot-trial-uae-ben-gurion-airport-plot-indian-captain-smit-machchhar-11027206/",
         "published_date": "2026-12-30"
       }
     },
@@ -45,21 +45,7 @@
       "id": "3D",
       "direction": "down",
       "row": 2,
-      "col": 7,
-      "answer": "YASHASVI",
-      "clue": "Former Indian selector on ___ Jaiswal",
-      "topic": "sports",
-      "source": {
-        "title": "‘Very hard to ignore him’: Former Indian selector on Yashasvi Jaiswal",
-        "url": "https://indianexpress.com/article/sports/cricket/dilip-vengsarkar-backs-yashasvi-jaiswal-2027-world-cup-vijay-hazare-trophy-11027124/",
-        "published_date": "2026-12-30"
-      }
-    },
-    {
-      "id": "4D",
-      "direction": "down",
-      "row": 4,
-      "col": 3,
+      "col": 1,
       "answer": "FILM",
       "clue": "The F in CBFC",
       "topic": "entertainment",
@@ -70,12 +56,12 @@
       }
     },
     {
-      "id": "5D",
+      "id": "4D",
       "direction": "down",
-      "row": 4,
-      "col": 9,
-      "answer": "AWARDS",
-      "clue": "Koffee With Karan’s Koffee ___",
+      "row": 3,
+      "col": 6,
+      "answer": "KARAN",
+      "clue": "Koffee With ___’s Koffee Awards",
       "topic": "entertainment",
       "source": {
         "title": "Koffee With Karan’s Koffee Awards: Shah Rukh Khan wins despite being a no-show",
@@ -84,12 +70,40 @@
       }
     },
     {
-      "id": "6A",
+      "id": "5A",
       "direction": "across",
       "row": 5,
       "col": 1,
-      "answer": "SMITH",
-      "clue": "Former South Africa captain Graeme ___",
+      "answer": "MUKHERJEE",
+      "clue": "Surname of Krishna, who announces separation after 3 years of marriage",
+      "topic": "entertainment",
+      "source": {
+        "title": "Krishna Mukherjee announces separation after 3 years of marriage: ‘To new beginnings’",
+        "url": "https://indianexpress.com/article/entertainment/television/krishna-mukherjee-announces-separation-husband-chirag-batliwala-after-3-years-of-marriage-11027091/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 3,
+      "answer": "KURTZ",
+      "clue": "CrowdStrike CEO George ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Anthropic drops zero-data retention guarantee for select Claude users: Report",
+        "url": "https://indianexpress.com/article/technology/artificial-intelligence/anthropic-claude-data-retention-policy-update-report-11027123/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "CROWN",
+      "clue": "The C in CPS",
       "topic": "sports",
       "source": {
         "title": "Former England cricketer accused of sexual assault and spiking drinks",
@@ -98,30 +112,16 @@
       }
     },
     {
-      "id": "7A",
-      "direction": "across",
-      "row": 7,
-      "col": 1,
-      "answer": "TAMTA",
-      "clue": "Almora MP Ajay ___",
-      "topic": "current_affairs",
-      "source": {
-        "title": "BJP’s big women push for Uttarakhand polls, appoints Ritu Khanduri as campaign panel head",
-        "url": "https://indianexpress.com/article/political-pulse/bjp-women-push-for-uttarakhand-polls-ritu-khanduri-campaign-panel-head-11027053/",
-        "published_date": "2026-12-30"
-      }
-    },
-    {
       "id": "8A",
       "direction": "across",
       "row": 9,
-      "col": 2,
-      "answer": "VINICIUS",
-      "clue": "Brazilian goalkeeper Diogenes ___ da Silva",
+      "col": 1,
+      "answer": "HAZARE",
+      "clue": "Yashasvi Jaiswal has been lighting up the ongoing Vijay ___ Trophy",
       "topic": "sports",
       "source": {
-        "title": "Neymar’s teammate Diogenes goes missing after fatal boat accident kills his mother, son",
-        "url": "https://indianexpress.com/article/sports/football/santos-goalkeeper-diogenes-vinicius-missing-brazil-boat-accident-buzios-11027065/",
+        "title": "‘Very hard to ignore him’: Former Indian selector on Yashasvi Jaiswal",
+        "url": "https://indianexpress.com/article/sports/cricket/dilip-vengsarkar-backs-yashasvi-jaiswal-2027-world-cup-vijay-hazare-trophy-11027124/",
         "published_date": "2026-12-30"
       }
     }
@@ -131,35 +131,35 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "2A",
-          "guess": "PARTY"
-        },
-        {
-          "word": "1D",
-          "guess": "KRISHNA"
-        },
-        {
-          "word": "3D",
-          "guess": "YASHASVI"
-        },
-        {
           "word": "8A",
-          "guess": "VINICIUS"
+          "guess": "HAZARE"
         },
         {
-          "word": "6A",
-          "guess": "SMITH"
+          "word": "5A",
+          "guess": "MUKHERJEE"
         },
         {
-          "word": "5D",
-          "guess": "AWARDS"
+          "word": "1A",
+          "guess": "KHANDURI"
+        },
+        {
+          "word": "2D",
+          "guess": "ISRAEL"
         },
         {
           "word": "4D",
-          "guess": ""
+          "guess": "KARAN"
         },
         {
           "word": "7A",
+          "guess": "CROWN"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
           "guess": ""
         }
       ],
@@ -170,35 +170,35 @@
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "2A",
-          "guess": "PARTY"
+          "word": "5A",
+          "guess": "MUKHERJEE"
         },
         {
-          "word": "1D",
-          "guess": "KRISHNA"
+          "word": "1A",
+          "guess": "KHANDURI"
         },
         {
-          "word": "3D",
-          "guess": "YASHASVI"
-        },
-        {
-          "word": "5D",
-          "guess": "AWARDS"
+          "word": "2D",
+          "guess": "ISRAEL"
         },
         {
           "word": "4D",
+          "guess": "KARAN"
+        },
+        {
+          "word": "3D",
           "guess": "FILM"
         },
         {
-          "word": "6A",
+          "word": "8A",
+          "guess": "GOLDEN"
+        },
+        {
+          "word": "6D",
           "guess": ""
         },
         {
           "word": "7A",
-          "guess": ""
-        },
-        {
-          "word": "8A",
           "guess": ""
         }
       ],
@@ -209,31 +209,31 @@
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "1D",
-          "guess": "KRISHNA"
+          "word": "1A",
+          "guess": "KHANDURI"
         },
         {
-          "word": "2A",
-          "guess": "PARTY"
+          "word": "5A",
+          "guess": "MUKHERJEE"
         },
         {
-          "word": "3D",
-          "guess": "YASHASVI"
+          "word": "6D",
+          "guess": "KURTZ"
         },
         {
-          "word": "5D",
-          "guess": "AWARDS"
-        },
-        {
-          "word": "7A",
-          "guess": "TAMTA"
+          "word": "2D",
+          "guess": "ISRAEL"
         },
         {
           "word": "4D",
-          "guess": ""
+          "guess": "KARAN"
         },
         {
-          "word": "6A",
+          "word": "7A",
+          "guess": "ARYAN"
+        },
+        {
+          "word": "3D",
           "guess": ""
         },
         {

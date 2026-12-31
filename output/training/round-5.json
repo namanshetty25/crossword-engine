@@ -2,64 +2,22 @@
   "puzzle_id": "round-5",
   "news_date": "2026-12-18",
   "grid": [
-    "########P",
-    "#AKKINENI",
-    "###O#A##E",
-    "##KHAN##T",
-    "#J#L#O##E",
-    "MOQIM###R",
-    "#S######S",
-    "#H######E",
-    "WING####N"
+    "N#B#F####",
+    "ACADEMY#A",
+    "N#H#R###K",
+    "O#U#N###K",
+    "##T#A#SRI",
+    "#HUANG##N",
+    "##L#D###E",
+    "PIETERSEN",
+    "####Z###I"
   ],
   "words": [
     {
       "id": "1D",
       "direction": "down",
       "row": 1,
-      "col": 9,
-      "answer": "PIETERSEN",
-      "clue": "Who says off-field issues affecting Jansen?",
-      "topic": "sports",
-      "source": {
-        "title": "‘Looks really down in dumps’: Pietersen says off-field issues affecting Jansen",
-        "url": "https://indianexpress.com/article/sports/cricket/marco-jansen-kevin-pietersen-down-in-dumps-ipl-psl-controversy-11011888/",
-        "published_date": "2026-12-18"
-      }
-    },
-    {
-      "id": "2A",
-      "direction": "across",
-      "row": 2,
-      "col": 2,
-      "answer": "AKKINENI",
-      "clue": "Telugu star Nagarjuna ___",
-      "topic": "entertainment",
-      "source": {
-        "title": "Nagarjuna was ‘deeply hurt’ after son Naga Chaitanya’s divorce from Samantha: ‘She was like a daughter’",
-        "url": "https://indianexpress.com/article/entertainment/telugu/nagarjuna-was-deeply-hurt-after-son-naga-chaitanya-divorce-from-samantha-ruth-prabu-11011898/",
-        "published_date": "2026-12-18"
-      }
-    },
-    {
-      "id": "3D",
-      "direction": "down",
-      "row": 2,
-      "col": 4,
-      "answer": "KOHLI",
-      "clue": "Akhtar urges Virat ___ to come back to Tests",
-      "topic": "sports",
-      "source": {
-        "title": "‘You must score 100 centuries’: Akhtar urges Virat Kohli to come back to Tests",
-        "url": "https://indianexpress.com/article/sports/cricket/shoaib-akhtar-virat-kohli-test-retirement-100-centuries-11011546/",
-        "published_date": "2026-12-18"
-      }
-    },
-    {
-      "id": "4D",
-      "direction": "down",
-      "row": 2,
-      "col": 6,
+      "col": 1,
       "answer": "NANO",
       "clue": "Mistral unveils 2 new AI models, Mistral 5 ___ and Flash, developed with Nvidia",
       "topic": "current_affairs",
@@ -70,30 +28,72 @@
       }
     },
     {
-      "id": "5A",
-      "direction": "across",
-      "row": 4,
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
       "col": 3,
-      "answer": "KHAN",
-      "clue": "Imran ___, Bhumi Pednekar and Gurfateh get caught in a messy love triangle",
-      "topic": "entertainment",
+      "answer": "BAHUTULE",
+      "clue": "Bowling coach Sairaj ___",
+      "topic": "sports",
       "source": {
-        "title": "Adhure Hum Adhure Tum trailer: Imran Khan, Bhumi Pednekar and Gurfateh get caught in a messy love triangle",
-        "url": "https://indianexpress.com/article/entertainment/bollywood/adhure-hum-adhure-tum-trailer-imran-khan-bhumi-pednekar-gurfateh-pirzada-11011484/",
+        "title": "Mohammed Siraj is definitely in thick of things: Bowling coach Sairaj Bahutule",
+        "url": "https://indianexpress.com/article/sports/cricket/sairaj-bahutule-mohammed-siraj-odi-world-cup-chances-india-11011683/",
         "published_date": "2026-12-18"
       }
     },
     {
-      "id": "6D",
+      "id": "3D",
       "direction": "down",
-      "row": 5,
-      "col": 2,
-      "answer": "JOSHI",
-      "clue": "BJYM president Hemang ___",
-      "topic": "current_affairs",
+      "row": 1,
+      "col": 5,
+      "answer": "FERNANDEZ",
+      "clue": "Surname of Jacqueline, who got gifts worth Rs 7 cr in 6 months from Sukesh Chandrashekhar",
+      "topic": "entertainment",
       "source": {
-        "title": "Pitch Your Budget: BJP’s big consultation plan for youth outreach",
-        "url": "https://indianexpress.com/article/political-pulse/pitch-your-budget-bjps-big-consultation-plan-for-youth-outreach-11011441/",
+        "title": "Jacqueline Fernandez got gifts worth Rs 7 cr in 6 months from Sukesh Chandrashekhar",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/jacqueline-fernandez-sukesh-chandrashekhar-netflix-love-scam-aur-dhokha-rs-7-crore-gifts-in-6-months-11011458/",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "ACADEMY",
+      "clue": "The A in KSCA",
+      "topic": "entertainment",
+      "source": {
+        "title": "IFFK 2026: Keralam CM promises permanent venue for fest; Gugu’s World, Chevittorma and Selvi win big",
+        "url": "https://indianexpress.com/article/entertainment/malayalam/iffk-2026-cm-promises-permanent-venue-for-fest-gugus-world-chevittorma-and-selvi-win-big-11011879/",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "AKKINENI",
+      "clue": "Telugu star Nagarjuna ___",
+      "topic": "entertainment",
+      "source": {
+        "title": "Nagarjuna was ‘deeply hurt’ after son Naga Chaitanya’s divorce from Samantha: ‘She was like a daughter’",
+        "url": "https://indianexpress.com/article/entertainment/telugu/nagarjuna-was-deeply-hurt-after-son-naga-chaitanya-divorce-from-samantha-ruth-prabu-11011898/",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 7,
+      "answer": "SRI",
+      "clue": "India vs ___ Lanka, Live on Star Sports Network and JioHotstar, 2 pm",
+      "topic": "sports",
+      "source": {
+        "title": "India’s spin web unravels as Jadeja, Kuldeep struggle to find their bite",
+        "url": "https://indianexpress.com/article/sports/cricket/india-spin-unravels-ravindra-jadeja-kuldeep-yadav-struggle-11011775/",
         "published_date": "2026-12-18"
       }
     },
@@ -101,27 +101,27 @@
       "id": "7A",
       "direction": "across",
       "row": 6,
-      "col": 1,
-      "answer": "MOQIM",
-      "clue": "Pakistan spinner Sufyan ___",
-      "topic": "sports",
+      "col": 2,
+      "answer": "HUANG",
+      "clue": "Nvidia CEO Jensen ___",
+      "topic": "current_affairs",
       "source": {
-        "title": "Unacceptable: Akhtar slams India, Pakistan players’ conduct during recent matches",
-        "url": "https://indianexpress.com/article/sports/cricket/shoaib-akhtar-slams-india-pakistan-players-conduct-recent-matches-11011588/",
+        "title": "100 Nvidia chips stolen from Taiwan’s Foxconn, smuggled to China, Hong Kong",
+        "url": "https://indianexpress.com/article/world/foxconn-fires-staff-100-nvidia-chips-stolen-taiwan-smuggle-china-hong-kong-jensen-huang-11011752/",
         "published_date": "2026-12-18"
       }
     },
     {
       "id": "8A",
       "direction": "across",
-      "row": 9,
+      "row": 8,
       "col": 1,
-      "answer": "WING",
-      "clue": "The W in EOW",
-      "topic": "entertainment",
+      "answer": "PIETERSEN",
+      "clue": "Who says off-field issues affecting Jansen?",
+      "topic": "sports",
       "source": {
-        "title": "Jacqueline Fernandez got gifts worth Rs 7 cr in 6 months from Sukesh Chandrashekhar",
-        "url": "https://indianexpress.com/article/entertainment/bollywood/jacqueline-fernandez-sukesh-chandrashekhar-netflix-love-scam-aur-dhokha-rs-7-crore-gifts-in-6-months-11011458/",
+        "title": "‘Looks really down in dumps’: Pietersen says off-field issues affecting Jansen",
+        "url": "https://indianexpress.com/article/sports/cricket/marco-jansen-kevin-pietersen-down-in-dumps-ipl-psl-controversy-11011888/",
         "published_date": "2026-12-18"
       }
     }
@@ -131,35 +131,35 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "5A",
-          "guess": "KHAN"
+          "word": "6A",
+          "guess": "SRI"
+        },
+        {
+          "word": "2D",
+          "guess": "BAHUTULE"
         },
         {
           "word": "3D",
-          "guess": "KOHLI"
-        },
-        {
-          "word": "7A",
-          "guess": "MOQIM"
-        },
-        {
-          "word": "4D",
-          "guess": "NANO"
-        },
-        {
-          "word": "1D",
-          "guess": "PIETERSEN"
-        },
-        {
-          "word": "2A",
-          "guess": ""
-        },
-        {
-          "word": "6D",
-          "guess": ""
+          "guess": "FERNANDEZ"
         },
         {
           "word": "8A",
+          "guess": "PIETERSEN"
+        },
+        {
+          "word": "1D",
+          "guess": "NANO"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
           "guess": ""
         }
       ],
@@ -170,35 +170,35 @@
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "5A",
-          "guess": "KHAN"
-        },
-        {
           "word": "3D",
-          "guess": "KOHLI"
+          "guess": "FERNANDEZ"
         },
         {
-          "word": "2A",
+          "word": "5D",
           "guess": "AKKINENI"
         },
         {
-          "word": "4D",
-          "guess": "NANO"
-        },
-        {
-          "word": "1D",
-          "guess": "PIETERSEN"
+          "word": "2D",
+          "guess": "BAHUTULE"
         },
         {
           "word": "8A",
-          "guess": "WING"
+          "guess": "PIETERSEN"
         },
         {
-          "word": "6D",
-          "guess": ""
+          "word": "1D",
+          "guess": "NANO"
+        },
+        {
+          "word": "4A",
+          "guess": "ACADEMY"
         },
         {
           "word": "7A",
+          "guess": "SUNNY"
+        },
+        {
+          "word": "6A",
           "guess": ""
         }
       ],
@@ -209,35 +209,35 @@
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "5A",
-          "guess": "KHAN"
-        },
-        {
           "word": "3D",
-          "guess": "KOHLI"
+          "guess": "FERNANDEZ"
         },
         {
-          "word": "4D",
-          "guess": "NANO"
-        },
-        {
-          "word": "6D",
-          "guess": "JOSHI"
-        },
-        {
-          "word": "1D",
-          "guess": "PIETERSEN"
-        },
-        {
-          "word": "2A",
-          "guess": ""
+          "word": "2D",
+          "guess": "BAHUTULE"
         },
         {
           "word": "7A",
-          "guess": ""
+          "guess": "HUANG"
         },
         {
           "word": "8A",
+          "guess": "PIETERSEN"
+        },
+        {
+          "word": "1D",
+          "guess": "NANO"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
           "guess": ""
         }
       ],

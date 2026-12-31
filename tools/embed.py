@@ -78,6 +78,13 @@ class Encoder:
         return vectors
 
 
+def compile_day(encoder, file, out):
+    data = encoder.compile(json.loads(gzip.decompress(file.read_bytes())))
+    raw = json.dumps(data, sort_keys=True, separators=(",", ":")).encode()
+    (out / file.name).write_bytes(gzip.compress(raw, mtime=0))
+    print(file.name, len(data), flush=True)
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument(
@@ -92,10 +99,7 @@ def main():
     encoder = Encoder(Path("cache/model"))
     for root in args.folders:
         for file in sorted(root.glob("????-??-??.json.gz")):
-            data = encoder.compile(json.loads(gzip.decompress(file.read_bytes())))
-            raw = json.dumps(data, sort_keys=True, separators=(",", ":")).encode()
-            (args.out / file.name).write_bytes(gzip.compress(raw, mtime=0))
-            print(file.name, len(data), flush=True)
+            compile_day(encoder, file, args.out)
 
 
 if __name__ == "__main__":

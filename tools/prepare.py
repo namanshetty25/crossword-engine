@@ -1,14 +1,15 @@
 """Turn articles into separate linguistic evidence and reader indexes."""
 
 import argparse
-from collections import Counter
 import gzip
 import json
-from pathlib import Path
 import re
+from collections import Counter
+from pathlib import Path
 
 import spacy
 from spacy.tokens import DocBin
+
 from crossword.player import reading
 
 
@@ -17,7 +18,6 @@ def clauses(article):
     title = article["title"]
     pieces = re.split(r"[;:]\s+|\s+[–—]\s+", title)
     for text in pieces:
-
         if 4 <= len(text.split()) <= 22:
             yield True, text
     for line in re.split(r"(?<=[.!?])\s+", article["body"])[:50]:
@@ -109,13 +109,19 @@ def questions(doc, headline):
             continue
         if ent.label_ == "PERSON" and 1 <= len(ent) <= 2 and valid(ent[-1].text):
             if len(ent) == 2 and ent[0].is_title:
-                yield ent[
-                    -1
-                ].text, f"Surname of {ent[0].text}, who {tail}", "surname", 5.2
+                yield (
+                    ent[-1].text,
+                    f"Surname of {ent[0].text}, who {tail}",
+                    "surname",
+                    5.2,
+                )
                 if valid(ent[0].text):
-                    yield ent[
-                        0
-                    ].text, f"First name of {ent[1].text}, who {tail}", "first", 4.3
+                    yield (
+                        ent[0].text,
+                        f"First name of {ent[1].text}, who {tail}",
+                        "first",
+                        4.3,
+                    )
             elif len(ent) == 1 and any(
                 t.ent_type_ in ("ORG", "GPE", "PERSON") for t in doc[ent.end :]
             ):
