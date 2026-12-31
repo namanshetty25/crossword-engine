@@ -1,0 +1,12 @@
+__pycache__/
+cache/
+.venv/
+.format/
+verify/
+*.zip
+*.jsonl
+pilot-*.json
+front.html
+links.json
+proof.png
+report_build.py

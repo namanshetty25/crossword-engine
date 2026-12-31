@@ -1,0 +1,257 @@
+[
+  {
+    "round": 1,
+    "date": "2026-12-14",
+    "solved": {
+      "sports_fan": 4,
+      "entertainment_fan": 4,
+      "current_affairs_fan": 4
+    },
+    "types": {
+      "1A": "entertainment",
+      "2D": "current_affairs",
+      "3A": "sports",
+      "3D": "headline",
+      "4D": "current_affairs",
+      "5A": "headline",
+      "6D": "entertainment",
+      "7A": "sports"
+    },
+    "before": {
+      "headline": 2,
+      "sports": 2,
+      "entertainment": 2,
+      "current_affairs": 2
+    },
+    "after": {
+      "headline": 5,
+      "sports": 1,
+      "entertainment": 1,
+      "current_affairs": 1
+    },
+    "cumulative_hits_over_attempts": {
+      "sports_fan": {
+        "headline": "2/2",
+        "sports": "2/2",
+        "entertainment": "0/2",
+        "current_affairs": "0/1"
+      },
+      "entertainment_fan": {
+        "headline": "2/2",
+        "sports": "0/2",
+        "entertainment": "2/2",
+        "current_affairs": "0/2"
+      },
+      "current_affairs_fan": {
+        "headline": "2/2",
+        "sports": "0/2",
+        "entertainment": "0/2",
+        "current_affairs": "2/2"
+      }
+    }
+  },
+  {
+    "round": 2,
+    "date": "2026-12-15",
+    "solved": {
+      "sports_fan": 6,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 6
+    },
+    "types": {
+      "1D": "headline",
+      "2D": "entertainment",
+      "3A": "headline",
+      "3D": "headline",
+      "4A": "headline",
+      "5D": "headline",
+      "6A": "sports",
+      "7A": "current_affairs"
+    },
+    "before": {
+      "headline": 5,
+      "sports": 1,
+      "entertainment": 1,
+      "current_affairs": 1
+    },
+    "after": {
+      "headline": 5,
+      "sports": 1,
+      "entertainment": 1,
+      "current_affairs": 1
+    },
+    "cumulative_hits_over_attempts": {
+      "sports_fan": {
+        "headline": "7/7",
+        "sports": "3/3",
+        "entertainment": "0/3",
+        "current_affairs": "0/2"
+      },
+      "entertainment_fan": {
+        "headline": "7/7",
+        "sports": "0/3",
+        "entertainment": "3/3",
+        "current_affairs": "0/3"
+      },
+      "current_affairs_fan": {
+        "headline": "7/7",
+        "sports": "0/3",
+        "entertainment": "0/3",
+        "current_affairs": "3/3"
+      }
+    }
+  },
+  {
+    "round": 3,
+    "date": "2026-12-16",
+    "solved": {
+      "sports_fan": 6,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 6
+    },
+    "types": {
+      "1A": "entertainment",
+      "2D": "sports",
+      "3D": "headline",
+      "4D": "headline",
+      "5A": "headline",
+      "6D": "current_affairs",
+      "7A": "headline",
+      "8A": "headline"
+    },
+    "before": {
+      "headline": 5,
+      "sports": 1,
+      "entertainment": 1,
+      "current_affairs": 1
+    },
+    "after": {
+      "headline": 4,
+      "sports": 1,
+      "entertainment": 1,
+      "current_affairs": 2
+    },
+    "cumulative_hits_over_attempts": {
+      "sports_fan": {
+        "headline": "12/12",
+        "sports": "4/4",
+        "entertainment": "0/4",
+        "current_affairs": "0/3"
+      },
+      "entertainment_fan": {
+        "headline": "12/12",
+        "sports": "0/4",
+        "entertainment": "4/4",
+        "current_affairs": "0/4"
+      },
+      "current_affairs_fan": {
+        "headline": "12/12",
+        "sports": "0/4",
+        "entertainment": "0/4",
+        "current_affairs": "4/4"
+      }
+    }
+  },
+  {
+    "round": 4,
+    "date": "2026-12-17",
+    "solved": {
+      "sports_fan": 5,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 6
+    },
+    "types": {
+      "1D": "entertainment",
+      "2A": "current_affairs",
+      "3D": "current_affairs",
+      "4D": "sports",
+      "5A": "headline",
+      "5D": "headline",
+      "6A": "headline",
+      "7A": "headline"
+    },
+    "before": {
+      "headline": 4,
+      "sports": 1,
+      "entertainment": 1,
+      "current_affairs": 2
+    },
+    "after": {
+      "headline": 4,
+      "sports": 1,
+      "entertainment": 2,
+      "current_affairs": 1
+    },
+    "cumulative_hits_over_attempts": {
+      "sports_fan": {
+        "headline": "16/16",
+        "sports": "5/5",
+        "entertainment": "0/5",
+        "current_affairs": "0/5"
+      },
+      "entertainment_fan": {
+        "headline": "16/16",
+        "sports": "0/5",
+        "entertainment": "5/5",
+        "current_affairs": "0/6"
+      },
+      "current_affairs_fan": {
+        "headline": "16/16",
+        "sports": "0/5",
+        "entertainment": "0/5",
+        "current_affairs": "6/6"
+      }
+    }
+  },
+  {
+    "round": 5,
+    "date": "2026-12-18",
+    "solved": {
+      "sports_fan": 5,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 5
+    },
+    "types": {
+      "1D": "entertainment",
+      "2A": "entertainment",
+      "2D": "headline",
+      "3D": "headline",
+      "4A": "headline",
+      "5D": "current_affairs",
+      "6A": "headline",
+      "7A": "sports"
+    },
+    "before": {
+      "headline": 4,
+      "sports": 1,
+      "entertainment": 2,
+      "current_affairs": 1
+    },
+    "after": {
+      "headline": 4,
+      "sports": 2,
+      "entertainment": 1,
+      "current_affairs": 1
+    },
+    "cumulative_hits_over_attempts": {
+      "sports_fan": {
+        "headline": "20/20",
+        "sports": "6/6",
+        "entertainment": "0/7",
+        "current_affairs": "0/6"
+      },
+      "entertainment_fan": {
+        "headline": "20/20",
+        "sports": "0/6",
+        "entertainment": "7/7",
+        "current_affairs": "0/7"
+      },
+      "current_affairs_fan": {
+        "headline": "20/20",
+        "sports": "0/6",
+        "entertainment": "0/7",
+        "current_affairs": "7/7"
+      }
+    }
+  }
+]

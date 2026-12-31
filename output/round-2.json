@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-2",
+  "news_date": "2026-12-15",
+  "grid": [
+    "######W##",
+    "#E#DEMAND",
+    "#N#I##T##",
+    "#D#SYKES#",
+    "#G#C##R#R",
+    "WATSON##O",
+    "#M######B",
+    "ZELENSKYY",
+    "########N"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "WATER",
+      "clue": "South East ___’s funding flop makes it clear: Burnham must define ‘public control’",
+      "topic": "current_affairs",
+      "source": {
+        "title": "South East Water’s funding flop makes it clear: Burnham must define ‘public control’",
+        "url": "https://www.theguardian.com/business/2026/dec/15/south-east-waters-funding-flop-makes-it-clear-burnham-must-define-public-control",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 2,
+      "answer": "ENDGAME",
+      "clue": "The last Avengers film was called ___.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers: Doomsday review – collapse of the multiverse as Marvel hits the skids",
+        "url": "https://www.theguardian.com/film/2026/dec/15/avengers-doomsday-review-marvel-movie-x-men-fantastic-four-doctor-doom",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 4,
+      "answer": "DEMAND",
+      "clue": "BP predicts fossil fuel ___ will not start to fall until 2035 as it refocuses on production",
+      "topic": "current_affairs",
+      "source": {
+        "title": "BP predicts fossil fuel demand will not start to fall until 2035 as it refocuses on production",
+        "url": "https://www.theguardian.com/business/2026/dec/15/bp-refocus-fossil-fuel-production-predicts-demand-will-rise",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 4,
+      "answer": "DISCS",
+      "clue": "Radio 4 names Clare Balding as new host of Desert Island ___",
+      "topic": "entertainment",
+      "source": {
+        "title": "Radio 4 names Clare Balding as new host of Desert Island Discs",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/15/radio-4-names-clare-balding-new-host-desert-island-discs",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 4,
+      "answer": "SYKES",
+      "clue": "Hunt stuns Clayton and Searle edges out ___ on day of PDC World Darts drama",
+      "topic": "sports",
+      "source": {
+        "title": "Hunt stuns Clayton and Searle edges out Sykes on day of PDC World Darts drama",
+        "url": "https://www.theguardian.com/sport/2026/dec/15/pdc-world-darts-ryan-searle-tom-sykes-jonny-clayton-archie-self",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 9,
+      "answer": "ROBYN",
+      "clue": "The 50 best albums of 2026: No 4 – ___: Sexistential",
+      "topic": "entertainment",
+      "source": {
+        "title": "The 50 best albums of 2026: No 4 – Robyn: Sexistential",
+        "url": "https://www.theguardian.com/music/2026/dec/15/the-50-best-albums-of-2026-no-4-robyn-sexistential",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "WATSON",
+      "clue": "Sanders opened this season as the backup to Deshaun ___, who suffered a season-ending knee injury in week 10.",
+      "topic": "sports",
+      "source": {
+        "title": "Deion Sanders says critics tried to paint son Shedeur as a ‘dumb Negro’ before NFL draft",
+        "url": "https://www.theguardian.com/sport/2026/dec/15/deion-sanders-shedeur-critics-nfl-draft-cleveland-browns",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "ZELENSKYY",
+      "clue": "Trump refused to condemn Putin, saying ___ should call elections in Ukraine despite Russia’s continued aggression.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "G20 declaration makes no mention of Ukraine war after Lavrov controversy",
+        "url": "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches",
+        "published_date": "2026-12-15"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "SYKES"
+        },
+        {
+          "word": "6A",
+          "guess": "WATSON"
+        },
+        {
+          "word": "3A",
+          "guess": "DEMAND"
+        },
+        {
+          "word": "1D",
+          "guess": "WATER"
+        },
+        {
+          "word": "5D",
+          "guess": "ROBYN"
+        },
+        {
+          "word": "3D",
+          "guess": "DISCS"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "SYKES"
+        },
+        {
+          "word": "3A",
+          "guess": "DEMAND"
+        },
+        {
+          "word": "1D",
+          "guess": "WATER"
+        },
+        {
+          "word": "5D",
+          "guess": "ROBYN"
+        },
+        {
+          "word": "2D",
+          "guess": "ENDGAME"
+        },
+        {
+          "word": "3D",
+          "guess": "DISCS"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "SYKES"
+        },
+        {
+          "word": "7A",
+          "guess": "ZELENSKYY"
+        },
+        {
+          "word": "3A",
+          "guess": "DEMAND"
+        },
+        {
+          "word": "1D",
+          "guess": "WATER"
+        },
+        {
+          "word": "5D",
+          "guess": "ROBYN"
+        },
+        {
+          "word": "3D",
+          "guess": "DISCS"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

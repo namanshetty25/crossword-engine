@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-4",
+  "news_date": "2026-12-17",
+  "grid": [
+    "#O#######",
+    "#L#######",
+    "MIDDLE###",
+    "#V####T#L",
+    "#I##TRIBE",
+    "WATER#M#A",
+    "####U#E#G",
+    "##JAMES#U",
+    "####P###E"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "OLIVIA",
+      "clue": "Community was the central theme of ___ Rodrigo ’s own politically driven spectacle this year.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Neutrality is a cop-out: why 2026 was the year for politically aware pop music",
+        "url": "https://www.theguardian.com/music/2026/dec/17/2026-politics-pop-music",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "MIDDLE",
+      "clue": "However, global oil and gas prices have fallen back in recent months amid hopes of de-escalation in the ___ East.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Bank of England leaves interest rates on hold at 4%",
+        "url": "https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 4,
+      "col": 7,
+      "answer": "TIMES",
+      "clue": "In an opinion piece for the ___, HSBC’s chief AI officer, David Rice, said the bank’s caution was justified.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "HSBC prevents AI agents from accessing customer accounts",
+        "url": "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "LEAGUE",
+      "clue": "Within four minutes of the restart a true touch of Premier ___ class put distance between the teams.",
+      "topic": "sports",
+      "source": {
+        "title": "Barry at the double as dominant Everton end Fleetwood’s Carabao Cup adventure",
+        "url": "https://www.theguardian.com/football/2026/dec/17/fleetwood-everton-carabao-cup-quarter-final-match-report",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 5,
+      "answer": "TRIBE",
+      "clue": "Asa ___ ‘enjoying every minute’ of remarkable England debut in South Africa",
+      "topic": "sports",
+      "source": {
+        "title": "Asa Tribe ‘enjoying every minute’ of remarkable England debut in South Africa",
+        "url": "https://www.theguardian.com/sport/2026/dec/17/tribe-enjoying-every-minute-of-remarkable-england-debut-against-south-africa",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 5,
+      "answer": "TRUMP",
+      "clue": "Egypt to train new police force in Gaza after deal with ___’s Board of Peace",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
+        "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "WATER",
+      "clue": "Failing ___ companies to become public-owned or not for profit, says Burnham",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Failing water companies to become public-owned or not for profit, says Burnham",
+        "url": "https://www.theguardian.com/business/2026/dec/17/failing-water-companies-public-owned-not-for-profit-burnham-10-year-plan",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 3,
+      "answer": "JAMES",
+      "clue": "Robert Pattinson will be a ‘rock star ___ Bond’, says director Denis Villeneuve",
+      "topic": "entertainment",
+      "source": {
+        "title": "Robert Pattinson will be a ‘rock star James Bond’, says director Denis Villeneuve",
+        "url": "https://www.theguardian.com/film/2026/dec/17/robert-pattinson-rock-star-james-bond-director-denis-villeneuve",
+        "published_date": "2026-12-17"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "LEAGUE"
+        },
+        {
+          "word": "7A",
+          "guess": "JAMES"
+        },
+        {
+          "word": "5D",
+          "guess": "TRUMP"
+        },
+        {
+          "word": "5A",
+          "guess": "TRIBE"
+        },
+        {
+          "word": "6A",
+          "guess": "WATER"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "OLIVIA"
+        },
+        {
+          "word": "7A",
+          "guess": "JAMES"
+        },
+        {
+          "word": "5D",
+          "guess": "TRUMP"
+        },
+        {
+          "word": "5A",
+          "guess": "TRIBE"
+        },
+        {
+          "word": "6A",
+          "guess": "WATER"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "TIMES"
+        },
+        {
+          "word": "7A",
+          "guess": "JAMES"
+        },
+        {
+          "word": "5D",
+          "guess": "TRUMP"
+        },
+        {
+          "word": "2A",
+          "guess": "MIDDLE"
+        },
+        {
+          "word": "5A",
+          "guess": "TRIBE"
+        },
+        {
+          "word": "6A",
+          "guess": "WATER"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

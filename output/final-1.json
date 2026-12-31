@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-21",
+  "grid": [
+    "######R#A",
+    "####BRAND",
+    "####R#C#E",
+    "VILLA#H#L",
+    "A#U#N#I#A",
+    "L#K#D#N#I",
+    "LEEDS###D",
+    "I#######E",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "RACHIN",
+      "clue": "The match‑winning moment supplied by ___ Ravindra’s part‑time spin.",
+      "topic": "sports",
+      "source": {
+        "title": "Australia are in disarray with trans-Tasman sibling power inverted. Time to send an SOS",
+        "url": "https://www.theguardian.com/sport/2026/dec/21/australia-must-recall-nathan-lyon-as-injury-decimates-bowling-attack",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "ADELAIDE",
+      "clue": "New Zealand logged a famous 77-run victory over Australia in a nerve-jangling second Test in ___.",
+      "topic": "sports",
+      "source": {
+        "title": "New Zealand secure famous last-gasp Test win over injury-ravaged Australia",
+        "url": "https://www.theguardian.com/sport/2026/dec/21/australia-new-zealand-second-test-day-five-report",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 5,
+      "answer": "BRAND",
+      "clue": "If confirmed, this would put it ahead of ___ New Day’s $360m (£282m), which was released in July.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Dunesday has landed: Avengers: Doomsday and Dune: Part Three break records at the box office",
+        "url": "https://www.theguardian.com/film/2026/dec/21/avengers-doomsday-dune-part-three-break-records-dunesday-box-office",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "BRANDS",
+      "clue": "Tobacco firm Imperial ___ rejects fresh £29bn bid from US and Japanese rivals",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Tobacco firm Imperial Brands rejects fresh £29bn bid from US and Japanese rivals",
+        "url": "https://www.theguardian.com/business/2026/dec/21/tobacco-group-imperial-brands-bid-ftse-100-altria-japan-tobacco",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "VILLA",
+      "clue": "Alysson’s double punishes Chelsea before red-card chaos engulfs Aston ___",
+      "topic": "sports",
+      "source": {
+        "title": "Alysson’s double punishes Chelsea before red-card chaos engulfs Aston Villa",
+        "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-aston-villa-premier-league-match-report",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "VALLI",
+      "clue": "Under our skin: Frankie ___’s 10 greatest recordings",
+      "topic": "entertainment",
+      "source": {
+        "title": "Under our skin: Frankie Valli’s 10 greatest recordings",
+        "url": "https://www.theguardian.com/music/2026/dec/21/under-our-skin-frankie-vallis-10-greatest-recordings",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "LUKE",
+      "clue": "‘Next ___ Littler’ Archie Self wows world darts championship crowd with comeback",
+      "topic": "sports",
+      "source": {
+        "title": "‘Next Luke Littler’ Archie Self wows world darts championship crowd with comeback",
+        "url": "https://www.theguardian.com/sport/2026/dec/21/pdc-world-darts-luke-littler-manchester-united-second-round",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "LEEDS",
+      "clue": "Verdaguer hopes to intervene by exploiting a surprise discovery made at ___ University more than a decade ago.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "How a common mineral could help Europe’s ski resorts hold off climate crisis",
+        "url": "https://www.theguardian.com/world/2026/dec/21/how-common-mineral-could-save-europe-ski-resorts-climate-crisis",
+        "published_date": "2026-12-21"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "RACHIN"
+        },
+        {
+          "word": "3D",
+          "guess": "BRANDS"
+        },
+        {
+          "word": "4D",
+          "guess": "VALLI"
+        },
+        {
+          "word": "5D",
+          "guess": "LUKE"
+        },
+        {
+          "word": "2D",
+          "guess": "ADELAIDE"
+        },
+        {
+          "word": "4A",
+          "guess": "VILLA"
+        },
+        {
+          "word": "3A",
+          "guess": "BOARD"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "BRAND"
+        },
+        {
+          "word": "3D",
+          "guess": "BRANDS"
+        },
+        {
+          "word": "4D",
+          "guess": "VALLI"
+        },
+        {
+          "word": "5D",
+          "guess": "LUKE"
+        },
+        {
+          "word": "4A",
+          "guess": "VILLA"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "LEEDS"
+        },
+        {
+          "word": "3D",
+          "guess": "BRANDS"
+        },
+        {
+          "word": "4D",
+          "guess": "VALLI"
+        },
+        {
+          "word": "5D",
+          "guess": "LUKE"
+        },
+        {
+          "word": "4A",
+          "guess": "VILLA"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

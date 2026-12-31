@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-3",
+  "news_date": "2026-12-16",
+  "grid": [
+    "MUSEUM###",
+    "##P######",
+    "##R######",
+    "A#I#J####",
+    "SANTA#B##",
+    "L#G#PEAK#",
+    "A#E#A#Q##",
+    "N#RANGE##",
+    "######R##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "MUSEUM",
+      "clue": "A pair of comedy villains, one British, one Greek, stand in the British ___ in front of the Parthenon marbles.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bookish: The Crown of Destiny review – silly crime-solving fun with crypts, codes … and a fatal crossword feud",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/16/bookish-the-crown-of-destiny-review-mark-gatiss",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "SPRINGER",
+      "clue": "Niko ___, the 30th seed, survived a scare to overcome Tom Bissell 3-2.",
+      "topic": "sports",
+      "source": {
+        "title": "Humphries takes first step on PDC World Darts collision course with Littler",
+        "url": "https://www.theguardian.com/sport/2026/dec/16/humphries-takes-first-step-on-pdc-world-darts-collision-course-with-littler",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "ASLAN",
+      "clue": "The lion, the witch and the Woodbines: why does Meryl Streep’s ___ sound like she’s on 60 a day?",
+      "topic": "entertainment",
+      "source": {
+        "title": "The lion, the witch and the Woodbines: why does Meryl Streep’s Aslan sound like she’s on 60 a day?",
+        "url": "https://www.theguardian.com/film/2026/dec/16/the-magicians-nephew-meryl-streep-voice-aslan-lion-the-witch-and-the-wardobe",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "JAPAN",
+      "clue": "Bach Collegium ___’s exhilarating, dancing Messiah is small but perfectly formed",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bach Collegium Japan’s exhilarating, dancing Messiah is small but perfectly formed",
+        "url": "https://www.theguardian.com/music/2026/dec/16/bach-collegium-japan-messiah-barbican-review-masaaki-suzuki",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "SANTA",
+      "clue": "Unrivaled heads west as ___ Monica OKs 15-year deal for women’s 3x3 league",
+      "topic": "sports",
+      "source": {
+        "title": "Unrivaled heads west as Santa Monica OKs 15-year deal for women’s 3x3 league",
+        "url": "https://www.theguardian.com/sport/2026/dec/16/unrivaled-womens-basketball-santa-monica-miami-move",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "BAQER",
+      "clue": "In May, US authorities charged Mohammad ___ Saad Dawood al-Saadi, an Iraqi national, with terrorism.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Canada spy chief says Iran probably behind attacks on synagogues and US consulate",
+        "url": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 5,
+      "answer": "PEAK",
+      "clue": "___ South Africa pose daunting test for Fleming’s red-ball coaching bow with England",
+      "topic": "sports",
+      "source": {
+        "title": "Peak South Africa pose daunting test for Fleming’s red-ball coaching bow with England",
+        "url": "https://www.theguardian.com/sport/2026/dec/16/peak-south-africa-stephen-fleming-england-first-test",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 3,
+      "answer": "RANGE",
+      "clue": "The ___, Homebase and Wilko hit by cybersecurity incident",
+      "topic": "current_affairs",
+      "source": {
+        "title": "The Range, Homebase and Wilko hit by cybersecurity incident",
+        "url": "https://www.theguardian.com/business/2026/dec/16/the-range-homebase-and-wilko-hit-by-cybersecurity-incident",
+        "published_date": "2026-12-16"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "ASLAN"
+        },
+        {
+          "word": "5A",
+          "guess": "SANTA"
+        },
+        {
+          "word": "4D",
+          "guess": "JAPAN"
+        },
+        {
+          "word": "2D",
+          "guess": "SPRINGER"
+        },
+        {
+          "word": "8A",
+          "guess": "RANGE"
+        },
+        {
+          "word": "7A",
+          "guess": "PEAK"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "MUSEUM"
+        },
+        {
+          "word": "3D",
+          "guess": "ASLAN"
+        },
+        {
+          "word": "5A",
+          "guess": "SANTA"
+        },
+        {
+          "word": "4D",
+          "guess": "JAPAN"
+        },
+        {
+          "word": "8A",
+          "guess": "RANGE"
+        },
+        {
+          "word": "7A",
+          "guess": "PEAK"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "ASLAN"
+        },
+        {
+          "word": "6D",
+          "guess": "BAQER"
+        },
+        {
+          "word": "5A",
+          "guess": "SANTA"
+        },
+        {
+          "word": "4D",
+          "guess": "JAPAN"
+        },
+        {
+          "word": "8A",
+          "guess": "RANGE"
+        },
+        {
+          "word": "7A",
+          "guess": "PEAK"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}
