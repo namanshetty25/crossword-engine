@@ -9,7 +9,7 @@ import re
 
 import spacy
 from spacy.tokens import DocBin
-from player import reading
+from crossword.player import reading
 
 
 def clauses(article):
@@ -387,7 +387,7 @@ def prepare(root, target, training=False):
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--root", type=Path, default=Path("cache/news"))
-    p.add_argument("--out", type=Path, default=Path("snapshot"))
+    p.add_argument("--out", type=Path, default=Path("data/snapshot"))
     p.add_argument("--training", action="store_true")
     args = p.parse_args()
     prepare(args.root, args.out, args.training)

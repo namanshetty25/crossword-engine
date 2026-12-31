@@ -5,8 +5,9 @@ import re
 import unittest
 
 from check_puzzle import check
-from engine import Creator, evaluate, load, scores, KINDS
-from player import LIMITS, Slot, play, reader, reading, index_text
+from crossword.creator import Creator, KINDS
+from engine import evaluate, load, scores
+from crossword.player import LIMITS, Slot, play, reader, reading, index_text
 
 
 def read(path):
@@ -82,8 +83,8 @@ class ExperimentTests(unittest.TestCase):
         self.assertGreater(plans[1][1], plans[0][1])
 
     def test_outputs(self):
-        manifest = {a["url"]: a for a in read("sources.json")}
-        days = sorted(Path("snapshot").glob("*.json.gz"))
+        manifest = {a["url"]: a for a in read("data/sources.json")}
+        days = sorted(Path("data/snapshot").glob("*.json.gz"))
         self.assertEqual(len(days), 8)
         creator = Creator()
         log = read("output/improvement_log.json")
@@ -98,7 +99,8 @@ class ExperimentTests(unittest.TestCase):
                 self.assertNotIn(a["url"], used)
                 used.add(a["url"])
             pid = f"round-{i+1}" if i < 5 else f"final-{i-4}"
-            puzzle = read(f"output/{pid}.json")
+            directory = "output/training" if i < 5 else "output"
+            puzzle = read(f"{directory}/{pid}.json")
             self.assertEqual(check(puzzle), [])
             self.assertEqual(puzzle["puzzle_id"], pid)
             self.assertEqual(puzzle["news_date"], day.name[:10])
@@ -136,8 +138,8 @@ class ExperimentTests(unittest.TestCase):
         "Optional publisher downloads absent",
     )
     def test_original_evidence(self):
-        manifest = {a["url"]: a for a in read("sources.json")}
-        for day in sorted(Path("snapshot").glob("*.json.gz")):
+        manifest = {a["url"]: a for a in read("data/sources.json")}
+        for day in sorted(Path("data/snapshot").glob("*.json.gz")):
             original = read(Path("cache/news", day.stem))
             for a, source in zip(load(day), original, strict=True):
                 self.assertEqual(a["url"], source["url"])

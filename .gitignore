@@ -1,12 +1,20 @@
+# Python
 __pycache__/
-cache/
+*.py[cod]
 .venv/
-.format/
-verify/
-*.zip
-*.jsonl
-pilot-*.json
-front.html
-links.json
-proof.png
-report_build.py
+.pytest_cache/
+.ruff_cache/
+
+# Downloads, local experiment runs and release archives
+/cache/
+/dist/
+/replay/
+/rebuilt/
+/new-snapshot/
+/new-results/
+
+# Local editor and OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

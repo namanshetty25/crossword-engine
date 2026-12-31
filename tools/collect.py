@@ -91,7 +91,7 @@ def fingerprint(row):
 
 def collect(days, root, limit=10):
     root.mkdir(exist_ok=True, parents=True)
-    manifest = root / "sources.json" if days else Path("sources.json")
+    manifest = root / "sources.json" if days else Path("data/sources.json")
     pinned = [] if days else json.loads(manifest.read_text(encoding="utf8"))
     if not days:
         days = sorted({e["published_date"] for e in pinned})

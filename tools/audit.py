@@ -3,20 +3,21 @@
 from pathlib import Path
 import json
 
-from engine import Creator, load, scores, evaluate
+from crossword.creator import Creator
+from engine import evaluate, load, scores
 
 
 def main():
     model = Creator()
     for entry in json.loads(Path("output/improvement_log.json").read_bytes()):
-        puzzle = json.loads(Path(f"output/round-{entry['round']}.json").read_bytes())
+        puzzle = json.loads(Path(f"output/training/round-{entry['round']}.json").read_bytes())
         model.update(
             entry["types"],
             puzzle["plays"],
             {w["id"]: w["answer"] for w in puzzle["words"]},
         )
     results = []
-    for day in sorted(Path("audit").glob("*.json.gz")):
+    for day in sorted(Path("data/audit").glob("*.json.gz")):
         news = load(day)
         result = dict(date=day.name[:10])
         for key, policy, fixed in [
@@ -29,7 +30,7 @@ def main():
             result[key] = scores(test)
         results.append(result)
         print(result)
-    Path("audit/results.json").write_bytes(
+    Path("output/audit.json").write_bytes(
         (json.dumps(results, indent=2) + "\n").encode()
     )
 
